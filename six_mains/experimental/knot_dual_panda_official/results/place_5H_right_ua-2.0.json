@@ -1,0 +1,78 @@
+{
+ "site": "5H_right",
+ "holes": [
+  "M13-head",
+  "M13-head",
+  "M12-head"
+ ],
+ "pairs": [
+  {
+   "P1_base": [
+    0.55,
+    -0.2
+   ],
+   "P1_z": 0.495,
+   "P1_yaw_deg": 176.5,
+   "P2_base": [
+    -0.55,
+    0.05
+   ],
+   "P2_z": 0.85,
+   "P2_yaw_deg": -20.2,
+   "P1_tuck_poses": 1,
+   "P1_tighten_poses": 1,
+   "ok": false,
+   "fail": []
+  }
+ ],
+ "P1_options": {
+  "((0.55, -0.2), 0.495)": {
+   "res": 1,
+   "carry": 3,
+   "recv2": 2,
+   "tuck": 1,
+   "tight": 1,
+   "why": [
+    [
+     "recv P1 link5 on fc_tray_body",
+     27
+    ],
+    [
+     "recv P1 link6 on fc_tray_body",
+     14
+    ],
+    [
+     "recv P1 link3 on fc_tray_body",
+     8
+    ],
+    [
+     "recv P1 link5 on racket_col_ring_0168_top",
+     3
+    ]
+   ]
+  }
+ },
+ "P2_options": {
+  "((-0.55, 0.05), 0.85)": {
+   "n": 3,
+   "why": [
+    [
+     "push1 IK",
+     126
+    ],
+    [
+     "push2 IK",
+     126
+    ],
+    [
+     "push1 end P2 p2_link6 on tf7000_pad_side_L",
+     18
+    ],
+    [
+     "push1 end P2 p2_link6 on fc_tray_body",
+     18
+    ]
+   ]
+  }
+ }
+}

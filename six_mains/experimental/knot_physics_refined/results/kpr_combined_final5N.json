@@ -1,0 +1,996 @@
+{
+ "variant": "combined",
+ "init": {
+  "variant": "combined",
+  "tail_pieces": 127,
+  "tail_length_mm": 404.0,
+  "piece_lengths_mm": [
+   1.5,
+   5.0
+  ],
+  "fine_pieces": 66,
+  "anchor_pieces": 39,
+  "tail_inertial_mass_g": 294.39,
+  "tail_net_weight_g": 0.863,
+  "real_weight_g_(1380 kg/m3, cylinder)": 0.684,
+  "joint_stiffness_Nm_per_rad": [
+   0.0959,
+   0.3196
+  ],
+  "EI_check_k_times_lmean": 0.0,
+  "max_bend_deg": 69.2,
+  "M_p_Nm": 0.0358,
+  "tau_kv_ms": 2.086,
+  "topology": [
+   "T-",
+   "A-",
+   "A+",
+   "T+"
+  ],
+  "tail_tail_gap_mm": 0.25,
+  "tail_anchor_gap_mm": 0.402,
+  "frame_gap_mm": 1.038,
+  "frame_gap_geom": "tail_g33",
+  "overlaps_at_t0": [],
+  "max_elastic_moment_Nm_t0": 0.0
+ },
+ "completed": true,
+ "runtime_s": 146.2,
+ "monitor": {
+  "max_ss_overlap_mm": 0.091,
+  "max_ss_where": [
+   "tail_g36",
+   "anchor_g17",
+   "S1 tighten hold 5 N",
+   1.4395
+  ],
+  "max_racket_overlap_mm": 0.527,
+  "max_machine_overlap_mm": 0.0,
+  "max_ss_force_N": 4.951,
+  "max_racket_force_N": 44.988,
+  "max_speed_mm_s": 443.5
+ },
+ "log": [
+  {
+   "label": "init",
+   "t": 0.0,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.25,
+   "tail_anchor_gap_mm": 0.402,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 2,
+   "wrap_U_mm": -3.53,
+   "tip_local_mm": [
+    -99.6,
+    -64.8,
+    271.3
+   ],
+   "energy_pot_J": 666.21916,
+   "energy_kin_J": 0.0,
+   "speed_mm_s": 0.0,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805
+  },
+  {
+   "label": "S0 settle 100 ms",
+   "t": 0.1,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.25,
+   "tail_anchor_gap_mm": 0.375,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 2,
+   "wrap_U_mm": -3.54,
+   "tip_local_mm": [
+    -99.6,
+    -65.0,
+    271.3
+   ],
+   "energy_pot_J": 666.21872,
+   "energy_kin_J": 1e-06,
+   "speed_mm_s": 4.58,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 4.6
+   }
+  },
+  {
+   "label": "S0 settle 200 ms",
+   "t": 0.2,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.25,
+   "tail_anchor_gap_mm": 0.333,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 2,
+   "wrap_U_mm": -3.55,
+   "tip_local_mm": [
+    -99.6,
+    -65.7,
+    271.1
+   ],
+   "energy_pot_J": 666.21769,
+   "energy_kin_J": 5e-06,
+   "speed_mm_s": 9.6,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0001,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 9.6
+   }
+  },
+  {
+   "label": "S0 settle 300 ms",
+   "t": 0.3,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.25,
+   "tail_anchor_gap_mm": 0.308,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 2,
+   "wrap_U_mm": -3.56,
+   "tip_local_mm": [
+    -99.5,
+    -66.9,
+    270.9
+   ],
+   "energy_pot_J": 666.21618,
+   "energy_kin_J": 1e-05,
+   "speed_mm_s": 15.3,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0002,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 15.3
+   }
+  },
+  {
+   "label": "S0 settle 400 ms",
+   "t": 0.4,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.247,
+   "tail_anchor_gap_mm": 0.261,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 3,
+   "wrap_U_mm": -3.42,
+   "tip_local_mm": [
+    -99.3,
+    -68.9,
+    270.5
+   ],
+   "energy_pot_J": 666.21434,
+   "energy_kin_J": 1.6e-05,
+   "speed_mm_s": 23.32,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0003,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 23.3
+   }
+  },
+  {
+   "label": "S0 settle 500 ms",
+   "t": 0.5,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.241,
+   "tail_anchor_gap_mm": 0.206,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 3,
+   "wrap_U_mm": -3.41,
+   "tip_local_mm": [
+    -99.1,
+    -71.7,
+    269.9
+   ],
+   "energy_pot_J": 666.21227,
+   "energy_kin_J": 2.3e-05,
+   "speed_mm_s": 32.93,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0004,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 32.9
+   }
+  },
+  {
+   "label": "S0 settle 600 ms",
+   "t": 0.6,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.232,
+   "tail_anchor_gap_mm": 0.175,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 3,
+   "wrap_U_mm": -3.42,
+   "tip_local_mm": [
+    -98.8,
+    -75.6,
+    269.0
+   ],
+   "energy_pot_J": 666.21005,
+   "energy_kin_J": 3.3e-05,
+   "speed_mm_s": 44.14,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0004,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 44.1
+   }
+  },
+  {
+   "label": "S0 settle 700 ms",
+   "t": 0.7,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.224,
+   "tail_anchor_gap_mm": 0.149,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 3,
+   "wrap_U_mm": -3.44,
+   "tip_local_mm": [
+    -98.5,
+    -80.4,
+    267.8
+   ],
+   "energy_pot_J": 666.20763,
+   "energy_kin_J": 4.3e-05,
+   "speed_mm_s": 53.24,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0004,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 53.2
+   }
+  },
+  {
+   "label": "S0 settle 800 ms",
+   "t": 0.8,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.22,
+   "tail_anchor_gap_mm": 0.106,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 3,
+   "wrap_U_mm": -3.46,
+   "tip_local_mm": [
+    -98.1,
+    -86.0,
+    266.4
+   ],
+   "energy_pot_J": 666.20499,
+   "energy_kin_J": 5.4e-05,
+   "speed_mm_s": 60.41,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0004,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 60.4
+   }
+  },
+  {
+   "label": "S0 settle 900 ms",
+   "t": 0.9,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.211,
+   "tail_anchor_gap_mm": 0.072,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 3,
+   "wrap_U_mm": -3.48,
+   "tip_local_mm": [
+    -97.6,
+    -92.1,
+    264.6
+   ],
+   "energy_pot_J": 666.20209,
+   "energy_kin_J": 6.5e-05,
+   "speed_mm_s": 64.31,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0004,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 64.3
+   }
+  },
+  {
+   "label": "S0 settle 1000 ms",
+   "t": 1.0,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.197,
+   "tail_anchor_gap_mm": 0.047,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 3,
+   "wrap_U_mm": -3.49,
+   "tip_local_mm": [
+    -97.1,
+    -98.4,
+    262.7
+   ],
+   "energy_pot_J": 666.19885,
+   "energy_kin_J": 7.5e-05,
+   "speed_mm_s": 66.32,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0004,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 66.3
+   }
+  },
+  {
+   "label": "S1 tighten ramp 5 N",
+   "t": 1.3,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": false,
+   "tail_tail_gap_mm": 0.25,
+   "tail_anchor_gap_mm": -0.0,
+   "arc_inner_to_mouth_mm": 49.65,
+   "pieces_touching_anchor": 4,
+   "wrap_U_mm": -3.46,
+   "tip_local_mm": [
+    -95.0,
+    -40.5,
+    287.5
+   ],
+   "energy_pot_J": 666.25298,
+   "energy_kin_J": 0.000252,
+   "speed_mm_s": 79.18,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0268,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 5.0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.036,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten ramp 5 N",
+     1.1055
+    ],
+    "max_racket_overlap_mm": 0.211,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 3.672,
+    "max_racket_force_N": 10.117,
+    "max_speed_mm_s": 433.3
+   }
+  },
+  {
+   "label": "S1 tighten hold 5 N",
+   "t": 1.7,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": false,
+   "tail_tail_gap_mm": 0.25,
+   "tail_anchor_gap_mm": 0.001,
+   "arc_inner_to_mouth_mm": 49.65,
+   "pieces_touching_anchor": 3,
+   "wrap_U_mm": -3.83,
+   "tip_local_mm": [
+    -96.1,
+    -53.4,
+    285.1
+   ],
+   "energy_pot_J": 666.2418,
+   "energy_kin_J": 0.004024,
+   "speed_mm_s": 388.79,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0277,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 5.0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.091,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten hold 5 N",
+     1.4395
+    ],
+    "max_racket_overlap_mm": 0.211,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 4.951,
+    "max_racket_force_N": 13.225,
+    "max_speed_mm_s": 443.5
+   }
+  },
+  {
+   "label": "S2 release ramp",
+   "t": 1.9,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": false,
+   "tail_tail_gap_mm": 0.25,
+   "tail_anchor_gap_mm": -0.002,
+   "arc_inner_to_mouth_mm": 49.57,
+   "pieces_touching_anchor": 3,
+   "wrap_U_mm": -4.14,
+   "tip_local_mm": [
+    -98.1,
+    -91.6,
+    266.5
+   ],
+   "energy_pot_J": 666.19547,
+   "energy_kin_J": 0.000722,
+   "speed_mm_s": 96.46,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0277,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.091,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten hold 5 N",
+     1.4395
+    ],
+    "max_racket_overlap_mm": 0.218,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 4.951,
+    "max_racket_force_N": 17.007,
+    "max_speed_mm_s": 443.5
+   }
+  },
+  {
+   "label": "S2 watch",
+   "t": 2.9,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": false,
+   "tail_tail_gap_mm": 0.031,
+   "tail_anchor_gap_mm": 0.002,
+   "arc_inner_to_mouth_mm": 49.57,
+   "pieces_touching_anchor": 4,
+   "wrap_U_mm": -4.16,
+   "tip_local_mm": [
+    -105.2,
+    -88.9,
+    262.9
+   ],
+   "energy_pot_J": 666.20367,
+   "energy_kin_J": 9.8e-05,
+   "speed_mm_s": 65.31,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0277,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.091,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten hold 5 N",
+     1.4395
+    ],
+    "max_racket_overlap_mm": 0.218,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 4.951,
+    "max_racket_force_N": 17.007,
+    "max_speed_mm_s": 443.5
+   }
+  },
+  {
+   "label": "S3 load ramp 5 N",
+   "t": 3.2,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.13,
+   "tail_anchor_gap_mm": 0.466,
+   "arc_inner_to_mouth_mm": 49.83,
+   "pieces_touching_anchor": 2,
+   "wrap_U_mm": -3.93,
+   "tip_local_mm": [
+    -111.6,
+    -96.9,
+    257.0
+   ],
+   "energy_pot_J": 666.20713,
+   "energy_kin_J": 0.000103,
+   "speed_mm_s": 101.67,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0277,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 5.0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.091,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten hold 5 N",
+     1.4395
+    ],
+    "max_racket_overlap_mm": 0.527,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 4.951,
+    "max_racket_force_N": 44.988,
+    "max_speed_mm_s": 443.5
+   }
+  },
+  {
+   "label": "S3 load hold 5 N",
+   "t": 4.2,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.118,
+   "tail_anchor_gap_mm": 0.145,
+   "arc_inner_to_mouth_mm": 49.83,
+   "pieces_touching_anchor": 3,
+   "wrap_U_mm": -3.27,
+   "tip_local_mm": [
+    -110.0,
+    -106.1,
+    254.7
+   ],
+   "energy_pot_J": 666.19482,
+   "energy_kin_J": 8.8e-05,
+   "speed_mm_s": 56.47,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0277,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 5.0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.091,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten hold 5 N",
+     1.4395
+    ],
+    "max_racket_overlap_mm": 0.527,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 4.951,
+    "max_racket_force_N": 44.988,
+    "max_speed_mm_s": 443.5
+   }
+  },
+  {
+   "label": "S4 unload ramp",
+   "t": 4.4,
+   "signature": [
+    "T-",
+    "T-",
+    "A-",
+    "A+",
+    "T+",
+    "T+"
+   ],
+   "topology_ok": false,
+   "tail_tail_gap_mm": -0.002,
+   "tail_anchor_gap_mm": 0.001,
+   "arc_inner_to_mouth_mm": 49.57,
+   "pieces_touching_anchor": 4,
+   "wrap_U_mm": -3.02,
+   "tip_local_mm": [
+    -101.2,
+    -103.9,
+    259.1
+   ],
+   "energy_pot_J": 666.18827,
+   "energy_kin_J": 7.7e-05,
+   "speed_mm_s": 53.88,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0277,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.091,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten hold 5 N",
+     1.4395
+    ],
+    "max_racket_overlap_mm": 0.527,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 4.951,
+    "max_racket_force_N": 44.988,
+    "max_speed_mm_s": 443.5
+   }
+  },
+  {
+   "label": "S4 watch 1",
+   "t": 4.9,
+   "signature": [
+    "T-",
+    "A+",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": false,
+   "tail_tail_gap_mm": 0.177,
+   "tail_anchor_gap_mm": 0.336,
+   "arc_inner_to_mouth_mm": 49.36,
+   "pieces_touching_anchor": 2,
+   "wrap_U_mm": -4.02,
+   "tip_local_mm": [
+    -91.9,
+    -127.1,
+    251.6
+   ],
+   "energy_pot_J": 666.1882,
+   "energy_kin_J": 9e-05,
+   "speed_mm_s": 57.15,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0277,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.091,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten hold 5 N",
+     1.4395
+    ],
+    "max_racket_overlap_mm": 0.527,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 4.951,
+    "max_racket_force_N": 44.988,
+    "max_speed_mm_s": 443.5
+   }
+  },
+  {
+   "label": "S4 watch 2",
+   "t": 5.4,
+   "signature": [
+    "T-",
+    "T-",
+    "A+",
+    "A-",
+    "A+",
+    "T+",
+    "T+"
+   ],
+   "topology_ok": false,
+   "tail_tail_gap_mm": 0.034,
+   "tail_anchor_gap_mm": -0.0,
+   "arc_inner_to_mouth_mm": 48.08,
+   "pieces_touching_anchor": 4,
+   "wrap_U_mm": -3.38,
+   "tip_local_mm": [
+    -79.4,
+    -142.7,
+    247.1
+   ],
+   "energy_pot_J": 666.17422,
+   "energy_kin_J": 0.000105,
+   "speed_mm_s": 112.05,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0277,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.091,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten hold 5 N",
+     1.4395
+    ],
+    "max_racket_overlap_mm": 0.527,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 4.951,
+    "max_racket_force_N": 44.988,
+    "max_speed_mm_s": 443.5
+   }
+  },
+  {
+   "label": "S4 watch 3",
+   "t": 5.9,
+   "signature": [
+    "T-",
+    "T-",
+    "A-",
+    "A+",
+    "A+",
+    "T+",
+    "T+"
+   ],
+   "topology_ok": false,
+   "tail_tail_gap_mm": 0.228,
+   "tail_anchor_gap_mm": 0.0,
+   "arc_inner_to_mouth_mm": 47.95,
+   "pieces_touching_anchor": 4,
+   "wrap_U_mm": -2.55,
+   "tip_local_mm": [
+    -61.0,
+    -169.6,
+    234.8
+   ],
+   "energy_pot_J": 666.16296,
+   "energy_kin_J": 0.000105,
+   "speed_mm_s": 49.01,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0277,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.091,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten hold 5 N",
+     1.4395
+    ],
+    "max_racket_overlap_mm": 0.527,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 4.951,
+    "max_racket_force_N": 44.988,
+    "max_speed_mm_s": 443.5
+   }
+  },
+  {
+   "label": "S4 watch 4",
+   "t": 6.4,
+   "signature": [
+    "T-",
+    "T-",
+    "A+",
+    "A-",
+    "A+",
+    "T+",
+    "T+"
+   ],
+   "topology_ok": false,
+   "tail_tail_gap_mm": 0.143,
+   "tail_anchor_gap_mm": -0.002,
+   "arc_inner_to_mouth_mm": 48.42,
+   "pieces_touching_anchor": 5,
+   "wrap_U_mm": -2.95,
+   "tip_local_mm": [
+    -44.8,
+    -193.4,
+    217.3
+   ],
+   "energy_pot_J": 666.15431,
+   "energy_kin_J": 3.5e-05,
+   "speed_mm_s": 42.96,
+   "plastic_dissipated_J": 0.0,
+   "max_elastic_moment_Nm": 0.0277,
+   "yield_events": 0,
+   "max_new_plastic_rotation_deg": 0.0,
+   "max_permanent_curvature_per_mm": 0.805,
+   "f_tip_N": 0,
+   "f_inner_N": 0,
+   "monitor": {
+    "max_ss_overlap_mm": 0.091,
+    "max_ss_where": [
+     "tail_g36",
+     "anchor_g17",
+     "S1 tighten hold 5 N",
+     1.4395
+    ],
+    "max_racket_overlap_mm": 0.527,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 4.951,
+    "max_racket_force_N": 44.988,
+    "max_speed_mm_s": 443.5
+   }
+  }
+ ],
+ "video": "C:\\Users\\farre\\tennis-stringing-robot\\research_videos\\knot_physics_refined\\knot_combined_final5N.mp4"
+}

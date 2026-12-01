@@ -1,0 +1,188 @@
+{
+ "lead_mm": 75.1,
+ "channel_mm": 12.3,
+ "rows": [
+  {
+   "tilt_deg": 0,
+   "roll_deg": 0,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 131 mm out: left finger hits the racket frame",
+    "pad 131 mm out: left finger hits the racket frame"
+   ],
+   "blocked_at_mm_out": 131,
+   "ok": false
+  },
+  {
+   "tilt_deg": 0,
+   "roll_deg": 30,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 131 mm out: left finger hits the racket frame",
+    "pad 131 mm out: left finger hits the racket frame"
+   ],
+   "blocked_at_mm_out": 131,
+   "ok": false
+  },
+  {
+   "tilt_deg": 0,
+   "roll_deg": -30,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 131 mm out: link3 hits the TF7000 part housing",
+    "pad 131 mm out: link3 hits the TF7000 part chassis"
+   ],
+   "blocked_at_mm_out": 131,
+   "ok": false
+  },
+  {
+   "tilt_deg": 4,
+   "roll_deg": 0,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 131 mm out: left finger hits the racket frame",
+    "pad 131 mm out: left finger hits the racket frame"
+   ],
+   "blocked_at_mm_out": 131,
+   "ok": false
+  },
+  {
+   "tilt_deg": 4,
+   "roll_deg": 30,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 131 mm out: left finger hits the racket frame",
+    "pad 131 mm out: left finger hits the racket frame"
+   ],
+   "blocked_at_mm_out": 131,
+   "ok": false
+  },
+  {
+   "tilt_deg": 4,
+   "roll_deg": -30,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 131 mm out: left finger hits the racket frame",
+    "pad 131 mm out: link3 hits the TF7000 part pad_side_R"
+   ],
+   "blocked_at_mm_out": 131,
+   "ok": false
+  },
+  {
+   "tilt_deg": 6,
+   "roll_deg": 0,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 81 mm out: left finger hits the racket frame"
+   ],
+   "blocked_at_mm_out": 81,
+   "ok": false
+  },
+  {
+   "tilt_deg": 6,
+   "roll_deg": 30,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 131 mm out: left finger hits the racket frame",
+    "pad 131 mm out: left finger hits the racket frame"
+   ],
+   "blocked_at_mm_out": 131,
+   "ok": false
+  },
+  {
+   "tilt_deg": 6,
+   "roll_deg": -30,
+   "band_mm": 0.75,
+   "blocked_at_mm_out": 81,
+   "ok": false,
+   "hits": []
+  },
+  {
+   "tilt_deg": 8,
+   "roll_deg": 0,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 81 mm out: left finger hits the racket frame"
+   ],
+   "blocked_at_mm_out": 81,
+   "ok": false
+  },
+  {
+   "tilt_deg": 8,
+   "roll_deg": 30,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 81 mm out: left finger hits the racket frame"
+   ],
+   "blocked_at_mm_out": 81,
+   "ok": false
+  },
+  {
+   "tilt_deg": 8,
+   "roll_deg": -30,
+   "band_mm": 0.75,
+   "blocked_at_mm_out": 81,
+   "ok": false,
+   "hits": []
+  },
+  {
+   "tilt_deg": 10,
+   "roll_deg": 0,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 76 mm out: right finger hits the racket frame"
+   ],
+   "blocked_at_mm_out": 76,
+   "ok": false
+  },
+  {
+   "tilt_deg": 10,
+   "roll_deg": 30,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 81 mm out: left finger hits the racket frame"
+   ],
+   "blocked_at_mm_out": 81,
+   "ok": false
+  },
+  {
+   "tilt_deg": 10,
+   "roll_deg": -30,
+   "band_mm": 0.75,
+   "blocked_at_mm_out": 81,
+   "ok": false,
+   "hits": []
+  },
+  {
+   "tilt_deg": 12,
+   "roll_deg": 0,
+   "band_mm": 0.75,
+   "ok": true,
+   "hits": []
+  },
+  {
+   "tilt_deg": 12,
+   "roll_deg": 30,
+   "band_mm": 0.75,
+   "hits": [
+    "pad 6 mm out: hand hits the racket frame"
+   ],
+   "blocked_at_mm_out": 6,
+   "ok": false
+  },
+  {
+   "tilt_deg": 12,
+   "roll_deg": -30,
+   "band_mm": 0.75,
+   "blocked_at_mm_out": 81,
+   "ok": false,
+   "hits": []
+  }
+ ],
+ "feasible": [
+  [
+   12,
+   0
+  ]
+ ]
+}

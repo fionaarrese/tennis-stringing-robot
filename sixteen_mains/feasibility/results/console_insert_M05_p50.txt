@@ -1,0 +1,24 @@
+  FAIL step T1: hold the end in front of the hole (angled)  -> start: close on the string: the fingers did not grip the string (finger forces {'left': 0.0, 'right': 0.0})
+        {"step": "T1", "name": "hold the end in front of the hole (angled)", "t_start": 0.0, "ok": false, "detail": "start: close on the string: the fingers did not grip the string (finger forces {'left': 0.0, 'right': 0.0})", "t_end": 1.8, "robot_contacts_so_far": 0, "wall_seconds": 5.3, "max_string_frame_overlap_mm_in_step": 2.092}
+{
+ "test": "insert at M05-throat, angled",
+ "all_steps_ok": false,
+ "simulated_s": 1.8,
+ "wall_s": 5.3,
+ "wall_s_per_simulated_s": 3.0,
+ "string_m": 0.595,
+ "deepest_string_frame_overlap_mm": 2.092,
+ "deepest_overlap_where": {
+  "value": -0.0020922459339754434,
+  "where": "open",
+  "t": 0.17,
+  "pos": [
+   -0.0231,
+   0.1708,
+   1.0456
+  ]
+ },
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [],
+ "unstable": false
+}

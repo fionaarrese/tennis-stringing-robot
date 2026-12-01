@@ -1,0 +1,26 @@
+﻿  ok   step T1: start: grasp 41 mm behind the tip (run 10 A9 shape)
+        {"step": "T1", "name": "start: grasp 41 mm behind the tip (run 10 A9 shape)", "t_start": 0.0, "touched_string_before_closing": false, "finger_force_N": {"left": 38.8, "right": 40.1}, "finger_opening_mm": 0.48, "held_piece": 85, "start": {"t": 2.303, "label": "start", "loop_high_mm": -1.42, "loop_low_mm": -18.99, "string_off_pad_centre_mm": 0.01, "grip_point_from_tip_mm": 40.56, "finger_q_mm": [-0.237, -0.247], "finger_string_max_N": 79833.1, "tip_progress_mm": -6.58, "overlap_in_step_mm": 0.227}, "ok": true, "t_end": 2.3, "robot_contacts_so_far": 0, "wall_seconds": 10.6, "max_string_frame_overlap_mm_in_step": 0.227}
+  FAIL step T2: hold still 7 s  -> hold still: the string is jammed in the fingertips (finger -0.245 mm, 79069 N)
+        {"step": "T2", "name": "hold still 7 s", "t_start": 2.3, "ok": false, "detail": "hold still: the string is jammed in the fingertips (finger -0.245 mm, 79069 N)", "t_end": 9.3, "robot_contacts_so_far": 0, "wall_seconds": 178.3, "max_string_frame_overlap_mm_in_step": 0.278}
+{
+ "test": "loop_test_seg2.5mm",
+ "all_steps_ok": false,
+ "simulated_s": 9.3,
+ "wall_s": 188.9,
+ "wall_s_per_simulated_s": 20.3,
+ "string_m": 0.255,
+ "deepest_string_frame_overlap_mm": 0.278,
+ "deepest_overlap_where": {
+  "value": -0.00027799877417087465,
+  "where": "hold still (as long as a clamp move)",
+  "t": 8.61,
+  "pos": [
+   -0.0033,
+   0.1759,
+   1.0436
+  ]
+ },
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [],
+ "unstable": false
+}

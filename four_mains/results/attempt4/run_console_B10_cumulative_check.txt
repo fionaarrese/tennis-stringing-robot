@@ -1,0 +1,55 @@
+continuing from the saved state after step B9 (t = 361.9 s)
+  FAIL step B10: end B: insert it through M10-throat, past the clamp  -> insert into M10-throat: push 1: string-frame overlap 0.63 mm
+        {"step": "B10", "name": "end B: insert it through M10-throat, past the clamp", "t_start": 361.89, "ok": false, "detail": "insert into M10-throat: push 1: string-frame overlap 0.63 mm", "t_end": 366.78, "robot_contacts_so_far": 0, "wall_seconds": 51.2, "max_string_frame_overlap_mm_so_far": 0.625, "robot_string_touches_so_far": 1}
+{
+ "four_central_mains_complete": false,
+ "steps_ok": 27,
+ "steps_total": 34,
+ "string_runs_through_the_eight_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "right_finger touches the string 2090 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "pull across M07",
+   "t": 149.69,
+   "piece": 418
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.0006253226273883376,
+  "where": "fingers open",
+  "t": 268.73,
+  "pos": [
+   -0.0031,
+   0.1758,
+   1.0437
+  ],
+  "value_mm": 0.625
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.00034358545959481824,
+  "where": "insert into M07-throat: slide back along the string (open)",
+  "t": 122.15,
+  "part": "tf7000_clampA_jaw1",
+  "value_mm": 0.344
+ },
+ "number_of_grasps": 20,
+ "simulated_seconds": 366.8,
+ "string": {
+  "pieces": 480,
+  "length_m": 2.4,
+  "piece_length_mm": 5.0
+ },
+ "setup": {
+  "machine": "TF7000 (stringing_machine/)",
+  "turntable_deg": 270.0,
+  "string_plane_height_m": 1.045,
+  "robot_base": [
+   -0.3,
+   0.1
+  ],
+  "clamps": "A on M07 11 mm inside the throat (end A), later on M10 11 mm inside the throat (end B); B on M09 11 mm inside the head (holds end B), later on M07 60 mm inside the throat (holds end A's side)"
+ }
+}
+wall time 57 s

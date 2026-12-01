@@ -1,0 +1,173 @@
+{
+ "stroke_end_pad_out_mm": 53.0,
+ "lead_mm": 75.0,
+ "rows": [
+  {
+   "roll": 90,
+   "phi_deg": 12.0,
+   "order": "lift then roll",
+   "stage": "a roll",
+   "why": "hand at 29/30: robot hits itself (link5 / hand)"
+  },
+  {
+   "roll": 90,
+   "phi_deg": 14.0,
+   "order": "lift then roll",
+   "stage": "a roll",
+   "why": "hand at 29/30: robot hits itself (link5 / hand)"
+  },
+  {
+   "roll": 90,
+   "phi_deg": 10.0,
+   "order": "lift then roll",
+   "stage": "a roll",
+   "why": "hand at 29/30: robot hits itself (link5 / hand)"
+  },
+  {
+   "roll": -90,
+   "phi_deg": 12.0,
+   "order": "lift then roll",
+   "stage": "a roll",
+   "why": "hand at 28/30: hand hits the TF7000 part post_throat_R"
+  },
+  {
+   "roll": -90,
+   "phi_deg": 14.0,
+   "order": "lift then roll",
+   "stage": "a roll",
+   "why": "hand at 28/30: hand hits the TF7000 part post_throat_R"
+  },
+  {
+   "roll": -90,
+   "phi_deg": 10.0,
+   "order": "lift then roll",
+   "stage": "a roll",
+   "why": "hand at 29/30: hand hits the TF7000 part post_throat_R"
+  },
+  {
+   "roll": 75,
+   "phi_deg": 12.0,
+   "order": "lift then roll",
+   "slide_hand_min_clear_mm": [
+    8.15,
+    [
+     "L_taper",
+     "racket_col_throat_0280"
+    ]
+   ],
+   "grasp_xyz_mm": [
+    5.4,
+    317.6,
+    1102.5
+   ],
+   "string_over_handle_at_grasp_mm": 46.6,
+   "line_deg": 22.1,
+   "stage": "d carry",
+   "why": "turn_above: IK at 103/143 | turn_while_moving: IK at 69/102",
+   "carry_tail_min_mm": 1000.0,
+   "carry_lead_min_mm": 1000.0,
+   "ok": false
+  },
+  {
+   "roll": 75,
+   "phi_deg": 14.0,
+   "order": "lift then roll",
+   "slide_hand_min_clear_mm": [
+    9.69,
+    [
+     "L_taper",
+     "racket_col_throat_0280"
+    ]
+   ],
+   "grasp_xyz_mm": [
+    5.4,
+    315.6,
+    1107.1
+   ],
+   "string_over_handle_at_grasp_mm": 51.1,
+   "line_deg": 23.9,
+   "stage": "d carry",
+   "why": "turn_above: IK at 103/143 | turn_while_moving: IK at 69/102",
+   "carry_tail_min_mm": 1000.0,
+   "carry_lead_min_mm": 1000.0,
+   "ok": false
+  },
+  {
+   "roll": 75,
+   "phi_deg": 10.0,
+   "order": "lift then roll",
+   "slide_hand_min_clear_mm": [
+    6.59,
+    [
+     "L_taper",
+     "racket_col_throat_0280"
+    ]
+   ],
+   "grasp_xyz_mm": [
+    5.4,
+    319.4,
+    1097.8
+   ],
+   "string_over_handle_at_grasp_mm": 41.9,
+   "line_deg": 20.2,
+   "stage": "d carry",
+   "why": "turn_above: IK at 104/144 | turn_while_moving: IK at 69/102",
+   "carry_tail_min_mm": 1000.0,
+   "carry_lead_min_mm": 1000.0,
+   "ok": false
+  },
+  {
+   "roll": -75,
+   "phi_deg": 12.0,
+   "order": "lift then roll",
+   "slide_hand_min_clear_mm": [
+    6.78,
+    [
+     "R_adapter",
+     "racket_col_throat_0281"
+    ]
+   ],
+   "grasp_xyz_mm": [
+    5.4,
+    317.6,
+    1102.5
+   ],
+   "string_over_handle_at_grasp_mm": 46.6,
+   "line_deg": 22.1,
+   "carry_variant": "turn_above",
+   "stage": "all",
+   "why": null,
+   "carry_tail_min_mm": 6.1,
+   "carry_lead_min_mm": 4.7,
+   "ok": true
+  }
+ ],
+ "ok": [
+  {
+   "roll": -75,
+   "phi_deg": 12.0,
+   "order": "lift then roll",
+   "slide_hand_min_clear_mm": [
+    6.78,
+    [
+     "R_adapter",
+     "racket_col_throat_0281"
+    ]
+   ],
+   "grasp_xyz_mm": [
+    5.4,
+    317.6,
+    1102.5
+   ],
+   "string_over_handle_at_grasp_mm": 46.6,
+   "line_deg": 22.1,
+   "carry_variant": "turn_above",
+   "stage": "all",
+   "why": null,
+   "carry_tail_min_mm": 6.1,
+   "carry_lead_min_mm": 4.7,
+   "ok": true
+  }
+ ],
+ "wall_s": 89
+}

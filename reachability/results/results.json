@@ -1,0 +1,3968 @@
+{
+ "levels": {
+  "0": "unreachable",
+  "1": "IK-reachable (pose + straight push) but collides",
+  "2": "collision-free (kinematic) but failed the physics check",
+  "3": "verified: physics simulation passed with zero contacts"
+ },
+ "setups": {
+  "current": {
+   "bases": [
+    [
+     0.45,
+     0.0
+    ]
+   ],
+   "height": 0.25,
+   "report": [
+    {
+     "name": "M09-head",
+     "level": 0,
+     "reason": "joint limits",
+     "detail": "possible only if the joints could turn further"
+    },
+    {
+     "name": "M10-head",
+     "level": 0,
+     "reason": "joint limits",
+     "detail": "possible only if the joints could turn further"
+    },
+    {
+     "name": "M11-head",
+     "level": 0,
+     "reason": "joint limits",
+     "detail": "possible only if the joints could turn further"
+    },
+    {
+     "name": "M12-head",
+     "level": 0,
+     "reason": "joint limits",
+     "detail": "possible only if the joints could turn further"
+    },
+    {
+     "name": "M13-head",
+     "level": 0,
+     "reason": "insertion path",
+     "detail": "start pose works but the straight push does not"
+    },
+    {
+     "name": "M14-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.127
+    },
+    {
+     "name": "M15-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.127
+    },
+    {
+     "name": "C01+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.012
+    },
+    {
+     "name": "M16-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.009
+    },
+    {
+     "name": "C02+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.007
+    },
+    {
+     "name": "C03+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.005
+    },
+    {
+     "name": "C04+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.005
+    },
+    {
+     "name": "C05+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.007
+    },
+    {
+     "name": "C06+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.008
+    },
+    {
+     "name": "C07+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.009
+    },
+    {
+     "name": "C08+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.01
+    },
+    {
+     "name": "C09+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.011
+    },
+    {
+     "name": "C10+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013
+    },
+    {
+     "name": "C11+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.016
+    },
+    {
+     "name": "C12+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.019
+    },
+    {
+     "name": "C13+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.023
+    },
+    {
+     "name": "C14+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.028
+    },
+    {
+     "name": "C15+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.037
+    },
+    {
+     "name": "C16+y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "C17+y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "C18+y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M16-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "C19+y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M15-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M14-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M13-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M12-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M11-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M10-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M09-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M08-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M07-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M06-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M05-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M04-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M03-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M02-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "C19-y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M01-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "C18-y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "C17-y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "C16-y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "C15-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.016
+    },
+    {
+     "name": "C14-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.01
+    },
+    {
+     "name": "C13-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.009
+    },
+    {
+     "name": "C12-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.011
+    },
+    {
+     "name": "C11-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.01
+    },
+    {
+     "name": "C10-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.011
+    },
+    {
+     "name": "C09-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.012
+    },
+    {
+     "name": "C08-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013
+    },
+    {
+     "name": "C07-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.014
+    },
+    {
+     "name": "C06-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.015
+    },
+    {
+     "name": "C05-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.017
+    },
+    {
+     "name": "C04-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.018
+    },
+    {
+     "name": "C03-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.02
+    },
+    {
+     "name": "C02-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.022
+    },
+    {
+     "name": "M01-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.024
+    },
+    {
+     "name": "C01-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.026
+    },
+    {
+     "name": "M02-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.028
+    },
+    {
+     "name": "M03-head",
+     "level": 1,
+     "reason": "collision",
+     "detail": "robot hits itself"
+    },
+    {
+     "name": "M04-head",
+     "level": 0,
+     "reason": "insertion path",
+     "detail": "start pose works but the straight push does not"
+    },
+    {
+     "name": "M05-head",
+     "level": 0,
+     "reason": "joint limits",
+     "detail": "possible only if the joints could turn further"
+    },
+    {
+     "name": "M06-head",
+     "level": 0,
+     "reason": "joint limits",
+     "detail": "possible only if the joints could turn further"
+    },
+    {
+     "name": "M07-head",
+     "level": 0,
+     "reason": "joint limits",
+     "detail": "possible only if the joints could turn further"
+    },
+    {
+     "name": "M08-head",
+     "level": 0,
+     "reason": "joint limits",
+     "detail": "possible only if the joints could turn further"
+    }
+   ],
+   "counts": {
+    "ik_reachable": 36,
+    "collision_free": 35,
+    "verified": 35,
+    "unreachable": 34
+   }
+  },
+  "best_single": {
+   "bases": [
+    [
+     0.3,
+     -0.1
+    ]
+   ],
+   "height": 0.55,
+   "report": [
+    {
+     "name": "M09-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.064
+    },
+    {
+     "name": "M10-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.05
+    },
+    {
+     "name": "M11-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.04
+    },
+    {
+     "name": "M12-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.033
+    },
+    {
+     "name": "M13-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027
+    },
+    {
+     "name": "M14-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.023
+    },
+    {
+     "name": "M15-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.02
+    },
+    {
+     "name": "C01+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.021
+    },
+    {
+     "name": "M16-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.024
+    },
+    {
+     "name": "C02+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027
+    },
+    {
+     "name": "C03+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.028
+    },
+    {
+     "name": "C04+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027
+    },
+    {
+     "name": "C05+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027
+    },
+    {
+     "name": "C06+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027
+    },
+    {
+     "name": "C07+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027
+    },
+    {
+     "name": "C08+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027
+    },
+    {
+     "name": "C09+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027
+    },
+    {
+     "name": "C10+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.028
+    },
+    {
+     "name": "C11+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.029
+    },
+    {
+     "name": "C12+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.03
+    },
+    {
+     "name": "C13+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.031
+    },
+    {
+     "name": "C14+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.034
+    },
+    {
+     "name": "C15+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.038
+    },
+    {
+     "name": "C16+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.046
+    },
+    {
+     "name": "C17+y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "C18+y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M16-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "C19+y",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M15-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M14-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M13-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M12-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M11-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M10-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M09-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M08-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M07-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M06-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M05-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M04-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M03-throat",
+     "level": 0,
+     "reason": "orientation",
+     "detail": "hand gets there but cannot point the probe along the hole"
+    },
+    {
+     "name": "M02-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.129
+    },
+    {
+     "name": "C19-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.131
+    },
+    {
+     "name": "M01-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.135
+    },
+    {
+     "name": "C18-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.142
+    },
+    {
+     "name": "C17-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.161
+    },
+    {
+     "name": "C16-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013
+    },
+    {
+     "name": "C15-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013
+    },
+    {
+     "name": "C14-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013
+    },
+    {
+     "name": "C13-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.015
+    },
+    {
+     "name": "C12-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.026
+    },
+    {
+     "name": "C11-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.05
+    },
+    {
+     "name": "C10-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.029
+    },
+    {
+     "name": "C09-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.023
+    },
+    {
+     "name": "C08-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.021
+    },
+    {
+     "name": "C07-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.021
+    },
+    {
+     "name": "C06-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.023
+    },
+    {
+     "name": "C05-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.026
+    },
+    {
+     "name": "C04-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.03
+    },
+    {
+     "name": "C03-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.035
+    },
+    {
+     "name": "C02-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.041
+    },
+    {
+     "name": "M01-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.047
+    },
+    {
+     "name": "C01-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.054
+    },
+    {
+     "name": "M02-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.07
+    },
+    {
+     "name": "M03-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.101
+    },
+    {
+     "name": "M04-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.041
+    },
+    {
+     "name": "M05-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.039
+    },
+    {
+     "name": "M06-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.035
+    },
+    {
+     "name": "M07-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.031
+    },
+    {
+     "name": "M08-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.026
+    }
+   ],
+   "counts": {
+    "ik_reachable": 53,
+    "collision_free": 53,
+    "verified": 53,
+    "unreachable": 17
+   }
+  },
+  "two_arms": {
+   "bases": [
+    [
+     0.3,
+     -0.1
+    ],
+    [
+     -0.9,
+     -0.0
+    ]
+   ],
+   "height": 0.55,
+   "report": [
+    {
+     "name": "M09-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.064,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M10-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.05,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M11-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.04,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M12-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.033,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M13-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M14-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.023,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M15-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.02,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C01+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.021,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M16-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.024,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C02+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C03+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.028,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C04+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C05+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C06+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C07+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C08+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C09+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C10+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.028,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C11+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.029,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C12+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.03,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C13+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.031,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C14+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.034,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C15+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.038,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C16+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.046,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C17+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.081,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "C18+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M16-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.012,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "C19+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M15-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.017,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M14-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.024,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M13-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.033,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M12-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "probe hits the frame",
+     "by": []
+    },
+    {
+     "name": "M11-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M10-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M09-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M08-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M07-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M06-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M05-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "probe hits the frame",
+     "by": []
+    },
+    {
+     "name": "M04-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.037,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M03-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.028,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M02-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.129,
+     "by": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "C19-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.131,
+     "by": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "M01-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.135,
+     "by": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "C18-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.142,
+     "by": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "C17-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.161,
+     "by": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "C16-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C15-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C14-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C13-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.015,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C12-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.026,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C11-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.05,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C10-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.029,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C09-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.023,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C08-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.021,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C07-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.021,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C06-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.023,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C05-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.026,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C04-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.03,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C03-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.035,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C02-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.041,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M01-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.047,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C01-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.054,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M02-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.07,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M03-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.101,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M04-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.041,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M05-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.039,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M06-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.035,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M07-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.031,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M08-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.026,
+     "by": [
+      0
+     ]
+    }
+   ],
+   "counts": {
+    "ik_reachable": 70,
+    "collision_free": 62,
+    "verified": 62,
+    "unreachable": 0
+   }
+  },
+  "movable_base": {
+   "bases": [
+    [
+     0.3,
+     -0.1
+    ],
+    [
+     -0.9,
+     -0.0
+    ]
+   ],
+   "height": 0.55,
+   "report": [
+    {
+     "name": "M09-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.064,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M10-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.05,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M11-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.04,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M12-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.033,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M13-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M14-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.023,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M15-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.02,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C01+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.021,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M16-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.024,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C02+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C03+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.028,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C04+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C05+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C06+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C07+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C08+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C09+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.027,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C10+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.028,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C11+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.029,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C12+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.03,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C13+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.031,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C14+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.034,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C15+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.038,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C16+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.046,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C17+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.081,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "C18+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M16-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.012,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "C19+y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M15-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.017,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M14-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.024,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M13-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.033,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M12-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "probe hits the frame",
+     "by": []
+    },
+    {
+     "name": "M11-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M10-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M09-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M08-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M07-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M06-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the racket",
+     "by": []
+    },
+    {
+     "name": "M05-throat",
+     "level": 1,
+     "reason": "collision",
+     "detail": "probe hits the frame",
+     "by": []
+    },
+    {
+     "name": "M04-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.037,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M03-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.028,
+     "by": [
+      1
+     ]
+    },
+    {
+     "name": "M02-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.129,
+     "by": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "C19-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.131,
+     "by": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "M01-throat",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.135,
+     "by": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "C18-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.142,
+     "by": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "C17-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.161,
+     "by": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "C16-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C15-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C14-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.013,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C13-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.015,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C12-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.026,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C11-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.05,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C10-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.029,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C09-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.023,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C08-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.021,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C07-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.021,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C06-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.023,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C05-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.026,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C04-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.03,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C03-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.035,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C02-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.041,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M01-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.047,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "C01-y",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.054,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M02-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.07,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M03-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.101,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M04-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.041,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M05-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.039,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M06-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.035,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M07-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.031,
+     "by": [
+      0
+     ]
+    },
+    {
+     "name": "M08-head",
+     "level": 3,
+     "reason": null,
+     "detail": null,
+     "max_offset_mm": 0.026,
+     "by": [
+      0
+     ]
+    }
+   ],
+   "counts": {
+    "ik_reachable": 70,
+    "collision_free": 62,
+    "verified": 62,
+    "unreachable": 0
+   }
+  }
+ },
+ "quick_screening": {
+  "-1.0,-0.4,0.1": 7,
+  "-1.0,-0.3,0.1": 8,
+  "-1.0,-0.2,0.1": 16,
+  "-1.0,-0.1,0.1": 7,
+  "-1.0,-0.0,0.1": 14,
+  "-1.0,0.1,0.1": 11,
+  "-1.0,0.2,0.1": 15,
+  "-1.0,0.3,0.1": 12,
+  "-1.0,0.4,0.1": 6,
+  "-0.9,-0.6,0.1": 6,
+  "-0.9,-0.5,0.1": 12,
+  "-0.9,-0.4,0.1": 9,
+  "-0.9,-0.3,0.1": 19,
+  "-0.9,-0.2,0.1": 19,
+  "-0.9,-0.1,0.1": 20,
+  "-0.9,-0.0,0.1": 19,
+  "-0.9,0.1,0.1": 20,
+  "-0.9,0.2,0.1": 19,
+  "-0.9,0.3,0.1": 18,
+  "-0.9,0.4,0.1": 17,
+  "-0.9,0.5,0.1": 4,
+  "-0.9,0.6,0.1": 8,
+  "-0.8,-0.7,0.1": 11,
+  "-0.8,-0.6,0.1": 11,
+  "-0.8,-0.5,0.1": 20,
+  "-0.8,-0.4,0.1": 21,
+  "-0.8,-0.3,0.1": 22,
+  "-0.8,-0.2,0.1": 24,
+  "-0.8,-0.1,0.1": 25,
+  "-0.8,-0.0,0.1": 26,
+  "-0.8,0.1,0.1": 25,
+  "-0.8,0.2,0.1": 24,
+  "-0.8,0.3,0.1": 22,
+  "-0.8,0.4,0.1": 21,
+  "-0.8,0.5,0.1": 20,
+  "-0.8,0.6,0.1": 15,
+  "-0.8,0.7,0.1": 7,
+  "-0.7,-0.8,0.1": 8,
+  "-0.7,-0.7,0.1": 16,
+  "-0.7,-0.6,0.1": 21,
+  "-0.7,-0.5,0.1": 24,
+  "-0.7,-0.4,0.1": 26,
+  "-0.7,-0.3,0.1": 27,
+  "-0.7,-0.2,0.1": 29,
+  "-0.7,-0.1,0.1": 28,
+  "-0.7,-0.0,0.1": 30,
+  "-0.7,0.1,0.1": 30,
+  "-0.7,0.2,0.1": 29,
+  "-0.7,0.3,0.1": 27,
+  "-0.7,0.4,0.1": 26,
+  "-0.7,0.5,0.1": 24,
+  "-0.7,0.6,0.1": 21,
+  "-0.7,0.7,0.1": 13,
+  "-0.7,0.8,0.1": 8,
+  "-0.6,-0.9,0.1": 6,
+  "-0.6,-0.8,0.1": 14,
+  "-0.6,-0.7,0.1": 22,
+  "-0.6,-0.6,0.1": 24,
+  "-0.6,-0.5,0.1": 28,
+  "-0.6,-0.4,0.1": 28,
+  "-0.6,-0.3,0.1": 32,
+  "-0.6,0.3,0.1": 32,
+  "-0.6,0.4,0.1": 29,
+  "-0.6,0.5,0.1": 28,
+  "-0.6,0.6,0.1": 24,
+  "-0.6,0.7,0.1": 21,
+  "-0.6,0.8,0.1": 14,
+  "-0.6,0.9,0.1": 8,
+  "-0.5,-0.9,0.1": 13,
+  "-0.5,-0.8,0.1": 19,
+  "-0.5,-0.7,0.1": 24,
+  "-0.5,-0.6,0.1": 28,
+  "-0.5,-0.5,0.1": 30,
+  "-0.5,-0.4,0.1": 32,
+  "-0.5,-0.3,0.1": 35,
+  "-0.5,0.3,0.1": 34,
+  "-0.5,0.4,0.1": 32,
+  "-0.5,0.5,0.1": 28,
+  "-0.5,0.6,0.1": 28,
+  "-0.5,0.7,0.1": 24,
+  "-0.5,0.8,0.1": 21,
+  "-0.5,0.9,0.1": 12,
+  "-0.4,-1.0,0.1": 7,
+  "-0.4,-0.9,0.1": 16,
+  "-0.4,-0.8,0.1": 18,
+  "-0.4,-0.7,0.1": 27,
+  "-0.4,-0.6,0.1": 30,
+  "-0.4,-0.5,0.1": 32,
+  "-0.4,-0.4,0.1": 35,
+  "-0.4,-0.3,0.1": 34,
+  "-0.4,0.3,0.1": 35,
+  "-0.4,0.4,0.1": 35,
+  "-0.4,0.5,0.1": 33,
+  "-0.4,0.6,0.1": 30,
+  "-0.4,0.7,0.1": 27,
+  "-0.4,0.8,0.1": 22,
+  "-0.4,0.9,0.1": 16,
+  "-0.4,1.0,0.1": 1,
+  "-0.3,-1.0,0.1": 6,
+  "-0.3,-0.9,0.1": 10,
+  "-0.3,-0.8,0.1": 25,
+  "-0.3,-0.7,0.1": 30,
+  "-0.3,-0.6,0.1": 32,
+  "-0.3,-0.5,0.1": 34,
+  "-0.3,-0.4,0.1": 32,
+  "-0.3,-0.3,0.1": 39,
+  "-0.3,0.3,0.1": 39,
+  "-0.3,0.4,0.1": 32,
+  "-0.3,0.5,0.1": 34,
+  "-0.3,0.6,0.1": 31,
+  "-0.3,0.7,0.1": 30,
+  "-0.3,0.8,0.1": 24,
+  "-0.3,0.9,0.1": 15,
+  "-0.3,1.0,0.1": 14,
+  "-0.2,-1.0,0.1": 9,
+  "-0.2,-0.9,0.1": 23,
+  "-0.2,-0.8,0.1": 26,
+  "-0.2,-0.7,0.1": 30,
+  "-0.2,-0.6,0.1": 31,
+  "-0.2,-0.5,0.1": 35,
+  "-0.2,-0.4,0.1": 35,
+  "-0.2,-0.3,0.1": 44,
+  "-0.2,0.3,0.1": 44,
+  "-0.2,0.4,0.1": 35,
+  "-0.2,0.5,0.1": 35,
+  "-0.2,0.6,0.1": 33,
+  "-0.2,0.7,0.1": 30,
+  "-0.2,0.8,0.1": 26,
+  "-0.2,0.9,0.1": 24,
+  "-0.2,1.0,0.1": 19,
+  "-0.1,-1.0,0.1": 13,
+  "-0.1,-0.9,0.1": 25,
+  "-0.1,-0.8,0.1": 28,
+  "-0.1,-0.7,0.1": 31,
+  "-0.1,-0.6,0.1": 34,
+  "-0.1,-0.5,0.1": 32,
+  "-0.1,-0.4,0.1": 36,
+  "-0.1,-0.3,0.1": 47,
+  "-0.1,0.3,0.1": 47,
+  "-0.1,0.4,0.1": 36,
+  "-0.1,0.5,0.1": 33,
+  "-0.1,0.6,0.1": 34,
+  "-0.1,0.7,0.1": 31,
+  "-0.1,0.8,0.1": 27,
+  "-0.1,0.9,0.1": 18,
+  "-0.1,1.0,0.1": 10,
+  "-0.0,-1.0,0.1": 18,
+  "-0.0,-0.9,0.1": 25,
+  "-0.0,-0.8,0.1": 27,
+  "-0.0,-0.7,0.1": 31,
+  "-0.0,-0.6,0.1": 33,
+  "-0.0,-0.5,0.1": 31,
+  "-0.0,-0.4,0.1": 39,
+  "-0.0,-0.3,0.1": 47,
+  "-0.0,0.3,0.1": 47,
+  "-0.0,0.4,0.1": 38,
+  "-0.0,0.5,0.1": 31,
+  "-0.0,0.6,0.1": 33,
+  "-0.0,0.7,0.1": 31,
+  "-0.0,0.8,0.1": 27,
+  "-0.0,0.9,0.1": 23,
+  "-0.0,1.0,0.1": 18,
+  "0.1,-1.0,0.1": 12,
+  "0.1,-0.9,0.1": 18,
+  "0.1,-0.8,0.1": 27,
+  "0.1,-0.7,0.1": 31,
+  "0.1,-0.6,0.1": 34,
+  "0.1,-0.5,0.1": 33,
+  "0.1,-0.4,0.1": 37,
+  "0.1,-0.3,0.1": 47,
+  "0.1,0.3,0.1": 47,
+  "0.1,0.4,0.1": 35,
+  "0.1,0.5,0.1": 32,
+  "0.1,0.6,0.1": 34,
+  "0.1,0.7,0.1": 31,
+  "0.1,0.8,0.1": 28,
+  "0.1,0.9,0.1": 25,
+  "0.1,1.0,0.1": 13,
+  "0.2,-1.0,0.1": 16,
+  "0.2,-0.9,0.1": 24,
+  "0.2,-0.8,0.1": 26,
+  "0.2,-0.7,0.1": 30,
+  "0.2,-0.6,0.1": 33,
+  "0.2,-0.5,0.1": 35,
+  "0.2,-0.4,0.1": 36,
+  "0.2,-0.3,0.1": 44,
+  "0.2,0.3,0.1": 44,
+  "0.2,0.4,0.1": 32,
+  "0.2,0.5,0.1": 35,
+  "0.2,0.6,0.1": 31,
+  "0.2,0.7,0.1": 30,
+  "0.2,0.8,0.1": 26,
+  "0.2,0.9,0.1": 23,
+  "0.2,1.0,0.1": 15,
+  "0.3,-1.0,0.1": 8,
+  "0.3,-0.9,0.1": 15,
+  "0.3,-0.8,0.1": 24,
+  "0.3,-0.7,0.1": 30,
+  "0.3,-0.6,0.1": 31,
+  "0.3,-0.5,0.1": 35,
+  "0.3,-0.4,0.1": 33,
+  "0.3,-0.3,0.1": 39,
+  "0.3,-0.2,0.1": 47,
+  "0.3,-0.1,0.1": 52,
+  "0.3,0.1,0.1": 52,
+  "0.3,0.2,0.1": 47,
+  "0.3,0.3,0.1": 38,
+  "0.3,0.4,0.1": 30,
+  "0.3,0.5,0.1": 35,
+  "0.3,0.6,0.1": 31,
+  "0.3,0.7,0.1": 30,
+  "0.3,0.8,0.1": 25,
+  "0.3,0.9,0.1": 10,
+  "0.3,1.0,0.1": 6,
+  "0.4,-1.0,0.1": 0,
+  "0.4,-0.9,0.1": 16,
+  "0.4,-0.8,0.1": 22,
+  "0.4,-0.7,0.1": 27,
+  "0.4,-0.6,0.1": 29,
+  "0.4,-0.5,0.1": 33,
+  "0.4,-0.4,0.1": 35,
+  "0.4,-0.3,0.1": 35,
+  "0.4,-0.2,0.1": 40,
+  "0.4,-0.1,0.1": 46,
+  "0.4,-0.0,0.1": 47,
+  "0.4,0.1,0.1": 44,
+  "0.4,0.2,0.1": 38,
+  "0.4,0.3,0.1": 35,
+  "0.4,0.4,0.1": 35,
+  "0.4,0.5,0.1": 32,
+  "0.4,0.6,0.1": 28,
+  "0.4,0.7,0.1": 24,
+  "0.4,0.8,0.1": 17,
+  "0.4,0.9,0.1": 16,
+  "0.4,1.0,0.1": 7,
+  "0.5,-0.9,0.1": 15,
+  "0.5,-0.8,0.1": 21,
+  "0.5,-0.7,0.1": 24,
+  "0.5,-0.6,0.1": 26,
+  "0.5,-0.5,0.1": 28,
+  "0.5,-0.4,0.1": 32,
+  "0.5,-0.3,0.1": 34,
+  "0.5,-0.2,0.1": 33,
+  "0.5,-0.1,0.1": 36,
+  "0.5,-0.0,0.1": 35,
+  "0.5,0.1,0.1": 36,
+  "0.5,0.2,0.1": 33,
+  "0.5,0.3,0.1": 35,
+  "0.5,0.4,0.1": 32,
+  "0.5,0.5,0.1": 28,
+  "0.5,0.6,0.1": 26,
+  "0.5,0.7,0.1": 18,
+  "0.5,0.8,0.1": 19,
+  "0.5,0.9,0.1": 13,
+  "0.6,-0.9,0.1": 10,
+  "0.6,-0.8,0.1": 14,
+  "0.6,-0.7,0.1": 20,
+  "0.6,-0.6,0.1": 23,
+  "0.6,-0.5,0.1": 26,
+  "0.6,-0.4,0.1": 30,
+  "0.6,-0.3,0.1": 32,
+  "0.6,-0.2,0.1": 33,
+  "0.6,-0.1,0.1": 35,
+  "0.6,-0.0,0.1": 34,
+  "0.6,0.1,0.1": 34,
+  "0.6,0.2,0.1": 33,
+  "0.6,0.3,0.1": 32,
+  "0.6,0.4,0.1": 28,
+  "0.6,0.5,0.1": 25,
+  "0.6,0.6,0.1": 24,
+  "0.6,0.7,0.1": 21,
+  "0.6,0.8,0.1": 14,
+  "0.6,0.9,0.1": 6,
+  "0.7,-0.8,0.1": 8,
+  "0.7,-0.7,0.1": 12,
+  "0.7,-0.6,0.1": 19,
+  "0.7,-0.5,0.1": 22,
+  "0.7,-0.4,0.1": 24,
+  "0.7,-0.3,0.1": 27,
+  "0.7,-0.2,0.1": 29,
+  "0.7,-0.1,0.1": 29,
+  "0.7,-0.0,0.1": 30,
+  "0.7,0.1,0.1": 30,
+  "0.7,0.2,0.1": 29,
+  "0.7,0.3,0.1": 24,
+  "0.7,0.4,0.1": 26,
+  "0.7,0.5,0.1": 20,
+  "0.7,0.6,0.1": 22,
+  "0.7,0.7,0.1": 15,
+  "0.7,0.8,0.1": 8,
+  "0.8,-0.7,0.1": 7,
+  "0.8,-0.6,0.1": 13,
+  "0.8,-0.5,0.1": 19,
+  "0.8,-0.4,0.1": 19,
+  "0.8,-0.3,0.1": 21,
+  "0.8,-0.2,0.1": 21,
+  "0.8,-0.1,0.1": 24,
+  "0.8,-0.0,0.1": 26,
+  "0.8,0.1,0.1": 25,
+  "0.8,0.2,0.1": 24,
+  "0.8,0.3,0.1": 23,
+  "0.8,0.4,0.1": 21,
+  "0.8,0.5,0.1": 21,
+  "0.8,0.6,0.1": 12,
+  "0.8,0.7,0.1": 11,
+  "0.9,-0.6,0.1": 9,
+  "0.9,-0.5,0.1": 7,
+  "0.9,-0.4,0.1": 13,
+  "0.9,-0.3,0.1": 18,
+  "0.9,-0.2,0.1": 19,
+  "0.9,-0.1,0.1": 20,
+  "0.9,-0.0,0.1": 19,
+  "0.9,0.1,0.1": 20,
+  "0.9,0.2,0.1": 20,
+  "0.9,0.3,0.1": 17,
+  "0.9,0.4,0.1": 9,
+  "0.9,0.5,0.1": 15,
+  "0.9,0.6,0.1": 6,
+  "1.0,-0.4,0.1": 2,
+  "1.0,-0.3,0.1": 12,
+  "1.0,-0.2,0.1": 14,
+  "1.0,-0.1,0.1": 10,
+  "1.0,-0.0,0.1": 10,
+  "1.0,0.1,0.1": 10,
+  "1.0,0.2,0.1": 9,
+  "1.0,0.3,0.1": 8,
+  "1.0,0.4,0.1": 6,
+  "-1.0,-0.4,0.25": 12,
+  "-1.0,-0.3,0.25": 13,
+  "-1.0,-0.2,0.25": 14,
+  "-1.0,-0.1,0.25": 16,
+  "-1.0,-0.0,0.25": 16,
+  "-1.0,0.1,0.25": 15,
+  "-1.0,0.2,0.25": 14,
+  "-1.0,0.3,0.25": 13,
+  "-1.0,0.4,0.25": 14,
+  "-0.9,-0.6,0.25": 14,
+  "-0.9,-0.5,0.25": 15,
+  "-0.9,-0.4,0.25": 18,
+  "-0.9,-0.3,0.25": 17,
+  "-0.9,-0.2,0.25": 20,
+  "-0.9,-0.1,0.25": 18,
+  "-0.9,-0.0,0.25": 20,
+  "-0.9,0.1,0.25": 19,
+  "-0.9,0.2,0.25": 18,
+  "-0.9,0.3,0.25": 16,
+  "-0.9,0.4,0.25": 17,
+  "-0.9,0.5,0.25": 15,
+  "-0.9,0.6,0.25": 14,
+  "-0.8,-0.7,0.25": 15,
+  "-0.8,-0.6,0.25": 18,
+  "-0.8,-0.5,0.25": 21,
+  "-0.8,-0.4,0.25": 21,
+  "-0.8,-0.3,0.25": 22,
+  "-0.8,-0.2,0.25": 23,
+  "-0.8,-0.1,0.25": 25,
+  "-0.8,-0.0,0.25": 25,
+  "-0.8,0.1,0.25": 25,
+  "-0.8,0.2,0.25": 24,
+  "-0.8,0.3,0.25": 22,
+  "-0.8,0.4,0.25": 20,
+  "-0.8,0.5,0.25": 18,
+  "-0.8,0.6,0.25": 18,
+  "-0.8,0.7,0.25": 16,
+  "-0.7,-0.8,0.25": 14,
+  "-0.7,-0.7,0.25": 18,
+  "-0.7,-0.6,0.25": 21,
+  "-0.7,-0.5,0.25": 23,
+  "-0.7,-0.4,0.25": 26,
+  "-0.7,-0.3,0.25": 29,
+  "-0.7,-0.2,0.25": 29,
+  "-0.7,-0.1,0.25": 30,
+  "-0.7,-0.0,0.25": 28,
+  "-0.7,0.1,0.25": 29,
+  "-0.7,0.2,0.25": 29,
+  "-0.7,0.3,0.25": 29,
+  "-0.7,0.4,0.25": 27,
+  "-0.7,0.5,0.25": 25,
+  "-0.7,0.6,0.25": 20,
+  "-0.7,0.7,0.25": 18,
+  "-0.7,0.8,0.25": 14,
+  "-0.6,-0.9,0.25": 13,
+  "-0.6,-0.8,0.25": 18,
+  "-0.6,-0.7,0.25": 21,
+  "-0.6,-0.6,0.25": 23,
+  "-0.6,-0.5,0.25": 28,
+  "-0.6,-0.4,0.25": 30,
+  "-0.6,-0.3,0.25": 28,
+  "-0.6,0.3,0.25": 29,
+  "-0.6,0.4,0.25": 27,
+  "-0.6,0.5,0.25": 28,
+  "-0.6,0.6,0.25": 26,
+  "-0.6,0.7,0.25": 21,
+  "-0.6,0.8,0.25": 17,
+  "-0.6,0.9,0.25": 14,
+  "-0.5,-0.9,0.25": 16,
+  "-0.5,-0.8,0.25": 21,
+  "-0.5,-0.7,0.25": 22,
+  "-0.5,-0.6,0.25": 26,
+  "-0.5,-0.5,0.25": 28,
+  "-0.5,-0.4,0.25": 30,
+  "-0.5,-0.3,0.25": 29,
+  "-0.5,0.3,0.25": 32,
+  "-0.5,0.4,0.25": 29,
+  "-0.5,0.5,0.25": 30,
+  "-0.5,0.6,0.25": 26,
+  "-0.5,0.7,0.25": 23,
+  "-0.5,0.8,0.25": 19,
+  "-0.5,0.9,0.25": 15,
+  "-0.4,-1.0,0.25": 15,
+  "-0.4,-0.9,0.25": 17,
+  "-0.4,-0.8,0.25": 25,
+  "-0.4,-0.7,0.25": 25,
+  "-0.4,-0.6,0.25": 31,
+  "-0.4,-0.5,0.25": 31,
+  "-0.4,-0.4,0.25": 27,
+  "-0.4,-0.3,0.25": 35,
+  "-0.4,0.3,0.25": 32,
+  "-0.4,0.4,0.25": 30,
+  "-0.4,0.5,0.25": 29,
+  "-0.4,0.6,0.25": 27,
+  "-0.4,0.7,0.25": 26,
+  "-0.4,0.8,0.25": 24,
+  "-0.4,0.9,0.25": 20,
+  "-0.4,1.0,0.25": 14,
+  "-0.3,-1.0,0.25": 16,
+  "-0.3,-0.9,0.25": 21,
+  "-0.3,-0.8,0.25": 23,
+  "-0.3,-0.7,0.25": 30,
+  "-0.3,-0.6,0.25": 30,
+  "-0.3,-0.5,0.25": 25,
+  "-0.3,-0.4,0.25": 27,
+  "-0.3,-0.3,0.25": 32,
+  "-0.3,0.3,0.25": 33,
+  "-0.3,0.4,0.25": 27,
+  "-0.3,0.5,0.25": 27,
+  "-0.3,0.6,0.25": 31,
+  "-0.3,0.7,0.25": 30,
+  "-0.3,0.8,0.25": 27,
+  "-0.3,0.9,0.25": 20,
+  "-0.3,1.0,0.25": 17,
+  "-0.2,-1.0,0.25": 19,
+  "-0.2,-0.9,0.25": 22,
+  "-0.2,-0.8,0.25": 23,
+  "-0.2,-0.7,0.25": 28,
+  "-0.2,-0.6,0.25": 28,
+  "-0.2,-0.5,0.25": 25,
+  "-0.2,-0.4,0.25": 26,
+  "-0.2,-0.3,0.25": 36,
+  "-0.2,0.3,0.25": 35,
+  "-0.2,0.4,0.25": 27,
+  "-0.2,0.5,0.25": 26,
+  "-0.2,0.6,0.25": 27,
+  "-0.2,0.7,0.25": 31,
+  "-0.2,0.8,0.25": 24,
+  "-0.2,0.9,0.25": 20,
+  "-0.2,1.0,0.25": 16,
+  "-0.1,-1.0,0.25": 17,
+  "-0.1,-0.9,0.25": 23,
+  "-0.1,-0.8,0.25": 23,
+  "-0.1,-0.7,0.25": 31,
+  "-0.1,-0.6,0.25": 25,
+  "-0.1,-0.5,0.25": 28,
+  "-0.1,-0.4,0.25": 29,
+  "-0.1,-0.3,0.25": 38,
+  "-0.1,0.3,0.25": 40,
+  "-0.1,0.4,0.25": 28,
+  "-0.1,0.5,0.25": 26,
+  "-0.1,0.6,0.25": 26,
+  "-0.1,0.7,0.25": 29,
+  "-0.1,0.8,0.25": 24,
+  "-0.1,0.9,0.25": 20,
+  "-0.1,1.0,0.25": 19,
+  "-0.0,-1.0,0.25": 18,
+  "-0.0,-0.9,0.25": 20,
+  "-0.0,-0.8,0.25": 26,
+  "-0.0,-0.7,0.25": 29,
+  "-0.0,-0.6,0.25": 26,
+  "-0.0,-0.5,0.25": 25,
+  "-0.0,-0.4,0.25": 29,
+  "-0.0,-0.3,0.25": 44,
+  "-0.0,0.3,0.25": 41,
+  "-0.0,0.4,0.25": 29,
+  "-0.0,0.5,0.25": 25,
+  "-0.0,0.6,0.25": 26,
+  "-0.0,0.7,0.25": 29,
+  "-0.0,0.8,0.25": 26,
+  "-0.0,0.9,0.25": 20,
+  "-0.0,1.0,0.25": 18,
+  "0.1,-1.0,0.25": 19,
+  "0.1,-0.9,0.25": 20,
+  "0.1,-0.8,0.25": 24,
+  "0.1,-0.7,0.25": 29,
+  "0.1,-0.6,0.25": 26,
+  "0.1,-0.5,0.25": 29,
+  "0.1,-0.4,0.25": 28,
+  "0.1,-0.3,0.25": 40,
+  "0.1,0.3,0.25": 38,
+  "0.1,0.4,0.25": 29,
+  "0.1,0.5,0.25": 28,
+  "0.1,0.6,0.25": 25,
+  "0.1,0.7,0.25": 31,
+  "0.1,0.8,0.25": 23,
+  "0.1,0.9,0.25": 23,
+  "0.1,1.0,0.25": 17,
+  "0.2,-1.0,0.25": 16,
+  "0.2,-0.9,0.25": 20,
+  "0.2,-0.8,0.25": 23,
+  "0.2,-0.7,0.25": 30,
+  "0.2,-0.6,0.25": 27,
+  "0.2,-0.5,0.25": 27,
+  "0.2,-0.4,0.25": 27,
+  "0.2,-0.3,0.25": 34,
+  "0.2,0.3,0.25": 35,
+  "0.2,0.4,0.25": 27,
+  "0.2,0.5,0.25": 26,
+  "0.2,0.6,0.25": 28,
+  "0.2,0.7,0.25": 27,
+  "0.2,0.8,0.25": 22,
+  "0.2,0.9,0.25": 22,
+  "0.2,1.0,0.25": 19,
+  "0.3,-1.0,0.25": 17,
+  "0.3,-0.9,0.25": 20,
+  "0.3,-0.8,0.25": 27,
+  "0.3,-0.7,0.25": 30,
+  "0.3,-0.6,0.25": 31,
+  "0.3,-0.5,0.25": 27,
+  "0.3,-0.4,0.25": 27,
+  "0.3,-0.3,0.25": 33,
+  "0.3,-0.2,0.25": 39,
+  "0.3,-0.1,0.25": 50,
+  "0.3,0.1,0.25": 49,
+  "0.3,0.2,0.25": 43,
+  "0.3,0.3,0.25": 31,
+  "0.3,0.4,0.25": 26,
+  "0.3,0.5,0.25": 25,
+  "0.3,0.6,0.25": 30,
+  "0.3,0.7,0.25": 30,
+  "0.3,0.8,0.25": 23,
+  "0.3,0.9,0.25": 21,
+  "0.3,1.0,0.25": 16,
+  "0.4,-1.0,0.25": 14,
+  "0.4,-0.9,0.25": 20,
+  "0.4,-0.8,0.25": 24,
+  "0.4,-0.7,0.25": 26,
+  "0.4,-0.6,0.25": 27,
+  "0.4,-0.5,0.25": 30,
+  "0.4,-0.4,0.25": 28,
+  "0.4,-0.3,0.25": 32,
+  "0.4,-0.2,0.25": 34,
+  "0.4,-0.1,0.25": 38,
+  "0.4,-0.0,0.25": 40,
+  "0.4,0.1,0.25": 39,
+  "0.4,0.2,0.25": 34,
+  "0.4,0.3,0.25": 35,
+  "0.4,0.4,0.25": 28,
+  "0.4,0.5,0.25": 31,
+  "0.4,0.6,0.25": 31,
+  "0.4,0.7,0.25": 25,
+  "0.4,0.8,0.25": 25,
+  "0.4,0.9,0.25": 17,
+  "0.4,1.0,0.25": 15,
+  "0.5,-0.9,0.25": 15,
+  "0.5,-0.8,0.25": 18,
+  "0.5,-0.7,0.25": 23,
+  "0.5,-0.6,0.25": 26,
+  "0.5,-0.5,0.25": 28,
+  "0.5,-0.4,0.25": 29,
+  "0.5,-0.3,0.25": 30,
+  "0.5,-0.2,0.25": 31,
+  "0.5,-0.1,0.25": 33,
+  "0.5,-0.0,0.25": 33,
+  "0.5,0.1,0.25": 35,
+  "0.5,0.2,0.25": 33,
+  "0.5,0.3,0.25": 29,
+  "0.5,0.4,0.25": 29,
+  "0.5,0.5,0.25": 28,
+  "0.5,0.6,0.25": 29,
+  "0.5,0.7,0.25": 22,
+  "0.5,0.8,0.25": 21,
+  "0.5,0.9,0.25": 16,
+  "0.6,-0.9,0.25": 14,
+  "0.6,-0.8,0.25": 17,
+  "0.6,-0.7,0.25": 20,
+  "0.6,-0.6,0.25": 26,
+  "0.6,-0.5,0.25": 28,
+  "0.6,-0.4,0.25": 29,
+  "0.6,-0.3,0.25": 29,
+  "0.6,-0.2,0.25": 29,
+  "0.6,-0.1,0.25": 31,
+  "0.6,-0.0,0.25": 36,
+  "0.6,0.1,0.25": 30,
+  "0.6,0.2,0.25": 29,
+  "0.6,0.3,0.25": 28,
+  "0.6,0.4,0.25": 28,
+  "0.6,0.5,0.25": 28,
+  "0.6,0.6,0.25": 24,
+  "0.6,0.7,0.25": 21,
+  "0.6,0.8,0.25": 18,
+  "0.6,0.9,0.25": 13,
+  "0.7,-0.8,0.25": 14,
+  "0.7,-0.7,0.25": 18,
+  "0.7,-0.6,0.25": 20,
+  "0.7,-0.5,0.25": 25,
+  "0.7,-0.4,0.25": 27,
+  "0.7,-0.3,0.25": 29,
+  "0.7,-0.2,0.25": 28,
+  "0.7,-0.1,0.25": 29,
+  "0.7,-0.0,0.25": 28,
+  "0.7,0.1,0.25": 29,
+  "0.7,0.2,0.25": 28,
+  "0.7,0.3,0.25": 29,
+  "0.7,0.4,0.25": 26,
+  "0.7,0.5,0.25": 24,
+  "0.7,0.6,0.25": 19,
+  "0.7,0.7,0.25": 18,
+  "0.7,0.8,0.25": 14,
+  "0.8,-0.7,0.25": 16,
+  "0.8,-0.6,0.25": 17,
+  "0.8,-0.5,0.25": 18,
+  "0.8,-0.4,0.25": 20,
+  "0.8,-0.3,0.25": 22,
+  "0.8,-0.2,0.25": 24,
+  "0.8,-0.1,0.25": 25,
+  "0.8,-0.0,0.25": 25,
+  "0.8,0.1,0.25": 25,
+  "0.8,0.2,0.25": 24,
+  "0.8,0.3,0.25": 24,
+  "0.8,0.4,0.25": 19,
+  "0.8,0.5,0.25": 20,
+  "0.8,0.6,0.25": 18,
+  "0.8,0.7,0.25": 15,
+  "0.9,-0.6,0.25": 14,
+  "0.9,-0.5,0.25": 15,
+  "0.9,-0.4,0.25": 17,
+  "0.9,-0.3,0.25": 16,
+  "0.9,-0.2,0.25": 18,
+  "0.9,-0.1,0.25": 19,
+  "0.9,-0.0,0.25": 20,
+  "0.9,0.1,0.25": 17,
+  "0.9,0.2,0.25": 19,
+  "0.9,0.3,0.25": 15,
+  "0.9,0.4,0.25": 14,
+  "0.9,0.5,0.25": 15,
+  "0.9,0.6,0.25": 11,
+  "1.0,-0.4,0.25": 14,
+  "1.0,-0.3,0.25": 13,
+  "1.0,-0.2,0.25": 14,
+  "1.0,-0.1,0.25": 15,
+  "1.0,-0.0,0.25": 16,
+  "1.0,0.1,0.25": 16,
+  "1.0,0.2,0.25": 13,
+  "1.0,0.3,0.25": 12,
+  "1.0,0.4,0.25": 13,
+  "-1.0,-0.4,0.4": 14,
+  "-1.0,-0.3,0.4": 15,
+  "-1.0,-0.2,0.4": 16,
+  "-1.0,-0.1,0.4": 16,
+  "-1.0,-0.0,0.4": 16,
+  "-1.0,0.1,0.4": 16,
+  "-1.0,0.2,0.4": 16,
+  "-1.0,0.3,0.4": 14,
+  "-1.0,0.4,0.4": 14,
+  "-0.9,-0.6,0.4": 13,
+  "-0.9,-0.5,0.4": 16,
+  "-0.9,-0.4,0.4": 19,
+  "-0.9,-0.3,0.4": 19,
+  "-0.9,-0.2,0.4": 19,
+  "-0.9,-0.1,0.4": 20,
+  "-0.9,-0.0,0.4": 20,
+  "-0.9,0.1,0.4": 20,
+  "-0.9,0.2,0.4": 19,
+  "-0.9,0.3,0.4": 19,
+  "-0.9,0.4,0.4": 18,
+  "-0.9,0.5,0.4": 15,
+  "-0.9,0.6,0.4": 13,
+  "-0.8,-0.7,0.4": 16,
+  "-0.8,-0.6,0.4": 19,
+  "-0.8,-0.5,0.4": 20,
+  "-0.8,-0.4,0.4": 22,
+  "-0.8,-0.3,0.4": 24,
+  "-0.8,-0.2,0.4": 25,
+  "-0.8,-0.1,0.4": 27,
+  "-0.8,-0.0,0.4": 26,
+  "-0.8,0.1,0.4": 27,
+  "-0.8,0.2,0.4": 26,
+  "-0.8,0.3,0.4": 24,
+  "-0.8,0.4,0.4": 22,
+  "-0.8,0.5,0.4": 20,
+  "-0.8,0.6,0.4": 19,
+  "-0.8,0.7,0.4": 15,
+  "-0.7,-0.8,0.4": 16,
+  "-0.7,-0.7,0.4": 18,
+  "-0.7,-0.6,0.4": 19,
+  "-0.7,-0.5,0.4": 25,
+  "-0.7,-0.4,0.4": 27,
+  "-0.7,-0.3,0.4": 29,
+  "-0.7,-0.2,0.4": 30,
+  "-0.7,-0.1,0.4": 32,
+  "-0.7,-0.0,0.4": 32,
+  "-0.7,0.1,0.4": 32,
+  "-0.7,0.2,0.4": 30,
+  "-0.7,0.3,0.4": 29,
+  "-0.7,0.4,0.4": 27,
+  "-0.7,0.5,0.4": 25,
+  "-0.7,0.6,0.4": 21,
+  "-0.7,0.7,0.4": 18,
+  "-0.7,0.8,0.4": 17,
+  "-0.6,-0.9,0.4": 15,
+  "-0.6,-0.8,0.4": 18,
+  "-0.6,-0.7,0.4": 21,
+  "-0.6,-0.6,0.4": 25,
+  "-0.6,-0.5,0.4": 28,
+  "-0.6,-0.4,0.4": 30,
+  "-0.6,-0.3,0.4": 33,
+  "-0.6,0.3,0.4": 33,
+  "-0.6,0.4,0.4": 30,
+  "-0.6,0.5,0.4": 28,
+  "-0.6,0.6,0.4": 25,
+  "-0.6,0.7,0.4": 22,
+  "-0.6,0.8,0.4": 18,
+  "-0.6,0.9,0.4": 15,
+  "-0.5,-0.9,0.4": 19,
+  "-0.5,-0.8,0.4": 22,
+  "-0.5,-0.7,0.4": 25,
+  "-0.5,-0.6,0.4": 29,
+  "-0.5,-0.5,0.4": 32,
+  "-0.5,-0.4,0.4": 34,
+  "-0.5,-0.3,0.4": 29,
+  "-0.5,0.3,0.4": 32,
+  "-0.5,0.4,0.4": 34,
+  "-0.5,0.5,0.4": 32,
+  "-0.5,0.6,0.4": 29,
+  "-0.5,0.7,0.4": 25,
+  "-0.5,0.8,0.4": 22,
+  "-0.5,0.9,0.4": 17,
+  "-0.4,-1.0,0.4": 16,
+  "-0.4,-0.9,0.4": 19,
+  "-0.4,-0.8,0.4": 24,
+  "-0.4,-0.7,0.4": 28,
+  "-0.4,-0.6,0.4": 32,
+  "-0.4,-0.5,0.4": 35,
+  "-0.4,-0.4,0.4": 30,
+  "-0.4,-0.3,0.4": 31,
+  "-0.4,0.3,0.4": 30,
+  "-0.4,0.4,0.4": 31,
+  "-0.4,0.5,0.4": 35,
+  "-0.4,0.6,0.4": 32,
+  "-0.4,0.7,0.4": 28,
+  "-0.4,0.8,0.4": 24,
+  "-0.4,0.9,0.4": 20,
+  "-0.4,1.0,0.4": 16,
+  "-0.3,-1.0,0.4": 18,
+  "-0.3,-0.9,0.4": 22,
+  "-0.3,-0.8,0.4": 26,
+  "-0.3,-0.7,0.4": 29,
+  "-0.3,-0.6,0.4": 33,
+  "-0.3,-0.5,0.4": 29,
+  "-0.3,-0.4,0.4": 32,
+  "-0.3,-0.3,0.4": 33,
+  "-0.3,0.3,0.4": 33,
+  "-0.3,0.4,0.4": 28,
+  "-0.3,0.5,0.4": 31,
+  "-0.3,0.6,0.4": 33,
+  "-0.3,0.7,0.4": 29,
+  "-0.3,0.8,0.4": 26,
+  "-0.3,0.9,0.4": 21,
+  "-0.3,1.0,0.4": 18,
+  "-0.2,-1.0,0.4": 19,
+  "-0.2,-0.9,0.4": 21,
+  "-0.2,-0.8,0.4": 27,
+  "-0.2,-0.7,0.4": 32,
+  "-0.2,-0.6,0.4": 34,
+  "-0.2,-0.5,0.4": 28,
+  "-0.2,-0.4,0.4": 28,
+  "-0.2,-0.3,0.4": 38,
+  "-0.2,0.3,0.4": 39,
+  "-0.2,0.4,0.4": 27,
+  "-0.2,0.5,0.4": 28,
+  "-0.2,0.6,0.4": 34,
+  "-0.2,0.7,0.4": 32,
+  "-0.2,0.8,0.4": 27,
+  "-0.2,0.9,0.4": 23,
+  "-0.2,1.0,0.4": 19,
+  "-0.1,-1.0,0.4": 20,
+  "-0.1,-0.9,0.4": 23,
+  "-0.1,-0.8,0.4": 27,
+  "-0.1,-0.7,0.4": 32,
+  "-0.1,-0.6,0.4": 34,
+  "-0.1,-0.5,0.4": 27,
+  "-0.1,-0.4,0.4": 27,
+  "-0.1,-0.3,0.4": 40,
+  "-0.1,0.3,0.4": 49,
+  "-0.1,0.4,0.4": 27,
+  "-0.1,0.5,0.4": 27,
+  "-0.1,0.6,0.4": 34,
+  "-0.1,0.7,0.4": 32,
+  "-0.1,0.8,0.4": 27,
+  "-0.1,0.9,0.4": 24,
+  "-0.1,1.0,0.4": 21,
+  "-0.0,-1.0,0.4": 20,
+  "-0.0,-0.9,0.4": 24,
+  "-0.0,-0.8,0.4": 28,
+  "-0.0,-0.7,0.4": 33,
+  "-0.0,-0.6,0.4": 34,
+  "-0.0,-0.5,0.4": 30,
+  "-0.0,-0.4,0.4": 28,
+  "-0.0,-0.3,0.4": 51,
+  "-0.0,0.3,0.4": 50,
+  "-0.0,0.4,0.4": 28,
+  "-0.0,0.5,0.4": 30,
+  "-0.0,0.6,0.4": 34,
+  "-0.0,0.7,0.4": 33,
+  "-0.0,0.8,0.4": 28,
+  "-0.0,0.9,0.4": 24,
+  "-0.0,1.0,0.4": 20,
+  "0.1,-1.0,0.4": 21,
+  "0.1,-0.9,0.4": 24,
+  "0.1,-0.8,0.4": 27,
+  "0.1,-0.7,0.4": 32,
+  "0.1,-0.6,0.4": 34,
+  "0.1,-0.5,0.4": 27,
+  "0.1,-0.4,0.4": 28,
+  "0.1,-0.3,0.4": 47,
+  "0.1,0.3,0.4": 44,
+  "0.1,0.4,0.4": 27,
+  "0.1,0.5,0.4": 24,
+  "0.1,0.6,0.4": 34,
+  "0.1,0.7,0.4": 32,
+  "0.1,0.8,0.4": 27,
+  "0.1,0.9,0.4": 23,
+  "0.1,1.0,0.4": 20,
+  "0.2,-1.0,0.4": 18,
+  "0.2,-0.9,0.4": 23,
+  "0.2,-0.8,0.4": 27,
+  "0.2,-0.7,0.4": 31,
+  "0.2,-0.6,0.4": 34,
+  "0.2,-0.5,0.4": 29,
+  "0.2,-0.4,0.4": 27,
+  "0.2,-0.3,0.4": 39,
+  "0.2,0.3,0.4": 38,
+  "0.2,0.4,0.4": 28,
+  "0.2,0.5,0.4": 27,
+  "0.2,0.6,0.4": 34,
+  "0.2,0.7,0.4": 31,
+  "0.2,0.8,0.4": 27,
+  "0.2,0.9,0.4": 21,
+  "0.2,1.0,0.4": 18,
+  "0.3,-1.0,0.4": 18,
+  "0.3,-0.9,0.4": 21,
+  "0.3,-0.8,0.4": 26,
+  "0.3,-0.7,0.4": 29,
+  "0.3,-0.6,0.4": 33,
+  "0.3,-0.5,0.4": 30,
+  "0.3,-0.4,0.4": 28,
+  "0.3,-0.3,0.4": 32,
+  "0.3,-0.2,0.4": 43,
+  "0.3,-0.1,0.4": 55,
+  "0.3,0.1,0.4": 55,
+  "0.3,0.2,0.4": 41,
+  "0.3,0.3,0.4": 31,
+  "0.3,0.4,0.4": 32,
+  "0.3,0.5,0.4": 29,
+  "0.3,0.6,0.4": 33,
+  "0.3,0.7,0.4": 29,
+  "0.3,0.8,0.4": 26,
+  "0.3,0.9,0.4": 22,
+  "0.3,1.0,0.4": 18,
+  "0.4,-1.0,0.4": 16,
+  "0.4,-0.9,0.4": 20,
+  "0.4,-0.8,0.4": 24,
+  "0.4,-0.7,0.4": 28,
+  "0.4,-0.6,0.4": 32,
+  "0.4,-0.5,0.4": 35,
+  "0.4,-0.4,0.4": 31,
+  "0.4,-0.3,0.4": 30,
+  "0.4,-0.2,0.4": 34,
+  "0.4,-0.1,0.4": 42,
+  "0.4,-0.0,0.4": 44,
+  "0.4,0.1,0.4": 41,
+  "0.4,0.2,0.4": 35,
+  "0.4,0.3,0.4": 31,
+  "0.4,0.4,0.4": 28,
+  "0.4,0.5,0.4": 35,
+  "0.4,0.6,0.4": 32,
+  "0.4,0.7,0.4": 28,
+  "0.4,0.8,0.4": 24,
+  "0.4,0.9,0.4": 19,
+  "0.4,1.0,0.4": 16,
+  "0.5,-0.9,0.4": 17,
+  "0.5,-0.8,0.4": 22,
+  "0.5,-0.7,0.4": 25,
+  "0.5,-0.6,0.4": 29,
+  "0.5,-0.5,0.4": 32,
+  "0.5,-0.4,0.4": 34,
+  "0.5,-0.3,0.4": 32,
+  "0.5,-0.2,0.4": 33,
+  "0.5,-0.1,0.4": 34,
+  "0.5,-0.0,0.4": 35,
+  "0.5,0.1,0.4": 34,
+  "0.5,0.2,0.4": 30,
+  "0.5,0.3,0.4": 32,
+  "0.5,0.4,0.4": 34,
+  "0.5,0.5,0.4": 32,
+  "0.5,0.6,0.4": 29,
+  "0.5,0.7,0.4": 25,
+  "0.5,0.8,0.4": 22,
+  "0.5,0.9,0.4": 19,
+  "0.6,-0.9,0.4": 15,
+  "0.6,-0.8,0.4": 18,
+  "0.6,-0.7,0.4": 22,
+  "0.6,-0.6,0.4": 25,
+  "0.6,-0.5,0.4": 28,
+  "0.6,-0.4,0.4": 30,
+  "0.6,-0.3,0.4": 33,
+  "0.6,-0.2,0.4": 33,
+  "0.6,-0.1,0.4": 33,
+  "0.6,-0.0,0.4": 33,
+  "0.6,0.1,0.4": 30,
+  "0.6,0.2,0.4": 33,
+  "0.6,0.3,0.4": 33,
+  "0.6,0.4,0.4": 30,
+  "0.6,0.5,0.4": 28,
+  "0.6,0.6,0.4": 25,
+  "0.6,0.7,0.4": 21,
+  "0.6,0.8,0.4": 18,
+  "0.6,0.9,0.4": 15,
+  "0.7,-0.8,0.4": 17,
+  "0.7,-0.7,0.4": 18,
+  "0.7,-0.6,0.4": 21,
+  "0.7,-0.5,0.4": 25,
+  "0.7,-0.4,0.4": 27,
+  "0.7,-0.3,0.4": 29,
+  "0.7,-0.2,0.4": 30,
+  "0.7,-0.1,0.4": 32,
+  "0.7,-0.0,0.4": 32,
+  "0.7,0.1,0.4": 32,
+  "0.7,0.2,0.4": 30,
+  "0.7,0.3,0.4": 29,
+  "0.7,0.4,0.4": 27,
+  "0.7,0.5,0.4": 25,
+  "0.7,0.6,0.4": 19,
+  "0.7,0.7,0.4": 18,
+  "0.7,0.8,0.4": 16,
+  "0.8,-0.7,0.4": 15,
+  "0.8,-0.6,0.4": 19,
+  "0.8,-0.5,0.4": 20,
+  "0.8,-0.4,0.4": 22,
+  "0.8,-0.3,0.4": 24,
+  "0.8,-0.2,0.4": 26,
+  "0.8,-0.1,0.4": 27,
+  "0.8,-0.0,0.4": 26,
+  "0.8,0.1,0.4": 27,
+  "0.8,0.2,0.4": 25,
+  "0.8,0.3,0.4": 24,
+  "0.8,0.4,0.4": 21,
+  "0.8,0.5,0.4": 21,
+  "0.8,0.6,0.4": 19,
+  "0.8,0.7,0.4": 16,
+  "0.9,-0.6,0.4": 13,
+  "0.9,-0.5,0.4": 15,
+  "0.9,-0.4,0.4": 18,
+  "0.9,-0.3,0.4": 19,
+  "0.9,-0.2,0.4": 18,
+  "0.9,-0.1,0.4": 20,
+  "0.9,-0.0,0.4": 20,
+  "0.9,0.1,0.4": 20,
+  "0.9,0.2,0.4": 19,
+  "0.9,0.3,0.4": 19,
+  "0.9,0.4,0.4": 18,
+  "0.9,0.5,0.4": 16,
+  "0.9,0.6,0.4": 13,
+  "1.0,-0.4,0.4": 14,
+  "1.0,-0.3,0.4": 14,
+  "1.0,-0.2,0.4": 16,
+  "1.0,-0.1,0.4": 16,
+  "1.0,-0.0,0.4": 16,
+  "1.0,0.1,0.4": 16,
+  "1.0,0.2,0.4": 16,
+  "1.0,0.3,0.4": 15,
+  "1.0,0.4,0.4": 13,
+  "-1.0,-0.4,0.55": 14,
+  "-1.0,-0.3,0.55": 16,
+  "-1.0,-0.2,0.55": 16,
+  "-1.0,-0.1,0.55": 16,
+  "-1.0,-0.0,0.55": 16,
+  "-1.0,0.1,0.55": 16,
+  "-1.0,0.2,0.55": 16,
+  "-1.0,0.3,0.55": 16,
+  "-1.0,0.4,0.55": 14,
+  "-0.9,-0.6,0.55": 14,
+  "-0.9,-0.5,0.55": 17,
+  "-0.9,-0.4,0.55": 18,
+  "-0.9,-0.3,0.55": 19,
+  "-0.9,-0.2,0.55": 20,
+  "-0.9,-0.1,0.55": 21,
+  "-0.9,-0.0,0.55": 22,
+  "-0.9,0.1,0.55": 21,
+  "-0.9,0.2,0.55": 20,
+  "-0.9,0.3,0.55": 19,
+  "-0.9,0.4,0.55": 18,
+  "-0.9,0.5,0.55": 17,
+  "-0.9,0.6,0.55": 14,
+  "-0.8,-0.7,0.55": 15,
+  "-0.8,-0.6,0.55": 18,
+  "-0.8,-0.5,0.55": 21,
+  "-0.8,-0.4,0.55": 22,
+  "-0.8,-0.3,0.55": 23,
+  "-0.8,-0.2,0.55": 24,
+  "-0.8,-0.1,0.55": 25,
+  "-0.8,-0.0,0.55": 26,
+  "-0.8,0.1,0.55": 25,
+  "-0.8,0.2,0.55": 24,
+  "-0.8,0.3,0.55": 23,
+  "-0.8,0.4,0.55": 22,
+  "-0.8,0.5,0.55": 21,
+  "-0.8,0.6,0.55": 18,
+  "-0.8,0.7,0.55": 15,
+  "-0.7,-0.8,0.55": 16,
+  "-0.7,-0.7,0.55": 20,
+  "-0.7,-0.6,0.55": 22,
+  "-0.7,-0.5,0.55": 24,
+  "-0.7,-0.4,0.55": 26,
+  "-0.7,-0.3,0.55": 27,
+  "-0.7,-0.2,0.55": 29,
+  "-0.7,-0.1,0.55": 30,
+  "-0.7,-0.0,0.55": 30,
+  "-0.7,0.1,0.55": 30,
+  "-0.7,0.2,0.55": 29,
+  "-0.7,0.3,0.55": 27,
+  "-0.7,0.4,0.55": 26,
+  "-0.7,0.5,0.55": 24,
+  "-0.7,0.6,0.55": 22,
+  "-0.7,0.7,0.55": 20,
+  "-0.7,0.8,0.55": 16,
+  "-0.6,-0.9,0.55": 15,
+  "-0.6,-0.8,0.55": 19,
+  "-0.6,-0.7,0.55": 23,
+  "-0.6,-0.6,0.55": 25,
+  "-0.6,-0.5,0.55": 28,
+  "-0.6,-0.4,0.55": 30,
+  "-0.6,-0.3,0.55": 32,
+  "-0.6,0.3,0.55": 32,
+  "-0.6,0.4,0.55": 30,
+  "-0.6,0.5,0.55": 28,
+  "-0.6,0.6,0.55": 25,
+  "-0.6,0.7,0.55": 23,
+  "-0.6,0.8,0.55": 19,
+  "-0.6,0.9,0.55": 15,
+  "-0.5,-0.9,0.55": 19,
+  "-0.5,-0.8,0.55": 22,
+  "-0.5,-0.7,0.55": 25,
+  "-0.5,-0.6,0.55": 28,
+  "-0.5,-0.5,0.55": 30,
+  "-0.5,-0.4,0.55": 32,
+  "-0.5,-0.3,0.55": 36,
+  "-0.5,0.3,0.55": 36,
+  "-0.5,0.4,0.55": 32,
+  "-0.5,0.5,0.55": 30,
+  "-0.5,0.6,0.55": 28,
+  "-0.5,0.7,0.55": 25,
+  "-0.5,0.8,0.55": 21,
+  "-0.5,0.9,0.55": 19,
+  "-0.4,-1.0,0.55": 17,
+  "-0.4,-0.9,0.55": 22,
+  "-0.4,-0.8,0.55": 24,
+  "-0.4,-0.7,0.55": 27,
+  "-0.4,-0.6,0.55": 30,
+  "-0.4,-0.5,0.55": 33,
+  "-0.4,-0.4,0.55": 36,
+  "-0.4,-0.3,0.55": 34,
+  "-0.4,0.3,0.55": 32,
+  "-0.4,0.4,0.55": 33,
+  "-0.4,0.5,0.55": 33,
+  "-0.4,0.6,0.55": 30,
+  "-0.4,0.7,0.55": 27,
+  "-0.4,0.8,0.55": 24,
+  "-0.4,0.9,0.55": 22,
+  "-0.4,1.0,0.55": 17,
+  "-0.3,-1.0,0.55": 18,
+  "-0.3,-0.9,0.55": 23,
+  "-0.3,-0.8,0.55": 26,
+  "-0.3,-0.7,0.55": 30,
+  "-0.3,-0.6,0.55": 32,
+  "-0.3,-0.5,0.55": 34,
+  "-0.3,-0.4,0.55": 31,
+  "-0.3,-0.3,0.55": 37,
+  "-0.3,0.3,0.55": 37,
+  "-0.3,0.4,0.55": 31,
+  "-0.3,0.5,0.55": 34,
+  "-0.3,0.6,0.55": 32,
+  "-0.3,0.7,0.55": 30,
+  "-0.3,0.8,0.55": 26,
+  "-0.3,0.9,0.55": 23,
+  "-0.3,1.0,0.55": 18,
+  "-0.2,-1.0,0.55": 20,
+  "-0.2,-0.9,0.55": 25,
+  "-0.2,-0.8,0.55": 27,
+  "-0.2,-0.7,0.55": 30,
+  "-0.2,-0.6,0.55": 33,
+  "-0.2,-0.5,0.55": 35,
+  "-0.2,-0.4,0.55": 33,
+  "-0.2,-0.3,0.55": 42,
+  "-0.2,0.3,0.55": 46,
+  "-0.2,0.4,0.55": 33,
+  "-0.2,0.5,0.55": 36,
+  "-0.2,0.6,0.55": 33,
+  "-0.2,0.7,0.55": 30,
+  "-0.2,0.8,0.55": 27,
+  "-0.2,0.9,0.55": 25,
+  "-0.2,1.0,0.55": 20,
+  "-0.1,-1.0,0.55": 21,
+  "-0.1,-0.9,0.55": 25,
+  "-0.1,-0.8,0.55": 28,
+  "-0.1,-0.7,0.55": 31,
+  "-0.1,-0.6,0.55": 34,
+  "-0.1,-0.5,0.55": 30,
+  "-0.1,-0.4,0.55": 31,
+  "-0.1,-0.3,0.55": 47,
+  "-0.1,0.3,0.55": 47,
+  "-0.1,0.4,0.55": 31,
+  "-0.1,0.5,0.55": 30,
+  "-0.1,0.6,0.55": 34,
+  "-0.1,0.7,0.55": 31,
+  "-0.1,0.8,0.55": 28,
+  "-0.1,0.9,0.55": 25,
+  "-0.1,1.0,0.55": 21,
+  "-0.0,-1.0,0.55": 21,
+  "-0.0,-0.9,0.55": 25,
+  "-0.0,-0.8,0.55": 29,
+  "-0.0,-0.7,0.55": 31,
+  "-0.0,-0.6,0.55": 33,
+  "-0.0,-0.5,0.55": 30,
+  "-0.0,-0.4,0.55": 32,
+  "-0.0,-0.3,0.55": 47,
+  "-0.0,0.3,0.55": 47,
+  "-0.0,0.4,0.55": 32,
+  "-0.0,0.5,0.55": 30,
+  "-0.0,0.6,0.55": 33,
+  "-0.0,0.7,0.55": 31,
+  "-0.0,0.8,0.55": 29,
+  "-0.0,0.9,0.55": 25,
+  "-0.0,1.0,0.55": 21,
+  "0.1,-1.0,0.55": 21,
+  "0.1,-0.9,0.55": 25,
+  "0.1,-0.8,0.55": 28,
+  "0.1,-0.7,0.55": 31,
+  "0.1,-0.6,0.55": 34,
+  "0.1,-0.5,0.55": 30,
+  "0.1,-0.4,0.55": 32,
+  "0.1,-0.3,0.55": 47,
+  "0.1,0.3,0.55": 47,
+  "0.1,0.4,0.55": 32,
+  "0.1,0.5,0.55": 29,
+  "0.1,0.6,0.55": 34,
+  "0.1,0.7,0.55": 31,
+  "0.1,0.8,0.55": 28,
+  "0.1,0.9,0.55": 25,
+  "0.1,1.0,0.55": 21,
+  "0.2,-1.0,0.55": 20,
+  "0.2,-0.9,0.55": 25,
+  "0.2,-0.8,0.55": 27,
+  "0.2,-0.7,0.55": 30,
+  "0.2,-0.6,0.55": 33,
+  "0.2,-0.5,0.55": 36,
+  "0.2,-0.4,0.55": 34,
+  "0.2,-0.3,0.55": 46,
+  "0.2,0.3,0.55": 42,
+  "0.2,0.4,0.55": 33,
+  "0.2,0.5,0.55": 35,
+  "0.2,0.6,0.55": 33,
+  "0.2,0.7,0.55": 30,
+  "0.2,0.8,0.55": 27,
+  "0.2,0.9,0.55": 25,
+  "0.2,1.0,0.55": 20,
+  "0.3,-1.0,0.55": 18,
+  "0.3,-0.9,0.55": 23,
+  "0.3,-0.8,0.55": 26,
+  "0.3,-0.7,0.55": 30,
+  "0.3,-0.6,0.55": 32,
+  "0.3,-0.5,0.55": 35,
+  "0.3,-0.4,0.55": 31,
+  "0.3,-0.3,0.55": 36,
+  "0.3,-0.2,0.55": 48,
+  "0.3,-0.1,0.55": 53,
+  "0.3,0.1,0.55": 53,
+  "0.3,0.2,0.55": 48,
+  "0.3,0.3,0.55": 36,
+  "0.3,0.4,0.55": 32,
+  "0.3,0.5,0.55": 35,
+  "0.3,0.6,0.55": 32,
+  "0.3,0.7,0.55": 30,
+  "0.3,0.8,0.55": 26,
+  "0.3,0.9,0.55": 23,
+  "0.3,1.0,0.55": 18,
+  "0.4,-1.0,0.55": 16,
+  "0.4,-0.9,0.55": 22,
+  "0.4,-0.8,0.55": 24,
+  "0.4,-0.7,0.55": 27,
+  "0.4,-0.6,0.55": 30,
+  "0.4,-0.5,0.55": 33,
+  "0.4,-0.4,0.55": 35,
+  "0.4,-0.3,0.55": 32,
+  "0.4,-0.2,0.55": 38,
+  "0.4,-0.1,0.55": 41,
+  "0.4,-0.0,0.55": 45,
+  "0.4,0.1,0.55": 41,
+  "0.4,0.2,0.55": 38,
+  "0.4,0.3,0.55": 34,
+  "0.4,0.4,0.55": 36,
+  "0.4,0.5,0.55": 33,
+  "0.4,0.6,0.55": 30,
+  "0.4,0.7,0.55": 27,
+  "0.4,0.8,0.55": 24,
+  "0.4,0.9,0.55": 22,
+  "0.4,1.0,0.55": 16,
+  "0.5,-0.9,0.55": 19,
+  "0.5,-0.8,0.55": 21,
+  "0.5,-0.7,0.55": 25,
+  "0.5,-0.6,0.55": 28,
+  "0.5,-0.5,0.55": 30,
+  "0.5,-0.4,0.55": 32,
+  "0.5,-0.3,0.55": 36,
+  "0.5,-0.2,0.55": 35,
+  "0.5,-0.1,0.55": 34,
+  "0.5,-0.0,0.55": 37,
+  "0.5,0.1,0.55": 36,
+  "0.5,0.2,0.55": 32,
+  "0.5,0.3,0.55": 36,
+  "0.5,0.4,0.55": 32,
+  "0.5,0.5,0.55": 30,
+  "0.5,0.6,0.55": 28,
+  "0.5,0.7,0.55": 25,
+  "0.5,0.8,0.55": 22,
+  "0.5,0.9,0.55": 19,
+  "0.6,-0.9,0.55": 15,
+  "0.6,-0.8,0.55": 19,
+  "0.6,-0.7,0.55": 23,
+  "0.6,-0.6,0.55": 25,
+  "0.6,-0.5,0.55": 28,
+  "0.6,-0.4,0.55": 30,
+  "0.6,-0.3,0.55": 32,
+  "0.6,-0.2,0.55": 33,
+  "0.6,-0.1,0.55": 35,
+  "0.6,-0.0,0.55": 36,
+  "0.6,0.1,0.55": 35,
+  "0.6,0.2,0.55": 33,
+  "0.6,0.3,0.55": 32,
+  "0.6,0.4,0.55": 30,
+  "0.6,0.5,0.55": 28,
+  "0.6,0.6,0.55": 25,
+  "0.6,0.7,0.55": 23,
+  "0.6,0.8,0.55": 19,
+  "0.6,0.9,0.55": 15,
+  "0.7,-0.8,0.55": 16,
+  "0.7,-0.7,0.55": 20,
+  "0.7,-0.6,0.55": 22,
+  "0.7,-0.5,0.55": 24,
+  "0.7,-0.4,0.55": 24,
+  "0.7,-0.3,0.55": 27,
+  "0.7,-0.2,0.55": 29,
+  "0.7,-0.1,0.55": 30,
+  "0.7,-0.0,0.55": 30,
+  "0.7,0.1,0.55": 30,
+  "0.7,0.2,0.55": 29,
+  "0.7,0.3,0.55": 27,
+  "0.7,0.4,0.55": 26,
+  "0.7,0.5,0.55": 24,
+  "0.7,0.6,0.55": 22,
+  "0.7,0.7,0.55": 20,
+  "0.7,0.8,0.55": 16,
+  "0.8,-0.7,0.55": 15,
+  "0.8,-0.6,0.55": 18,
+  "0.8,-0.5,0.55": 21,
+  "0.8,-0.4,0.55": 22,
+  "0.8,-0.3,0.55": 23,
+  "0.8,-0.2,0.55": 24,
+  "0.8,-0.1,0.55": 25,
+  "0.8,-0.0,0.55": 25,
+  "0.8,0.1,0.55": 25,
+  "0.8,0.2,0.55": 24,
+  "0.8,0.3,0.55": 22,
+  "0.8,0.4,0.55": 21,
+  "0.8,0.5,0.55": 21,
+  "0.8,0.6,0.55": 18,
+  "0.8,0.7,0.55": 15,
+  "0.9,-0.6,0.55": 14,
+  "0.9,-0.5,0.55": 17,
+  "0.9,-0.4,0.55": 18,
+  "0.9,-0.3,0.55": 19,
+  "0.9,-0.2,0.55": 20,
+  "0.9,-0.1,0.55": 21,
+  "0.9,-0.0,0.55": 21,
+  "0.9,0.1,0.55": 20,
+  "0.9,0.2,0.55": 20,
+  "0.9,0.3,0.55": 19,
+  "0.9,0.4,0.55": 18,
+  "0.9,0.5,0.55": 17,
+  "0.9,0.6,0.55": 14,
+  "1.0,-0.4,0.55": 13,
+  "1.0,-0.3,0.55": 15,
+  "1.0,-0.2,0.55": 16,
+  "1.0,-0.1,0.55": 16,
+  "1.0,-0.0,0.55": 16,
+  "1.0,0.1,0.55": 15,
+  "1.0,0.2,0.55": 16,
+  "1.0,0.3,0.55": 15,
+  "1.0,0.4,0.55": 13
+ },
+ "blocked_by_racket": [
+  "M12-throat",
+  "M11-throat",
+  "M10-throat",
+  "M09-throat",
+  "M08-throat",
+  "M07-throat",
+  "M06-throat",
+  "M05-throat"
+ ],
+ "full_tests": {
+  "0.45,0.0,0.25": {
+   "ik_reachable": 36,
+   "collision_free": 35,
+   "verified": 35,
+   "unreachable": 34
+  },
+  "0.3,-0.1,0.4": {
+   "ik_reachable": 50,
+   "collision_free": 46,
+   "verified": 46,
+   "unreachable": 20
+  },
+  "0.3,0.1,0.4": {
+   "ik_reachable": 49,
+   "collision_free": 44,
+   "verified": 44,
+   "unreachable": 21
+  },
+  "0.3,-0.1,0.55": {
+   "ik_reachable": 53,
+   "collision_free": 53,
+   "verified": 53,
+   "unreachable": 17
+  },
+  "0.3,0.1,0.55": {
+   "ik_reachable": 53,
+   "collision_free": 51,
+   "verified": 49,
+   "unreachable": 17
+  },
+  "0.3,-0.1,0.1": {
+   "ik_reachable": 52,
+   "collision_free": 41,
+   "verified": 41,
+   "unreachable": 18
+  },
+  "0.3,0.1,0.1": {
+   "ik_reachable": 52,
+   "collision_free": 42,
+   "verified": 42,
+   "unreachable": 18
+  },
+  "-0.0,-0.3,0.4": {
+   "ik_reachable": 43,
+   "collision_free": 23,
+   "verified": 22,
+   "unreachable": 27
+  },
+  "0.3,-0.1,0.25": {
+   "ik_reachable": 47,
+   "collision_free": 45,
+   "verified": 45,
+   "unreachable": 23
+  },
+  "0.1,0.3,0.55": {
+   "ik_reachable": 46,
+   "collision_free": 39,
+   "verified": 39,
+   "unreachable": 24
+  },
+  "0.2,-0.3,0.55": {
+   "ik_reachable": 38,
+   "collision_free": 35,
+   "verified": 35,
+   "unreachable": 32
+  },
+  "0.1,-0.3,0.55": {
+   "ik_reachable": 46,
+   "collision_free": 39,
+   "verified": 38,
+   "unreachable": 24
+  },
+  "0.1,0.6,0.55": {
+   "ik_reachable": 34,
+   "collision_free": 32,
+   "verified": 32,
+   "unreachable": 36
+  },
+  "0.1,-0.6,0.55": {
+   "ik_reachable": 34,
+   "collision_free": 32,
+   "verified": 32,
+   "unreachable": 36
+  },
+  "-0.0,0.7,0.55": {
+   "ik_reachable": 31,
+   "collision_free": 29,
+   "verified": 29,
+   "unreachable": 39
+  },
+  "-0.0,0.3,0.55": {
+   "ik_reachable": 47,
+   "collision_free": 32,
+   "verified": 31,
+   "unreachable": 23
+  },
+  "-0.9,-0.0,0.55": {
+   "ik_reachable": 22,
+   "collision_free": 14,
+   "verified": 14,
+   "unreachable": 48
+  },
+  "-0.9,0.1,0.55": {
+   "ik_reachable": 21,
+   "collision_free": 13,
+   "verified": 13,
+   "unreachable": 49
+  },
+  "-0.9,0.2,0.55": {
+   "ik_reachable": 20,
+   "collision_free": 12,
+   "verified": 12,
+   "unreachable": 50
+  },
+  "-0.9,0.3,0.55": {
+   "ik_reachable": 19,
+   "collision_free": 11,
+   "verified": 11,
+   "unreachable": 51
+  },
+  "-0.8,-0.1,0.55": {
+   "ik_reachable": 25,
+   "collision_free": 17,
+   "verified": 17,
+   "unreachable": 45
+  },
+  "-0.8,-0.0,0.55": {
+   "ik_reachable": 26,
+   "collision_free": 18,
+   "verified": 18,
+   "unreachable": 44
+  },
+  "-0.8,0.1,0.55": {
+   "ik_reachable": 25,
+   "collision_free": 17,
+   "verified": 17,
+   "unreachable": 45
+  },
+  "-0.8,0.2,0.55": {
+   "ik_reachable": 24,
+   "collision_free": 16,
+   "verified": 16,
+   "unreachable": 46
+  },
+  "-0.8,0.3,0.55": {
+   "ik_reachable": 23,
+   "collision_free": 15,
+   "verified": 15,
+   "unreachable": 47
+  },
+  "-0.7,-0.2,0.55": {
+   "ik_reachable": 29,
+   "collision_free": 18,
+   "verified": 18,
+   "unreachable": 41
+  },
+  "-0.7,-0.1,0.55": {
+   "ik_reachable": 30,
+   "collision_free": 20,
+   "verified": 20,
+   "unreachable": 40
+  },
+  "-0.7,-0.0,0.55": {
+   "ik_reachable": 30,
+   "collision_free": 22,
+   "verified": 22,
+   "unreachable": 40
+  },
+  "-0.7,0.1,0.55": {
+   "ik_reachable": 30,
+   "collision_free": 22,
+   "verified": 22,
+   "unreachable": 40
+  },
+  "-0.7,0.2,0.55": {
+   "ik_reachable": 29,
+   "collision_free": 21,
+   "verified": 21,
+   "unreachable": 41
+  },
+  "-0.7,0.3,0.55": {
+   "ik_reachable": 27,
+   "collision_free": 18,
+   "verified": 18,
+   "unreachable": 43
+  },
+  "-0.7,0.4,0.55": {
+   "ik_reachable": 26,
+   "collision_free": 18,
+   "verified": 18,
+   "unreachable": 44
+  },
+  "-1.0,-0.3,0.55": {
+   "ik_reachable": 14,
+   "collision_free": 6,
+   "verified": 6,
+   "unreachable": 56
+  },
+  "-1.0,-0.2,0.55": {
+   "ik_reachable": 15,
+   "collision_free": 7,
+   "verified": 7,
+   "unreachable": 55
+  },
+  "-1.0,-0.1,0.55": {
+   "ik_reachable": 16,
+   "collision_free": 8,
+   "verified": 8,
+   "unreachable": 54
+  },
+  "-1.0,-0.0,0.55": {
+   "ik_reachable": 16,
+   "collision_free": 8,
+   "verified": 8,
+   "unreachable": 54
+  },
+  "-1.0,0.1,0.55": {
+   "ik_reachable": 16,
+   "collision_free": 8,
+   "verified": 8,
+   "unreachable": 54
+  },
+  "-1.0,0.2,0.55": {
+   "ik_reachable": 15,
+   "collision_free": 7,
+   "verified": 7,
+   "unreachable": 55
+  },
+  "-1.0,0.3,0.55": {
+   "ik_reachable": 14,
+   "collision_free": 6,
+   "verified": 6,
+   "unreachable": 56
+  },
+  "-0.9,-0.4,0.55": {
+   "ik_reachable": 17,
+   "collision_free": 9,
+   "verified": 9,
+   "unreachable": 53
+  },
+  "-0.9,-0.3,0.55": {
+   "ik_reachable": 19,
+   "collision_free": 11,
+   "verified": 11,
+   "unreachable": 51
+  },
+  "-0.9,-0.2,0.55": {
+   "ik_reachable": 20,
+   "collision_free": 12,
+   "verified": 12,
+   "unreachable": 50
+  },
+  "-0.9,-0.1,0.55": {
+   "ik_reachable": 21,
+   "collision_free": 13,
+   "verified": 13,
+   "unreachable": 49
+  },
+  "-0.9,0.4,0.55": {
+   "ik_reachable": 17,
+   "collision_free": 9,
+   "verified": 9,
+   "unreachable": 53
+  },
+  "-0.8,-0.5,0.55": {
+   "ik_reachable": 20,
+   "collision_free": 12,
+   "verified": 12,
+   "unreachable": 50
+  }
+ }
+}

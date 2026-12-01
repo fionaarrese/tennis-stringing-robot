@@ -1,0 +1,1098 @@
+[
+ {
+  "base": [
+   0.35,
+   0.1
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": -176.9,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 20,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   0.45,
+   -0.77,
+   -0.45
+  ],
+  "P1_recv_approach_local": [
+   -0.65,
+   0.0,
+   -0.76
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   0.4621,
+   0.7688,
+   -0.417,
+   -1.0731,
+   -0.6776,
+   0.3721,
+   -0.1513
+  ],
+  "q2_push_end": [
+   0.4458,
+   0.8071,
+   -0.3957,
+   -1.1655,
+   -0.4953,
+   0.4767,
+   0.0485
+  ],
+  "q2_retreat": [
+   0.4666,
+   1.0476,
+   -0.5641,
+   -0.7391,
+   -0.7024,
+   0.3225,
+   -0.3839
+  ],
+  "q1_grasp": [
+   0.8933,
+   -1.5533,
+   0.5569,
+   -3.042,
+   -1.0194,
+   1.4704,
+   -0.8528
+  ],
+  "q1_approach": [
+   1.0205,
+   -1.2099,
+   0.7584,
+   -2.8073,
+   -0.8193,
+   1.1693,
+   -0.6648
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    2.0,
+    [
+     "p2_hand",
+     "racket_col_ring_0061"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g19"
+    ]
+   ],
+   "panda1_panda2": [
+    25.5,
+    [
+     "hand",
+     "p2_hand"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.35,
+   -0.1
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": 159.6,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 20,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   0.45,
+   -0.77,
+   -0.45
+  ],
+  "P1_recv_approach_local": [
+   -0.65,
+   0.0,
+   -0.76
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   0.5324,
+   0.6236,
+   -0.2898,
+   -1.2989,
+   -0.926,
+   0.6448,
+   -0.2219
+  ],
+  "q2_push_end": [
+   0.5215,
+   0.687,
+   -0.2844,
+   -1.3623,
+   -0.7971,
+   0.7273,
+   -0.0711
+  ],
+  "q2_retreat": [
+   0.5852,
+   0.8066,
+   -0.3825,
+   -1.1013,
+   -0.8711,
+   0.6342,
+   -0.2851
+  ],
+  "q1_grasp": [
+   0.8933,
+   -1.5533,
+   0.5569,
+   -3.042,
+   -1.0194,
+   1.4704,
+   -0.8528
+  ],
+  "q1_approach": [
+   1.0205,
+   -1.2099,
+   0.7584,
+   -2.8073,
+   -0.8193,
+   1.1693,
+   -0.6648
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    2.0,
+    [
+     "p2_hand",
+     "racket_col_ring_0061"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g19"
+    ]
+   ],
+   "panda1_panda2": [
+    25.5,
+    [
+     "hand",
+     "p2_hand"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.35,
+   0.3
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": -154.3,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 20,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   -0.0,
+   -0.77,
+   -0.64
+  ],
+  "P1_recv_approach_local": [
+   -0.65,
+   0.0,
+   -0.76
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   -0.3384,
+   0.705,
+   0.0236,
+   -1.1386,
+   1.0664,
+   0.5374,
+   1.8022
+  ],
+  "q2_push_end": [
+   -0.2672,
+   0.7634,
+   -0.0689,
+   -1.1973,
+   0.956,
+   0.5845,
+   1.6003
+  ],
+  "q2_retreat": [
+   -0.4316,
+   0.9112,
+   0.1626,
+   -0.8863,
+   1.0469,
+   0.5261,
+   1.9098
+  ],
+  "q1_grasp": [
+   0.8933,
+   -1.5533,
+   0.5569,
+   -3.042,
+   -1.0194,
+   1.4704,
+   -0.8528
+  ],
+  "q1_approach": [
+   1.0205,
+   -1.2099,
+   0.7584,
+   -2.8073,
+   -0.8193,
+   1.1693,
+   -0.6648
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    12.5,
+    [
+     "hand",
+     "racket_col_throat_0325_bottom"
+    ]
+   ],
+   "robot_anchor": [
+    26.8,
+    [
+     "p2_L_pad_10",
+     "anchor_g20"
+    ]
+   ],
+   "panda1_panda2": [
+    0.9,
+    [
+     "link7",
+     "p2_link7"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.45,
+   0.2
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": -167.6,
+  "pedestal_clear_mm": 30.0,
+  "ok": false,
+  "fail": [
+   [
+    "S end Panda 1 - Panda 2 (link6 / p2_link6)",
+    12
+   ],
+   [
+    "S end P2 p2_link5 on racket_col_ring_0085",
+    4
+   ],
+   [
+    "S end P2 p2_link5 on tf7000_pad_head_R",
+    4
+   ],
+   [
+    "S end P2 p2_link5 on racket_col_ring_0113_top",
+    4
+   ],
+   [
+    "S end P2 p2_link6 on tf7000_pad_head_R",
+    4
+   ]
+  ]
+ },
+ {
+  "base": [
+   0.3,
+   0.45
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": -138.2,
+  "pedestal_clear_mm": 30.0,
+  "ok": false,
+  "fail": [
+   [
+    "S end Panda 1 - Panda 2 (link6 / p2_link6)",
+    16
+   ],
+   [
+    "S retreat Panda 1 - Panda 2 (link5 / p2_link6)",
+    7
+   ],
+   [
+    "S end P2 p2_link5 on tf7000_pad_head_R",
+    4
+   ],
+   [
+    "S end P2 p2_link5 on racket_col_ring_0111_top",
+    4
+   ],
+   [
+    "S end P2 p2_link6 on tf7000_pad_head_R",
+    4
+   ]
+  ]
+ },
+ {
+  "base": [
+   0.25,
+   -0.35
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": 131.1,
+  "pedestal_clear_mm": 10.0,
+  "fail": "pedestal"
+ },
+ {
+  "base": [
+   -0.25,
+   0.65
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": -77.2,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 20,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   0.45,
+   -0.77,
+   -0.45
+  ],
+  "P1_recv_approach_local": [
+   -0.65,
+   0.0,
+   -0.76
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   -0.4375,
+   0.5087,
+   0.059,
+   -1.4741,
+   1.2732,
+   1.0277,
+   1.8706
+  ],
+  "q2_push_end": [
+   -0.4143,
+   0.5858,
+   0.0357,
+   -1.5196,
+   1.2138,
+   1.0647,
+   1.7348
+  ],
+  "q2_retreat": [
+   -0.4959,
+   0.6172,
+   0.0769,
+   -1.3713,
+   1.2306,
+   0.9938,
+   1.8532
+  ],
+  "q1_grasp": [
+   0.8933,
+   -1.5533,
+   0.5569,
+   -3.042,
+   -1.0194,
+   1.4704,
+   -0.8528
+  ],
+  "q1_approach": [
+   1.0205,
+   -1.2099,
+   0.7584,
+   -2.8073,
+   -0.8193,
+   1.1693,
+   -0.6648
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    2.0,
+    [
+     "p2_hand",
+     "racket_col_ring_0061"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g19"
+    ]
+   ],
+   "panda1_panda2": [
+    25.5,
+    [
+     "hand",
+     "p2_hand"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   -0.55,
+   -0.35
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": 44.6,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 20,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   0.45,
+   -0.77,
+   -0.45
+  ],
+  "P1_recv_approach_local": [
+   -0.65,
+   0.0,
+   -0.76
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   0.1837,
+   -0.2236,
+   -0.1045,
+   -2.3576,
+   -2.4647,
+   2.4487,
+   0.2065
+  ],
+  "q2_push_end": [
+   0.1061,
+   -0.1117,
+   -0.0068,
+   -2.4311,
+   -2.5496,
+   2.2995,
+   0.3635
+  ],
+  "q2_retreat": [
+   0.2205,
+   -0.2939,
+   -0.0934,
+   -2.5046,
+   -2.4574,
+   2.3611,
+   0.2299
+  ],
+  "q1_grasp": [
+   0.8933,
+   -1.5533,
+   0.5569,
+   -3.042,
+   -1.0194,
+   1.4704,
+   -0.8528
+  ],
+  "q1_approach": [
+   1.0205,
+   -1.2099,
+   0.7584,
+   -2.8073,
+   -0.8193,
+   1.1693,
+   -0.6648
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    2.1,
+    [
+     "p2_hand",
+     "racket_col_ring_0061"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g19"
+    ]
+   ],
+   "panda1_panda2": [
+    25.5,
+    [
+     "hand",
+     "p2_hand"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.35,
+   0.1
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": -176.9,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 20,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   0.45,
+   -0.77,
+   -0.45
+  ],
+  "P1_recv_approach_local": [
+   -0.65,
+   0.0,
+   -0.76
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   0.4318,
+   0.8835,
+   -0.3831,
+   -1.2123,
+   -0.375,
+   0.5826,
+   0.1683
+  ],
+  "q2_push_end": [
+   0.4154,
+   0.9937,
+   -0.3709,
+   -1.2063,
+   -0.288,
+   0.6745,
+   0.2442
+  ],
+  "q2_retreat": [
+   0.4144,
+   1.1359,
+   -0.442,
+   -0.8576,
+   -0.3584,
+   0.478,
+   0.0603
+  ],
+  "q1_grasp": [
+   0.8933,
+   -1.5533,
+   0.5569,
+   -3.042,
+   -1.0194,
+   1.4704,
+   -0.8528
+  ],
+  "q1_approach": [
+   1.0205,
+   -1.2099,
+   0.7584,
+   -2.8073,
+   -0.8193,
+   1.1693,
+   -0.6648
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    2.0,
+    [
+     "p2_hand",
+     "racket_col_ring_0061"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g19"
+    ]
+   ],
+   "panda1_panda2": [
+    25.5,
+    [
+     "hand",
+     "p2_hand"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.35,
+   -0.1
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": 159.6,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 20,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   0.45,
+   -0.77,
+   -0.45
+  ],
+  "P1_recv_approach_local": [
+   -0.65,
+   0.0,
+   -0.76
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   0.5218,
+   0.7822,
+   -0.2968,
+   -1.3875,
+   -0.6917,
+   0.8175,
+   0.0349
+  ],
+  "q2_push_end": [
+   0.5246,
+   0.9064,
+   -0.3137,
+   -1.3704,
+   -0.6029,
+   0.9022,
+   0.1073
+  ],
+  "q2_retreat": [
+   0.5574,
+   0.9686,
+   -0.3547,
+   -1.1594,
+   -0.6425,
+   0.7754,
+   -0.0262
+  ],
+  "q1_grasp": [
+   0.8933,
+   -1.5533,
+   0.5569,
+   -3.042,
+   -1.0194,
+   1.4704,
+   -0.8528
+  ],
+  "q1_approach": [
+   1.0205,
+   -1.2099,
+   0.7584,
+   -2.8073,
+   -0.8193,
+   1.1693,
+   -0.6648
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    2.1,
+    [
+     "p2_hand",
+     "racket_col_ring_0061"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g19"
+    ]
+   ],
+   "panda1_panda2": [
+    25.5,
+    [
+     "hand",
+     "p2_hand"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.35,
+   0.3
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": -154.3,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 10,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   -0.22,
+   -0.5,
+   -0.84
+  ],
+  "P1_recv_approach_local": [
+   -0.83,
+   0.0,
+   -0.56
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   -0.2879,
+   0.6886,
+   -0.0998,
+   -1.5086,
+   0.9808,
+   0.8588,
+   1.477
+  ],
+  "q2_push_end": [
+   -0.284,
+   0.8141,
+   -0.0947,
+   -1.4835,
+   0.9333,
+   0.9235,
+   1.379
+  ],
+  "q2_retreat": [
+   -0.3817,
+   0.8987,
+   -0.0485,
+   -1.259,
+   0.9469,
+   0.8189,
+   1.4974
+  ],
+  "q1_grasp": [
+   0.7207,
+   -1.2662,
+   0.6043,
+   -2.9302,
+   -0.9586,
+   1.3153,
+   -0.6522
+  ],
+  "q1_approach": [
+   0.7416,
+   -0.9689,
+   0.8014,
+   -2.6823,
+   -0.7767,
+   1.0948,
+   -0.4964
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    11.2,
+    [
+     "hand",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g20"
+    ]
+   ],
+   "panda1_panda2": [
+    4.0,
+    [
+     "link6",
+     "p2_link6"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.45,
+   0.2
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": -167.6,
+  "pedestal_clear_mm": 30.0,
+  "ok": false,
+  "fail": [
+   [
+    "S end Panda 1 - Panda 2 (link6 / p2_link6)",
+    12
+   ],
+   [
+    "S end P2 p2_link5 on racket_col_ring_0087",
+    4
+   ],
+   [
+    "S end P2 p2_link5 on tf7000_pad_head_R",
+    4
+   ],
+   [
+    "S end P2 p2_link5 on racket_col_ring_0118",
+    4
+   ],
+   [
+    "S end P2 p2_link6 on tf7000_pad_head_R",
+    4
+   ]
+  ]
+ },
+ {
+  "base": [
+   0.3,
+   0.45
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": -138.2,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 20,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   -0.0,
+   -0.5,
+   -0.87
+  ],
+  "P1_recv_approach_local": [
+   -0.65,
+   0.0,
+   -0.76
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   -0.3544,
+   0.8037,
+   0.0036,
+   -1.3229,
+   1.0237,
+   0.876,
+   1.5991
+  ],
+  "q2_push_end": [
+   -0.3458,
+   0.9269,
+   0.001,
+   -1.2906,
+   0.9705,
+   0.9292,
+   1.5049
+  ],
+  "q2_retreat": [
+   -0.4536,
+   1.0476,
+   0.0911,
+   -1.0178,
+   0.9725,
+   0.832,
+   1.6645
+  ],
+  "q1_grasp": [
+   0.8933,
+   -1.5533,
+   0.5569,
+   -3.042,
+   -1.0194,
+   1.4704,
+   -0.8528
+  ],
+  "q1_approach": [
+   1.0205,
+   -1.2099,
+   0.7584,
+   -2.8073,
+   -0.8193,
+   1.1693,
+   -0.6648
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    12.5,
+    [
+     "hand",
+     "racket_col_throat_0325_bottom"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g20"
+    ]
+   ],
+   "panda1_panda2": [
+    1.0,
+    [
+     "link7",
+     "p2_link7"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.25,
+   -0.35
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": 131.1,
+  "pedestal_clear_mm": -120.0,
+  "fail": "pedestal"
+ },
+ {
+  "base": [
+   -0.25,
+   0.65
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": -77.2,
+  "pedestal_clear_mm": 0.0,
+  "fail": "pedestal"
+ },
+ {
+  "base": [
+   -0.55,
+   -0.35
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": 44.6,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 20,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   0.45,
+   -0.77,
+   -0.45
+  ],
+  "P1_recv_approach_local": [
+   -0.65,
+   0.0,
+   -0.76
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   -1.6106,
+   -0.297,
+   1.7275,
+   -2.4393,
+   -2.558,
+   2.2754,
+   0.7054
+  ],
+  "q2_push_end": [
+   -1.7758,
+   -0.6631,
+   1.9499,
+   -2.4023,
+   -2.4911,
+   2.2827,
+   1.0231
+  ],
+  "q2_retreat": [
+   -1.5136,
+   -0.2726,
+   1.7056,
+   -2.5599,
+   -2.5151,
+   2.1679,
+   0.7089
+  ],
+  "q1_grasp": [
+   0.8933,
+   -1.5533,
+   0.5569,
+   -3.042,
+   -1.0194,
+   1.4704,
+   -0.8528
+  ],
+  "q1_approach": [
+   1.0205,
+   -1.2099,
+   0.7584,
+   -2.8073,
+   -0.8193,
+   1.1693,
+   -0.6648
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    2.1,
+    [
+     "p2_hand",
+     "racket_col_ring_0061"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g19"
+    ]
+   ],
+   "panda1_panda2": [
+    25.6,
+    [
+     "hand",
+     "p2_hand"
+    ]
+   ]
+  }
+ }
+]

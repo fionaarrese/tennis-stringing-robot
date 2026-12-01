@@ -1,0 +1,914 @@
+{
+ "site": "5H_right",
+ "holes": [
+  "M13-head",
+  "M13-head",
+  "M12-head"
+ ],
+ "pairs": [
+  {
+   "P1_base": [
+    0.55,
+    -0.2
+   ],
+   "P1_z": 0.495,
+   "P1_yaw_deg": 176.6,
+   "P2_base": [
+    -0.55,
+    0.05
+   ],
+   "P2_z": 0.85,
+   "P2_yaw_deg": -20.3,
+   "P1_tuck_poses": 1,
+   "P1_tighten_poses": 1,
+   "ok": true,
+   "score": 37.0,
+   "handoff_mm": 42.0,
+   "pull_min_mm": 42.0,
+   "release_mm": 50.0,
+   "wrap2_mm": 37.0,
+   "pull_to_VW": [
+    -141,
+    141
+   ],
+   "behind_mm": 10,
+   "P1_recv_approach_local": [
+    0.93,
+    0.0,
+    -0.37
+   ],
+   "P2_push_approach_local": [
+    0.0,
+    -0.57,
+    0.82
+   ],
+   "q1_grasp": [
+    0.9949,
+    -1.0167,
+    -0.9507,
+    -2.5655,
+    -2.6774,
+    2.6445,
+    -0.4164
+   ],
+   "q1_approach": [
+    0.7027,
+    -1.2927,
+    -0.8112,
+    -2.826,
+    -2.4687,
+    2.7225,
+    -0.6489
+   ],
+   "q1_pull_end": [
+    1.1322,
+    -1.0177,
+    -0.9261,
+    -2.7822,
+    -2.5002,
+    2.5616,
+    0.2711
+   ],
+   "q2_start": [
+    0.2248,
+    0.2571,
+    0.0619,
+    -2.2052,
+    -1.9386,
+    1.8361,
+    0.1516
+   ],
+   "q2_push_end": [
+    0.2825,
+    0.4215,
+    0.0105,
+    -2.1747,
+    -1.9574,
+    1.7913,
+    0.2823
+   ],
+   "q2_retreat": [
+    0.3039,
+    0.3018,
+    0.087,
+    -2.262,
+    -1.878,
+    1.7375,
+    0.2278
+   ],
+   "q2_push2_end": [
+    0.2875,
+    0.4278,
+    0.0081,
+    -2.1642,
+    -1.9536,
+    1.7923,
+    0.2782
+   ],
+   "q1_carry": [
+    -1.0691,
+    -1.069,
+    0.6714,
+    -2.2222,
+    -2.2796,
+    3.4074,
+    -2.6103
+   ],
+   "q1_recv2": [
+    0.9862,
+    -1.0287,
+    -0.9419,
+    -2.5661,
+    -2.6549,
+    2.6524,
+    -0.4413
+   ]
+  },
+  {
+   "P1_base": [
+    0.55,
+    -0.4
+   ],
+   "P1_z": 0.495,
+   "P1_yaw_deg": 155.5,
+   "P2_base": [
+    0.55,
+    0.05
+   ],
+   "P2_z": 0.7,
+   "P2_yaw_deg": -156.5,
+   "P1_tuck_poses": 1,
+   "P1_tighten_poses": 0,
+   "ok": false,
+   "fail": []
+  },
+  {
+   "P1_base": [
+    0.55,
+    -0.4
+   ],
+   "P1_z": 0.495,
+   "P1_yaw_deg": 155.5,
+   "P2_base": [
+    -0.55,
+    0.05
+   ],
+   "P2_z": 0.85,
+   "P2_yaw_deg": -20.3,
+   "P1_tuck_poses": 1,
+   "P1_tighten_poses": 0,
+   "ok": true,
+   "score": 37.0,
+   "handoff_mm": 42.0,
+   "pull_min_mm": 42.0,
+   "release_mm": 50.0,
+   "wrap2_mm": 37.0,
+   "pull_to_VW": [
+    -141,
+    141
+   ],
+   "behind_mm": 10,
+   "P1_recv_approach_local": [
+    0.93,
+    0.0,
+    -0.37
+   ],
+   "P2_push_approach_local": [
+    0.0,
+    -0.57,
+    0.82
+   ],
+   "q1_grasp": [
+    1.4169,
+    -1.4629,
+    -1.303,
+    -2.3252,
+    -2.3573,
+    2.9073,
+    -1.3182
+   ],
+   "q1_approach": [
+    1.0619,
+    -1.462,
+    -1.2755,
+    -2.5596,
+    -2.1209,
+    3.0374,
+    -1.5018
+   ],
+   "q1_pull_end": [
+    1.2848,
+    -1.4924,
+    -1.3737,
+    -2.699,
+    -2.2055,
+    2.8275,
+    -0.7161
+   ],
+   "q2_start": [
+    0.2248,
+    0.2571,
+    0.0619,
+    -2.2052,
+    -1.9386,
+    1.8361,
+    0.1516
+   ],
+   "q2_push_end": [
+    0.2825,
+    0.4215,
+    0.0105,
+    -2.1747,
+    -1.9574,
+    1.7913,
+    0.2823
+   ],
+   "q2_retreat": [
+    0.3039,
+    0.3018,
+    0.087,
+    -2.262,
+    -1.878,
+    1.7375,
+    0.2278
+   ],
+   "q2_push2_end": [
+    0.2875,
+    0.4278,
+    0.0081,
+    -2.1642,
+    -1.9536,
+    1.7923,
+    0.2782
+   ],
+   "q1_carry": [
+    -1.4307,
+    -1.178,
+    0.8297,
+    -2.0207,
+    -2.2979,
+    3.5479,
+    -2.3633
+   ],
+   "q1_recv2": [
+    1.4058,
+    -1.4513,
+    -1.2948,
+    -2.3257,
+    -2.3345,
+    2.9155,
+    -1.3262
+   ]
+  },
+  {
+   "P1_base": [
+    0.55,
+    0.05
+   ],
+   "P1_z": 0.495,
+   "P1_yaw_deg": -156.5,
+   "P2_base": [
+    -0.55,
+    0.05
+   ],
+   "P2_z": 0.85,
+   "P2_yaw_deg": -20.3,
+   "P1_tuck_poses": 1,
+   "P1_tighten_poses": 1,
+   "ok": true,
+   "score": 26.6,
+   "handoff_mm": 42.0,
+   "pull_min_mm": 42.0,
+   "release_mm": 50.0,
+   "wrap2_mm": 26.6,
+   "pull_to_VW": [
+    -173,
+    100
+   ],
+   "behind_mm": 10,
+   "P1_recv_approach_local": [
+    0.93,
+    0.0,
+    -0.37
+   ],
+   "P2_push_approach_local": [
+    0.0,
+    -0.57,
+    0.82
+   ],
+   "q1_grasp": [
+    0.2374,
+    -0.4415,
+    -0.1214,
+    -2.464,
+    -2.2347,
+    2.4336,
+    -0.0456
+   ],
+   "q1_approach": [
+    0.2976,
+    -0.74,
+    -0.0233,
+    -2.7108,
+    -2.0225,
+    2.3541,
+    -0.2035
+   ],
+   "q1_pull_end": [
+    0.2705,
+    -0.2349,
+    0.0475,
+    -2.4935,
+    -2.1369,
+    2.3773,
+    0.5783
+   ],
+   "q2_start": [
+    0.2248,
+    0.2571,
+    0.0619,
+    -2.2052,
+    -1.9386,
+    1.8361,
+    0.1516
+   ],
+   "q2_push_end": [
+    0.2825,
+    0.4215,
+    0.0105,
+    -2.1747,
+    -1.9574,
+    1.7913,
+    0.2823
+   ],
+   "q2_retreat": [
+    0.3039,
+    0.3018,
+    0.087,
+    -2.262,
+    -1.878,
+    1.7375,
+    0.2278
+   ],
+   "q2_push2_end": [
+    0.2875,
+    0.4278,
+    0.0081,
+    -2.1642,
+    -1.9536,
+    1.7923,
+    0.2782
+   ],
+   "q1_carry": [
+    -1.1332,
+    -0.9394,
+    0.7725,
+    -2.1371,
+    -2.0873,
+    3.3318,
+    -2.7947
+   ],
+   "q1_recv2": [
+    0.2417,
+    -0.4577,
+    -0.125,
+    -2.4672,
+    -2.223,
+    2.4389,
+    -0.0638
+   ]
+  }
+ ],
+ "P1_options": {
+  "((0.55, -0.2), 0.495)": {
+   "res": 1,
+   "carry": 3,
+   "recv2": 2,
+   "tuck": 1,
+   "tight": 1,
+   "why": [
+    [
+     "recv P1 link5 on fc_tray_body",
+     27
+    ],
+    [
+     "recv P1 link6 on fc_tray_body",
+     13
+    ],
+    [
+     "recv P1 link3 on fc_tray_body",
+     8
+    ],
+    [
+     "recv P1 link6 on tf7000_pad_side_L",
+     3
+    ]
+   ]
+  },
+  "((0.55, -0.4), 0.495)": {
+   "res": 1,
+   "carry": 3,
+   "recv2": 2,
+   "tuck": 1,
+   "tight": 0,
+   "why": [
+    [
+     "recv P1 link5 on fc_tray_body",
+     22
+    ],
+    [
+     "recv P1 link4 on fc_tray_body",
+     16
+    ],
+    [
+     "recv P1 link6 on fc_tray_body",
+     11
+    ],
+    [
+     "recv P1 link3 on fc_tray_body",
+     8
+    ]
+   ]
+  },
+  "((0.45, -0.62), 0.495)": {
+   "res": 0,
+   "carry": 3,
+   "recv2": 1,
+   "tuck": 1,
+   "tight": 1,
+   "why": [
+    [
+     "recv P1 link5 on fc_tray_body",
+     25
+    ],
+    [
+     "recv P1 link6 on fc_tray_body",
+     15
+    ],
+    [
+     "recv P1 link3 on fc_tray_body",
+     12
+    ],
+    [
+     "recv P1 link4 on fc_tray_body",
+     5
+    ]
+   ]
+  },
+  "((0.25, -0.62), 0.495)": {
+   "res": 0,
+   "carry": 2,
+   "recv2": 1,
+   "tuck": 0,
+   "tight": 0,
+   "why": [
+    [
+     "recv P1 link3 on fc_tray_body",
+     56
+    ],
+    [
+     "recv P1 link6 on fc_tray_body",
+     15
+    ],
+    [
+     "recv P1 link3 on tf7000_chassis",
+     7
+    ],
+    [
+     "recv P1 link4 on fc_tray_body",
+     6
+    ]
+   ]
+  },
+  "((0.05, -0.62), 0.495)": {
+   "res": 0,
+   "carry": 0,
+   "recv2": 0,
+   "tuck": 0,
+   "tight": 1,
+   "why": [
+    [
+     "recv P1 link3 on fc_tray_body",
+     66
+    ],
+    [
+     "recv P1 link4 on fc_tray_body",
+     13
+    ],
+    [
+     "recv P1 link3 on tf7000_chassis",
+     11
+    ],
+    [
+     "recv P1 link4 on tf7000_chassis",
+     3
+    ]
+   ]
+  },
+  "((0.55, 0.05), 0.495)": {
+   "res": 1,
+   "carry": 3,
+   "recv2": 1,
+   "tuck": 1,
+   "tight": 1,
+   "why": [
+    [
+     "recv P1 link6 on fc_tray_body",
+     20
+    ],
+    [
+     "recv P1 link5 on fc_tray_body",
+     14
+    ],
+    [
+     "recv P1 link5 on tf7000_post_side_L",
+     7
+    ],
+    [
+     "recv P1 link7 on fc_tray_body",
+     5
+    ]
+   ]
+  },
+  "((0.55, -0.2), 0.7)": {
+   "res": 0,
+   "carry": 3,
+   "recv2": 1,
+   "tuck": 1,
+   "tight": 1,
+   "why": [
+    [
+     "recv P1 link5 on fc_tray_body",
+     47
+    ],
+    [
+     "recv P1 link6 on racket_col_ring_0168_top",
+     8
+    ],
+    [
+     "recv P1 link4 on fc_tray_body",
+     7
+    ],
+    [
+     "recv P1 link6 on tf7000_pad_side_L",
+     7
+    ]
+   ]
+  },
+  "((0.55, -0.4), 0.7)": {
+   "res": 0,
+   "carry": 3,
+   "recv2": 1,
+   "tuck": 1,
+   "tight": 1,
+   "why": [
+    [
+     "recv P1 link5 on fc_tray_body",
+     26
+    ],
+    [
+     "recv P1 link3 on fc_tray_body",
+     14
+    ],
+    [
+     "recv P1 link6 on tf7000_pad_side_L",
+     6
+    ],
+    [
+     "recv P1 link6 on fc_tray_body",
+     5
+    ]
+   ]
+  },
+  "((0.45, -0.62), 0.7)": {
+   "res": 0,
+   "carry": 3,
+   "recv2": 2,
+   "tuck": 1,
+   "tight": 1,
+   "why": [
+    [
+     "recv P1 link5 on fc_tray_body",
+     32
+    ],
+    [
+     "recv P1 link2 on fc_tray_body",
+     14
+    ],
+    [
+     "recv P1 link6 on fc_tray_body",
+     4
+    ],
+    [
+     "approach P1 hand on tf7000_post_side_L",
+     2
+    ]
+   ]
+  },
+  "((0.25, -0.62), 0.7)": {
+   "res": 0,
+   "carry": 0,
+   "recv2": 0,
+   "tuck": 0,
+   "tight": 0,
+   "why": [
+    [
+     "recv P1 link1 on fc_tray_body",
+     96
+    ]
+   ]
+  },
+  "((0.05, -0.62), 0.7)": {
+   "res": 0,
+   "carry": 0,
+   "recv2": 0,
+   "tuck": 0,
+   "tight": 0,
+   "why": [
+    [
+     "recv P1 link1 on fc_tray_body",
+     118
+    ]
+   ]
+  },
+  "((0.55, 0.05), 0.7)": {
+   "res": 0,
+   "carry": 3,
+   "recv2": 1,
+   "tuck": 1,
+   "tight": 1,
+   "why": [
+    [
+     "recv P1 link5 on fc_tray_body",
+     28
+    ],
+    [
+     "recv P1 link6 on fc_tray_body",
+     13
+    ],
+    [
+     "recv P1 link4 on fc_tray_body",
+     7
+    ],
+    [
+     "recv P1 link6 on racket_col_ring_0168_top",
+     4
+    ]
+   ]
+  }
+ },
+ "P2_options": {
+  "((-0.55, -0.2), 0.7)": {
+   "n": 0,
+   "why": [
+    [
+     "push1 IK",
+     12
+    ],
+    [
+     "push2 IK",
+     12
+    ],
+    [
+     "push1 end P2 p2_link6 on tf7000_pad_side_L",
+     4
+    ],
+    [
+     "push1 end P2 p2_link6 on racket_col_ring_0178_",
+     4
+    ]
+   ]
+  },
+  "((-0.55, -0.4), 0.7)": {
+   "n": 0,
+   "why": [
+    [
+     "push1 IK",
+     24
+    ],
+    [
+     "push2 IK",
+     20
+    ],
+    [
+     "push1 end P2 p2_link5 on tf7000_pad_side_R",
+     8
+    ],
+    [
+     "push2 end P2 p2_link5 on tf7000_pad_side_R",
+     8
+    ]
+   ]
+  },
+  "((-0.45, -0.62), 0.7)": {
+   "n": 0,
+   "why": [
+    [
+     "push1 IK",
+     24
+    ],
+    [
+     "push2 IK",
+     20
+    ],
+    [
+     "push2 end P2 p2_link6 on fc_tray_body",
+     8
+    ],
+    [
+     "push1 end P2 p2_link5 on tf7000_pad_side_R",
+     4
+    ]
+   ]
+  },
+  "((0.55, -0.2), 0.7)": {
+   "n": 2,
+   "why": [
+    [
+     "push2 IK",
+     16
+    ],
+    [
+     "push1 IK",
+     12
+    ],
+    [
+     "push1 end P2 p2_link5 on fc_tray_body",
+     12
+    ],
+    [
+     "push2 end P2 p2_link5 on fc_tray_body",
+     12
+    ]
+   ]
+  },
+  "((0.55, 0.05), 0.7)": {
+   "n": 1,
+   "why": [
+    [
+     "push1 IK",
+     20
+    ],
+    [
+     "push2 IK",
+     20
+    ],
+    [
+     "push1 end P2 p2_link5 on fc_tray_body",
+     12
+    ],
+    [
+     "push2 end P2 p2_link5 on fc_tray_body",
+     12
+    ]
+   ]
+  },
+  "((-0.55, 0.05), 0.7)": {
+   "n": 0,
+   "why": [
+    [
+     "push2 IK",
+     28
+    ],
+    [
+     "push1 IK",
+     24
+    ],
+    [
+     "push1 end P2 p2_link6 on tf7000_pad_side_L",
+     4
+    ],
+    [
+     "push1 end P2 p2_link6 on racket_col_ring_0178_",
+     4
+    ]
+   ]
+  },
+  "((-0.55, -0.2), 0.85)": {
+   "n": 0,
+   "why": [
+    [
+     "push1 IK",
+     28
+    ],
+    [
+     "push2 IK",
+     28
+    ],
+    [
+     "push1 end P2 p2_link6 on racket_col_ring_0178_",
+     4
+    ],
+    [
+     "push1 end P2 p2_link5 on racket_col_ring_0052",
+     4
+    ]
+   ]
+  },
+  "((-0.55, -0.4), 0.85)": {
+   "n": 0,
+   "why": [
+    [
+     "push2 IK",
+     28
+    ],
+    [
+     "push1 IK",
+     24
+    ],
+    [
+     "push1 end P2 p2_link6 on fc_tray_body",
+     8
+    ],
+    [
+     "push2 end P2 p2_link6 on fc_tray_body",
+     8
+    ]
+   ]
+  },
+  "((-0.45, -0.62), 0.85)": {
+   "n": 0,
+   "why": [
+    [
+     "push1 IK",
+     20
+    ],
+    [
+     "push2 IK",
+     20
+    ],
+    [
+     "push1 end P2 p2_link6 on fc_tray_body",
+     12
+    ],
+    [
+     "push2 end P2 p2_link6 on fc_tray_body",
+     12
+    ]
+   ]
+  },
+  "((0.55, -0.2), 0.85)": {
+   "n": 2,
+   "why": [
+    [
+     "push2 IK",
+     16
+    ],
+    [
+     "push1 IK",
+     12
+    ],
+    [
+     "push1 end P2 p2_link5 on fc_tray_body",
+     8
+    ],
+    [
+     "push1 end P2 p2_link6 on fc_tray_body",
+     8
+    ]
+   ]
+  },
+  "((0.55, 0.05), 0.85)": {
+   "n": 0,
+   "why": [
+    [
+     "push1 IK",
+     24
+    ],
+    [
+     "push2 IK",
+     20
+    ],
+    [
+     "push1 end P2 p2_link6 on fc_tray_body",
+     8
+    ],
+    [
+     "push2 end P2 p2_link6 on fc_tray_body",
+     8
+    ]
+   ]
+  },
+  "((-0.55, 0.05), 0.85)": {
+   "n": 2,
+   "why": [
+    [
+     "push1 IK",
+     24
+    ],
+    [
+     "push2 IK",
+     24
+    ],
+    [
+     "push1 end P2 p2_link6 on tf7000_pad_side_L",
+     4
+    ],
+    [
+     "push1 end P2 p2_link6 on racket_col_ring_0178_",
+     4
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "log": [
+  {
+   "stage": "C0",
+   "t_start": 0.0,
+   "clamp_A_jaw_centre_mm": [
+    40.0,
+    25.0,
+    1044.5
+   ],
+   "settle_motion_per_s_mm": [
+    7.72,
+    39.93,
+    21.84,
+    32.43,
+    33.05,
+    21.46,
+    39.64,
+    7.25,
+    42.36,
+    7.07
+   ],
+   "tip_mm": [
+    284.2,
+    20.0,
+    1143.1
+   ],
+   "base_mm": [
+    -0.0,
+    20.0,
+    1050.0
+   ],
+   "ok": true,
+   "t_end": 20.6,
+   "wall_s": 22.5,
+   "monitor": {
+    "string_string_overlap_mm": 0.0,
+    "robot_anchor_N": 0.0
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 0
+  },
+  {
+   "stage": "C1",
+   "t_start": 20.6,
+   "attempts": [
+    {
+     "attempt": 1,
+     "track_moves": 0,
+     "too_fast": true,
+     "centred": false
+    },
+    {
+     "attempt": 2,
+     "track_moves": 1,
+     "too_fast": true,
+     "centred": false
+    },
+    {
+     "attempt": 3,
+     "track_moves": 24,
+     "too_fast": false,
+     "centred": true
+    }
+   ],
+   "track_s": 2.66,
+   "finger_N": {
+    "left": 30.0,
+    "right": 30.0
+   },
+   "lead_mm": 88.8,
+   "ok": true,
+   "t_end": 43.26,
+   "wall_s": 28.1,
+   "monitor": {
+    "string_string_overlap_mm": 0.0,
+    "robot_anchor_N": 0.0,
+    "robot_loose_tail_N": 0.978
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 1
+  },
+  {
+   "stage": "C2",
+   "t_start": 43.26,
+   "slip_mm": [
+    0.22,
+    0.065
+   ],
+   "tip_mm": [
+    39.7,
+    12.6,
+    1116.2
+   ],
+   "lead_mm": 88.7,
+   "ok": true,
+   "t_end": 70.21,
+   "wall_s": 63.2,
+   "monitor": {
+    "string_string_overlap_mm": 0.0,
+    "robot_anchor_N": 0.0
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 1
+  },
+  {
+   "stage": "C3",
+   "t_start": 70.21,
+   "slip_mm": [
+    0.005,
+    0.107
+   ],
+   "winding_deg": -183.2,
+   "tip_mm": [
+    39.0,
+    196.5,
+    1065.3
+   ],
+   "ok": true,
+   "t_end": 89.76,
+   "wall_s": 43.2,
+   "monitor": {
+    "string_string_overlap_mm": 0.0,
+    "robot_anchor_N": 0.0
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 1
+  },
+  {
+   "stage": "C4",
+   "t_start": 89.76,
+   "turn_slip_mm": 0.025,
+   "ok": false,
+   "detail": "planner: hand hits the racket frame at pose 3/4",
+   "t_end": 101.95,
+   "wall_s": 27.1,
+   "monitor": {
+    "string_string_overlap_mm": 0.008,
+    "robot_anchor_N": 0.0
+   },
+   "string_racket_overlap_mm": 0.017,
+   "robot_hits": 0,
+   "robot_string_touches": 6
+  }
+ ],
+ "notes": {}
+}

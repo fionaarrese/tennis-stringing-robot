@@ -1,0 +1,26 @@
+end moved 50.4 mm in 1 s after the rig let go; end is -64.6 mm out of M06-throat
+string 2.71 m, 541 pieces; spare on the tray 1.6 m; anchor error 0.000 mm; overlap after settling 1.091 mm
+  FAIL step T1: pull the spare string out of M06-throat, hand over hand  -> cycle 1: grasp outside M06-throat: fingers down beside the string: hand hits the racket frame
+        {"step": "T1", "name": "pull the spare string out of M06-throat, hand over hand", "t_start": 3.3, "ok": false, "detail": "cycle 1: grasp outside M06-throat: fingers down beside the string: hand hits the racket frame", "t_end": 5.06, "robot_contacts_so_far": 0, "wall_seconds": 8.4, "grip_during_pull": {"n": 175, "max_squeeze_N": 0.0, "min_squeeze_N": 0.0, "max_pull_N": 0.0, "max_finger_string_overlap_mm": 0.0, "pull_spikes_over_4N": 0, "ms_with_string_frame_overlap_over_0.625mm": 0}, "max_string_frame_overlap_mm_in_step": 0.446}
+{
+ "test": "tail pull-through, 1.6 m spare",
+ "all_steps_ok": false,
+ "simulated_s": 5.1,
+ "wall_s": 22.9,
+ "wall_s_per_simulated_s": 4.5,
+ "string_m": 2.705,
+ "deepest_string_frame_overlap_mm": 1.091,
+ "deepest_overlap_where": {
+  "value": -0.001090549029095006,
+  "where": "open",
+  "t": 0.06,
+  "pos": [
+   -0.0246,
+   -0.1609,
+   1.0475
+  ]
+ },
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [],
+ "unstable": false
+}

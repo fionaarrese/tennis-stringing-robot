@@ -1,0 +1,125 @@
+{
+ "site": "5H_right",
+ "resume": "_f2c after_P1R (same physics branch)",
+ "stages": {},
+ "stop": "Panda 2 open hand presses on the tail 4.75 N during 'FZ Panda 2 opens the guide fully'",
+ "at_stop": {
+  "label": "at stop",
+  "t": 90.244,
+  "signature": [
+   "A-"
+  ],
+  "topology_ok": false,
+  "tail_tail_gap_mm": 0.074,
+  "tail_anchor_gap_mm": -0.011,
+  "arc_inner_to_mouth_mm": 54.69,
+  "pieces_touching_anchor": 5,
+  "wrap_U_mm": -4.16,
+  "tip_local_mm": [
+   -17.9,
+   -162.7,
+   -5.5
+  ],
+  "energy_pot_J": 1170.33826,
+  "energy_kin_J": 7e-05,
+  "speed_mm_s": 0.0,
+  "plastic_dissipated_J": 0.05226,
+  "max_elastic_moment_Nm": 0.0381,
+  "yield_events": 3310,
+  "max_new_plastic_rotation_deg": 68.6,
+  "max_permanent_curvature_per_mm": 0.601,
+  "monitor": {
+   "max_ss_overlap_mm": 0.133,
+   "max_ss_where": [
+    "tail_g145",
+    "anchor_g19",
+    "FZ hold",
+    85.986
+   ],
+   "max_racket_overlap_mm": 0.519,
+   "max_machine_overlap_mm": 0.0,
+   "max_ss_force_N": 17.917,
+   "max_racket_force_N": 63.636,
+   "max_speed_mm_s": 0.0,
+   "max_grommet_overlap_mm": 0.094,
+   "max_grommet_force_N": 21.645,
+   "max_racket_where": [
+    "racket_col_ring_0119_bottom",
+    "anchor_g25",
+    [
+     6.2,
+     -1.6,
+     -3.6
+    ],
+    "FZ Panda 1 pulls the loop through the aligned guide"
+   ],
+   "max_open_hand_on_tail_N": 4.747,
+   "max_robot_on_anchor_N": 0.0,
+   "max_grip_N": 0.0,
+   "max_finger_tail_overlap_mm": 0.484,
+   "panda_panda_contacts": 0,
+   "max_slip_mm": 0.808
+  },
+  "P1": {
+   "pad_local_mm": [
+    -13.3,
+    -124.9,
+    -0.2
+   ],
+   "finger_N": {
+    "left": 29.45,
+    "right": 30.55
+   },
+   "string_on_hand_N": 8.806,
+   "holding": true
+  },
+  "P2": {
+   "pad_local_mm": [
+    -24.7,
+    10.9,
+    13.3
+   ],
+   "finger_N": {
+    "left": 1232.82,
+    "right": 0.0
+   },
+   "string_on_hand_N": 12.883,
+   "holding": false
+  }
+ },
+ "runtime_s": 244.6,
+ "sim_time_s": 90.244,
+ "monitor": {
+  "max_ss_overlap_mm": 0.133,
+  "max_ss_where": [
+   "tail_g145",
+   "anchor_g19",
+   "FZ hold",
+   85.986
+  ],
+  "max_racket_overlap_mm": 0.519,
+  "max_machine_overlap_mm": 0.0,
+  "max_ss_force_N": 17.917,
+  "max_racket_force_N": 63.636,
+  "max_speed_mm_s": 0.0,
+  "max_grommet_overlap_mm": 0.094,
+  "max_grommet_force_N": 21.645,
+  "max_racket_where": [
+   "racket_col_ring_0119_bottom",
+   "anchor_g25",
+   [
+    6.2,
+    -1.6,
+    -3.6
+   ],
+   "FZ Panda 1 pulls the loop through the aligned guide"
+  ],
+  "max_open_hand_on_tail_N": 4.747,
+  "max_robot_on_anchor_N": 0.0,
+  "max_grip_N": 0.0,
+  "max_finger_tail_overlap_mm": 0.484,
+  "panda_panda_contacts": 0,
+  "max_slip_mm": 0.808
+ },
+ "plastic_dissipated_J": 0.05226
+}

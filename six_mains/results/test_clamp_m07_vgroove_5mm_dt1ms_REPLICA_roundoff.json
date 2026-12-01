@@ -1,0 +1,3645 @@
+{
+ "source": "C:\\Users\\farre\\tennis-stringing-robot\\six_mains\\checkpoints\\run10_grip41_pull110\\after_A9.pkl",
+ "fingertip_face_blocks": "vgroove",
+ "steps": [
+  {
+   "step": "A10a",
+   "name": "end A: ONE push into M07-throat, past clamp A",
+   "t_start": 114.31,
+   "aim_offsets_mm": [
+    0.02
+   ],
+   "pad_moved_mm": 42.87,
+   "tip_moved_mm": 42.84,
+   "slip_in_grip_mm": 0.049,
+   "max_bend_deg": 19.74,
+   "tip_inside_racket_mm": 24.6,
+   "end_beyond_clamp_jaws_mm": 10.6,
+   "ok": true,
+   "t_end": 119.88,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 129.9,
+   "time_step_ms": 1.0,
+   "every_physics_step": {
+    "physics_steps": 5564,
+    "max_finger_string_force_N": [
+     13042.0,
+     119.862
+    ],
+    "max_jaw_string_force_N": [
+     0.0,
+     null
+    ],
+    "max_arm_joint_speed_rad_s": [
+     0.025,
+     116.87
+    ],
+    "max_solver_iterations": 29
+   },
+   "max_string_frame_overlap_mm_in_step": 0.039,
+   "max_overlap_at": {
+    "value": -3.926353052178524e-05,
+    "where": "insert into M07-throat: push 1",
+    "t": 119.87,
+    "pos": [
+     -0.0074,
+     0.1635,
+     1.0464
+    ]
+   }
+  },
+  {
+   "step": "A11",
+   "name": "end A: clamp A closes on M07, release",
+   "t_start": 119.88,
+   "ok": false,
+   "detail": "end A: clamp A closes on M07, release: string-frame overlap 2.02 mm (limit 0.625 mm) at t = 122.67 s, during 'lift'",
+   "t_end": 126.89,
+   "robot_contacts_so_far": 1,
+   "wall_seconds": 166.1,
+   "time_step_ms": 1.0,
+   "every_physics_step": {
+    "physics_steps": 7017,
+    "max_finger_string_force_N": [
+     115462.3,
+     120.179
+    ],
+    "max_jaw_string_force_N": [
+     405.9,
+     120.121
+    ],
+    "max_arm_joint_speed_rad_s": [
+     0.739,
+     122.643
+    ],
+    "max_solver_iterations": 35
+   },
+   "max_string_frame_overlap_mm_in_step": 2.025,
+   "max_overlap_at": {
+    "value": -0.002024622234500572,
+    "where": "lift",
+    "t": 122.67,
+    "pos": [
+     -0.0119,
+     0.1759,
+     1.0486
+    ]
+   }
+  }
+ ],
+ "robot_contacts": [
+  {
+   "what": "right_finger touches the racket",
+   "during": "clamp closes",
+   "t": 120.108
+  }
+ ],
+ "string_touches": [],
+ "trace": [
+  {
+   "t": 114.31,
+   "label": "start (run 10 after A9)",
+   "tip_progress_mm": -5.99,
+   "end_beyond_jaws_mm": -32.26,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.406
+  },
+  {
+   "t": 114.35,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.99,
+   "end_beyond_jaws_mm": -32.25,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.033
+  },
+  {
+   "t": 114.4,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.99,
+   "end_beyond_jaws_mm": -32.25,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.034
+  },
+  {
+   "t": 114.45,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.97,
+   "end_beyond_jaws_mm": -32.23,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 114.5,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.93,
+   "end_beyond_jaws_mm": -32.19,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 114.55,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.87,
+   "end_beyond_jaws_mm": -32.14,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 114.6,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.8,
+   "end_beyond_jaws_mm": -32.06,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 114.65,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.7,
+   "end_beyond_jaws_mm": -31.97,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 114.7,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.59,
+   "end_beyond_jaws_mm": -31.85,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 114.75,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.45,
+   "end_beyond_jaws_mm": -31.71,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 114.8,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.3,
+   "end_beyond_jaws_mm": -31.56,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 114.85,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -5.12,
+   "end_beyond_jaws_mm": -31.38,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 114.9,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -4.93,
+   "end_beyond_jaws_mm": -31.19,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 114.95,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -4.72,
+   "end_beyond_jaws_mm": -30.99,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.0,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -4.5,
+   "end_beyond_jaws_mm": -30.76,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.05,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -4.26,
+   "end_beyond_jaws_mm": -30.52,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.1,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -4.0,
+   "end_beyond_jaws_mm": -30.26,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.15,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -3.72,
+   "end_beyond_jaws_mm": -29.98,
+   "loop_high_mm": -0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.2,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -3.43,
+   "end_beyond_jaws_mm": -29.69,
+   "loop_high_mm": -0.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.25,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -3.12,
+   "end_beyond_jaws_mm": -29.39,
+   "loop_high_mm": -0.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.3,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -2.8,
+   "end_beyond_jaws_mm": -29.06,
+   "loop_high_mm": -0.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.35,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -2.46,
+   "end_beyond_jaws_mm": -28.73,
+   "loop_high_mm": -0.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.4,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -2.11,
+   "end_beyond_jaws_mm": -28.37,
+   "loop_high_mm": -0.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.45,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -1.75,
+   "end_beyond_jaws_mm": -28.01,
+   "loop_high_mm": 0.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.5,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -1.37,
+   "end_beyond_jaws_mm": -27.63,
+   "loop_high_mm": 0.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.55,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -0.97,
+   "end_beyond_jaws_mm": -27.24,
+   "loop_high_mm": 0.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.6,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -0.57,
+   "end_beyond_jaws_mm": -26.83,
+   "loop_high_mm": 0.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.65,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": -0.15,
+   "end_beyond_jaws_mm": -26.41,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.0,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.7,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 0.28,
+   "end_beyond_jaws_mm": -25.98,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.0,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.75,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 0.72,
+   "end_beyond_jaws_mm": -25.54,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.0,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.8,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 1.18,
+   "end_beyond_jaws_mm": -25.09,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.0,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.85,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 1.64,
+   "end_beyond_jaws_mm": -24.62,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.0,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.9,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 2.11,
+   "end_beyond_jaws_mm": -24.15,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.0,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 115.95,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 2.6,
+   "end_beyond_jaws_mm": -23.66,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.0,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.0,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 3.09,
+   "end_beyond_jaws_mm": -23.17,
+   "loop_high_mm": 0.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.9,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.05,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 3.59,
+   "end_beyond_jaws_mm": -22.67,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.9,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.1,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 4.11,
+   "end_beyond_jaws_mm": -22.16,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.9,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.15,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 4.63,
+   "end_beyond_jaws_mm": -21.64,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.9,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.2,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 5.15,
+   "end_beyond_jaws_mm": -21.11,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.9,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.25,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 5.69,
+   "end_beyond_jaws_mm": -20.57,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.9,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.3,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 6.23,
+   "end_beyond_jaws_mm": -20.03,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.8,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.35,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 6.78,
+   "end_beyond_jaws_mm": -19.48,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.8,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.4,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 7.34,
+   "end_beyond_jaws_mm": -18.93,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.8,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.45,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 7.9,
+   "end_beyond_jaws_mm": -18.37,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.8,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.5,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 8.46,
+   "end_beyond_jaws_mm": -17.8,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.8,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.55,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 9.03,
+   "end_beyond_jaws_mm": -17.23,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.8,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.6,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 9.61,
+   "end_beyond_jaws_mm": -16.65,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.7,
+   "finger_q_mm": [
+    0.627,
+    0.622
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.65,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 10.19,
+   "end_beyond_jaws_mm": -16.07,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.7,
+   "finger_q_mm": [
+    0.627,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.7,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 10.77,
+   "end_beyond_jaws_mm": -15.49,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.75,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 11.36,
+   "end_beyond_jaws_mm": -14.9,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.8,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 11.95,
+   "end_beyond_jaws_mm": -14.31,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.85,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 12.54,
+   "end_beyond_jaws_mm": -13.72,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.6,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.9,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 13.14,
+   "end_beyond_jaws_mm": -13.13,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 116.95,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 13.73,
+   "end_beyond_jaws_mm": -12.53,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.0,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 14.33,
+   "end_beyond_jaws_mm": -11.93,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.05,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 14.93,
+   "end_beyond_jaws_mm": -11.34,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.1,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 15.53,
+   "end_beyond_jaws_mm": -10.74,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.8,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.15,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 16.12,
+   "end_beyond_jaws_mm": -10.14,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.8,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.2,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 16.72,
+   "end_beyond_jaws_mm": -9.54,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.8,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.25,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 17.32,
+   "end_beyond_jaws_mm": -8.94,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.9,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.3,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 17.91,
+   "end_beyond_jaws_mm": -8.35,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.9,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.35,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 18.51,
+   "end_beyond_jaws_mm": -7.75,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 5.9,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.4,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 19.1,
+   "end_beyond_jaws_mm": -7.16,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.0,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.45,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 19.69,
+   "end_beyond_jaws_mm": -6.57,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.0,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.5,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 20.28,
+   "end_beyond_jaws_mm": -5.99,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.0,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.55,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 20.86,
+   "end_beyond_jaws_mm": -5.4,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.6,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 21.44,
+   "end_beyond_jaws_mm": -4.82,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.65,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 22.01,
+   "end_beyond_jaws_mm": -4.25,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.1,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.7,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 22.58,
+   "end_beyond_jaws_mm": -3.68,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.75,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 23.15,
+   "end_beyond_jaws_mm": -3.11,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.8,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 23.71,
+   "end_beyond_jaws_mm": -2.55,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.2,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.85,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 24.26,
+   "end_beyond_jaws_mm": -2.0,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.3,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.9,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 24.81,
+   "end_beyond_jaws_mm": -1.45,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 6.3,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 117.95,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 25.35,
+   "end_beyond_jaws_mm": -0.91,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.1,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.0,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 25.89,
+   "end_beyond_jaws_mm": -0.38,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.1,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.05,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 26.41,
+   "end_beyond_jaws_mm": 0.15,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.1,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.1,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 26.93,
+   "end_beyond_jaws_mm": 0.67,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.1,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.15,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 27.44,
+   "end_beyond_jaws_mm": 1.18,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.2,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.2,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 27.94,
+   "end_beyond_jaws_mm": 1.68,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.3,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.25,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 28.43,
+   "end_beyond_jaws_mm": 2.17,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.4,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.3,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 28.92,
+   "end_beyond_jaws_mm": 2.65,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.5,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.35,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 29.39,
+   "end_beyond_jaws_mm": 3.13,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.5,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.4,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 29.85,
+   "end_beyond_jaws_mm": 3.59,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.6,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.45,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 30.3,
+   "end_beyond_jaws_mm": 4.04,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.6,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.5,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 30.74,
+   "end_beyond_jaws_mm": 4.48,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.55,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 31.17,
+   "end_beyond_jaws_mm": 4.91,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.6,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 31.59,
+   "end_beyond_jaws_mm": 5.32,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.65,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 31.99,
+   "end_beyond_jaws_mm": 5.73,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 7.7,
+   "finger_q_mm": [
+    0.628,
+    0.621
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.7,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 32.38,
+   "end_beyond_jaws_mm": 6.12,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 10.8,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.75,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 32.76,
+   "end_beyond_jaws_mm": 6.5,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 11.0,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.8,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 33.12,
+   "end_beyond_jaws_mm": 6.86,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 11.1,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.85,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 33.47,
+   "end_beyond_jaws_mm": 7.21,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 11.2,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.9,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 33.8,
+   "end_beyond_jaws_mm": 7.54,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 11.4,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 118.95,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 34.12,
+   "end_beyond_jaws_mm": 7.86,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 11.6,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 119.0,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 34.43,
+   "end_beyond_jaws_mm": 8.17,
+   "loop_high_mm": 0.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 11.7,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 119.05,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 34.72,
+   "end_beyond_jaws_mm": 8.45,
+   "loop_high_mm": 0.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 11.9,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.035
+  },
+  {
+   "t": 119.1,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 34.99,
+   "end_beyond_jaws_mm": 8.73,
+   "loop_high_mm": 0.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 12.0,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.036
+  },
+  {
+   "t": 119.15,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 35.24,
+   "end_beyond_jaws_mm": 8.98,
+   "loop_high_mm": 0.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 12.2,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.036
+  },
+  {
+   "t": 119.2,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 35.48,
+   "end_beyond_jaws_mm": 9.22,
+   "loop_high_mm": 0.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 12.4,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.036
+  },
+  {
+   "t": 119.25,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 35.7,
+   "end_beyond_jaws_mm": 9.44,
+   "loop_high_mm": 0.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 12.5,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.036
+  },
+  {
+   "t": 119.3,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 35.9,
+   "end_beyond_jaws_mm": 9.64,
+   "loop_high_mm": 0.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 12.7,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.037
+  },
+  {
+   "t": 119.35,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.09,
+   "end_beyond_jaws_mm": 9.83,
+   "loop_high_mm": 0.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 12.9,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.037
+  },
+  {
+   "t": 119.4,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.25,
+   "end_beyond_jaws_mm": 9.99,
+   "loop_high_mm": 0.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 13.0,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.037
+  },
+  {
+   "t": 119.45,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.4,
+   "end_beyond_jaws_mm": 10.14,
+   "loop_high_mm": 0.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 13.1,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.037
+  },
+  {
+   "t": 119.5,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.53,
+   "end_beyond_jaws_mm": 10.26,
+   "loop_high_mm": 0.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 13.2,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.037
+  },
+  {
+   "t": 119.55,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.63,
+   "end_beyond_jaws_mm": 10.37,
+   "loop_high_mm": 0.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 13.2,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.038
+  },
+  {
+   "t": 119.6,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.72,
+   "end_beyond_jaws_mm": 10.46,
+   "loop_high_mm": 0.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 13.3,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.038
+  },
+  {
+   "t": 119.65,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.78,
+   "end_beyond_jaws_mm": 10.52,
+   "loop_high_mm": 0.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 14.9,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.038
+  },
+  {
+   "t": 119.7,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.83,
+   "end_beyond_jaws_mm": 10.57,
+   "loop_high_mm": 0.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 13.4,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.038
+  },
+  {
+   "t": 119.75,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.85,
+   "end_beyond_jaws_mm": 10.59,
+   "loop_high_mm": 0.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 13.5,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.038
+  },
+  {
+   "t": 119.8,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.87,
+   "end_beyond_jaws_mm": 10.61,
+   "loop_high_mm": 0.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 13.4,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.039
+  },
+  {
+   "t": 119.85,
+   "label": "insert into M07-throat: push 1",
+   "tip_progress_mm": 36.88,
+   "end_beyond_jaws_mm": 10.62,
+   "loop_high_mm": 0.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 13.7,
+   "finger_q_mm": [
+    0.628,
+    0.62
+   ],
+   "overlap_in_step_mm": 0.039
+  },
+  {
+   "t": 119.9,
+   "label": "clamp closes",
+   "tip_progress_mm": 36.74,
+   "end_beyond_jaws_mm": 10.48,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 49.5,
+   "finger_q_mm": [
+    0.414,
+    0.483
+   ],
+   "overlap_in_step_mm": 0.039
+  },
+  {
+   "t": 119.95,
+   "label": "clamp closes",
+   "tip_progress_mm": 36.41,
+   "end_beyond_jaws_mm": 10.14,
+   "loop_high_mm": 1.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 26658.4,
+   "finger_q_mm": [
+    0.189,
+    -0.017
+   ],
+   "overlap_in_step_mm": 0.049
+  },
+  {
+   "t": 120.0,
+   "label": "clamp closes",
+   "tip_progress_mm": 36.41,
+   "end_beyond_jaws_mm": 10.15,
+   "loop_high_mm": 0.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 26676.9,
+   "finger_q_mm": [
+    0.438,
+    0.149
+   ],
+   "overlap_in_step_mm": 0.19
+  },
+  {
+   "t": 120.05,
+   "label": "clamp closes",
+   "tip_progress_mm": 36.4,
+   "end_beyond_jaws_mm": 10.14,
+   "loop_high_mm": 0.9,
+   "clamp_A_squeeze_N": 2.4,
+   "finger_string_max_N": 26638.1,
+   "finger_q_mm": [
+    0.375,
+    0.103
+   ],
+   "overlap_in_step_mm": 0.329
+  },
+  {
+   "t": 120.1,
+   "label": "clamp closes",
+   "tip_progress_mm": 36.67,
+   "end_beyond_jaws_mm": 10.45,
+   "loop_high_mm": 0.7,
+   "clamp_A_squeeze_N": 37.6,
+   "finger_string_max_N": 26526.5,
+   "finger_q_mm": [
+    0.257,
+    -0.005
+   ],
+   "overlap_in_step_mm": 0.329
+  },
+  {
+   "t": 120.15,
+   "label": "clamp closes",
+   "tip_progress_mm": 36.84,
+   "end_beyond_jaws_mm": 10.63,
+   "loop_high_mm": 0.8,
+   "clamp_A_squeeze_N": 12.2,
+   "finger_string_max_N": 26930.4,
+   "finger_q_mm": [
+    0.514,
+    0.226
+   ],
+   "overlap_in_step_mm": 0.329
+  },
+  {
+   "t": 120.2,
+   "label": "clamp closes",
+   "tip_progress_mm": 34.89,
+   "end_beyond_jaws_mm": 8.62,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 10.5,
+   "finger_string_max_N": 76092.2,
+   "finger_q_mm": [
+    0.104,
+    -0.078
+   ],
+   "overlap_in_step_mm": 0.664
+  },
+  {
+   "t": 120.25,
+   "label": "clamp closes",
+   "tip_progress_mm": 34.58,
+   "end_beyond_jaws_mm": 8.32,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.7,
+   "finger_string_max_N": 80097.9,
+   "finger_q_mm": [
+    -0.012,
+    -0.152
+   ],
+   "overlap_in_step_mm": 0.664
+  },
+  {
+   "t": 120.3,
+   "label": "clamp closes",
+   "tip_progress_mm": 34.88,
+   "end_beyond_jaws_mm": 8.62,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.6,
+   "finger_string_max_N": 88745.4,
+   "finger_q_mm": [
+    0.066,
+    -0.047
+   ],
+   "overlap_in_step_mm": 0.664
+  },
+  {
+   "t": 120.35,
+   "label": "clamp closes",
+   "tip_progress_mm": 34.99,
+   "end_beyond_jaws_mm": 8.72,
+   "loop_high_mm": 0.9,
+   "clamp_A_squeeze_N": 0.3,
+   "finger_string_max_N": 88578.2,
+   "finger_q_mm": [
+    0.076,
+    -0.089
+   ],
+   "overlap_in_step_mm": 0.664
+  },
+  {
+   "t": 120.4,
+   "label": "release",
+   "tip_progress_mm": 34.89,
+   "end_beyond_jaws_mm": 8.63,
+   "loop_high_mm": 0.6,
+   "clamp_A_squeeze_N": 0.4,
+   "finger_string_max_N": 88548.5,
+   "finger_q_mm": [
+    0.175,
+    0.028
+   ],
+   "overlap_in_step_mm": 0.664
+  },
+  {
+   "t": 120.45,
+   "label": "release",
+   "tip_progress_mm": 35.56,
+   "end_beyond_jaws_mm": 9.29,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.8,
+   "finger_string_max_N": 94512.7,
+   "finger_q_mm": [
+    0.008,
+    -0.008
+   ],
+   "overlap_in_step_mm": 0.664
+  },
+  {
+   "t": 120.5,
+   "label": "release",
+   "tip_progress_mm": 35.22,
+   "end_beyond_jaws_mm": 8.95,
+   "loop_high_mm": 0.9,
+   "clamp_A_squeeze_N": 0.5,
+   "finger_string_max_N": 94277.1,
+   "finger_q_mm": [
+    -0.009,
+    0.008
+   ],
+   "overlap_in_step_mm": 0.664
+  },
+  {
+   "t": 120.55,
+   "label": "release",
+   "tip_progress_mm": 34.36,
+   "end_beyond_jaws_mm": 8.1,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.9,
+   "finger_string_max_N": 94214.8,
+   "finger_q_mm": [
+    -0.012,
+    -0.006
+   ],
+   "overlap_in_step_mm": 0.664
+  },
+  {
+   "t": 120.6,
+   "label": "release",
+   "tip_progress_mm": 35.56,
+   "end_beyond_jaws_mm": 9.3,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.6,
+   "finger_string_max_N": 94031.3,
+   "finger_q_mm": [
+    0.145,
+    0.147
+   ],
+   "overlap_in_step_mm": 0.664
+  },
+  {
+   "t": 120.65,
+   "label": "release",
+   "tip_progress_mm": 35.47,
+   "end_beyond_jaws_mm": 9.21,
+   "loop_high_mm": 0.6,
+   "clamp_A_squeeze_N": 0.4,
+   "finger_string_max_N": 93966.6,
+   "finger_q_mm": [
+    0.96,
+    0.881
+   ],
+   "overlap_in_step_mm": 0.664
+  },
+  {
+   "t": 120.7,
+   "label": "release",
+   "tip_progress_mm": 35.08,
+   "end_beyond_jaws_mm": 8.82,
+   "loop_high_mm": 0.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 93903.3,
+   "finger_q_mm": [
+    1.312,
+    1.118
+   ],
+   "overlap_in_step_mm": 0.833
+  },
+  {
+   "t": 120.75,
+   "label": "release",
+   "tip_progress_mm": 35.78,
+   "end_beyond_jaws_mm": 9.51,
+   "loop_high_mm": 0.6,
+   "clamp_A_squeeze_N": 1.0,
+   "finger_string_max_N": 94118.8,
+   "finger_q_mm": [
+    1.409,
+    1.235
+   ],
+   "overlap_in_step_mm": 0.833
+  },
+  {
+   "t": 120.8,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 35.61,
+   "end_beyond_jaws_mm": 9.34,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 1.0,
+   "finger_string_max_N": 94765.8,
+   "finger_q_mm": [
+    1.424,
+    1.259
+   ],
+   "overlap_in_step_mm": 0.833
+  },
+  {
+   "t": 120.85,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 34.82,
+   "end_beyond_jaws_mm": 8.55,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.7,
+   "finger_string_max_N": 94308.5,
+   "finger_q_mm": [
+    1.58,
+    1.439
+   ],
+   "overlap_in_step_mm": 0.833
+  },
+  {
+   "t": 120.9,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 34.75,
+   "end_beyond_jaws_mm": 8.49,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.8,
+   "finger_string_max_N": 94326.5,
+   "finger_q_mm": [
+    1.588,
+    1.447
+   ],
+   "overlap_in_step_mm": 0.833
+  },
+  {
+   "t": 120.95,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 34.72,
+   "end_beyond_jaws_mm": 8.46,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.6,
+   "finger_string_max_N": 94004.6,
+   "finger_q_mm": [
+    1.632,
+    1.501
+   ],
+   "overlap_in_step_mm": 0.833
+  },
+  {
+   "t": 121.0,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 33.7,
+   "end_beyond_jaws_mm": 7.42,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.3,
+   "finger_string_max_N": 107422.7,
+   "finger_q_mm": [
+    1.821,
+    1.727
+   ],
+   "overlap_in_step_mm": 0.833
+  },
+  {
+   "t": 121.05,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 32.97,
+   "end_beyond_jaws_mm": 6.71,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 92271.8,
+   "finger_q_mm": [
+    1.676,
+    1.557
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.1,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 33.67,
+   "end_beyond_jaws_mm": 7.41,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 107879.9,
+   "finger_q_mm": [
+    1.788,
+    1.691
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.15,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 33.49,
+   "end_beyond_jaws_mm": 7.23,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 92392.8,
+   "finger_q_mm": [
+    1.936,
+    1.891
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.2,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 33.17,
+   "end_beyond_jaws_mm": 6.91,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 92549.4,
+   "finger_q_mm": [
+    2.145,
+    2.142
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.25,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 32.88,
+   "end_beyond_jaws_mm": 6.62,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 92475.6,
+   "finger_q_mm": [
+    2.253,
+    2.293
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.3,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 32.05,
+   "end_beyond_jaws_mm": 5.79,
+   "loop_high_mm": 0.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 93013.6,
+   "finger_q_mm": [
+    2.054,
+    2.036
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.35,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 32.09,
+   "end_beyond_jaws_mm": 5.83,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 79879.3,
+   "finger_q_mm": [
+    2.237,
+    2.271
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.4,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 32.05,
+   "end_beyond_jaws_mm": 5.79,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.1,
+   "finger_string_max_N": 94551.6,
+   "finger_q_mm": [
+    2.229,
+    2.266
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.45,
+   "label": "move back from the frame along the string (open)",
+   "tip_progress_mm": 32.03,
+   "end_beyond_jaws_mm": 5.77,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 94973.5,
+   "finger_q_mm": [
+    2.233,
+    2.269
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.5,
+   "label": "open the fingers wide",
+   "tip_progress_mm": 31.94,
+   "end_beyond_jaws_mm": 5.68,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95258.9,
+   "finger_q_mm": [
+    2.32,
+    2.318
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.55,
+   "label": "open the fingers wide",
+   "tip_progress_mm": 31.93,
+   "end_beyond_jaws_mm": 5.67,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95394.7,
+   "finger_q_mm": [
+    2.671,
+    2.603
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.6,
+   "label": "open the fingers wide",
+   "tip_progress_mm": 31.93,
+   "end_beyond_jaws_mm": 5.67,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95576.2,
+   "finger_q_mm": [
+    2.934,
+    2.79
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.65,
+   "label": "open the fingers wide",
+   "tip_progress_mm": 31.93,
+   "end_beyond_jaws_mm": 5.67,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95643.6,
+   "finger_q_mm": [
+    3.312,
+    3.119
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.7,
+   "label": "open the fingers wide",
+   "tip_progress_mm": 31.91,
+   "end_beyond_jaws_mm": 5.65,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95074.7,
+   "finger_q_mm": [
+    3.677,
+    3.441
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.75,
+   "label": "open the fingers wide",
+   "tip_progress_mm": 31.92,
+   "end_beyond_jaws_mm": 5.66,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95551.1,
+   "finger_q_mm": [
+    4.063,
+    3.788
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.8,
+   "label": "open the fingers wide",
+   "tip_progress_mm": 31.91,
+   "end_beyond_jaws_mm": 5.65,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95315.6,
+   "finger_q_mm": [
+    4.341,
+    4.056
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.85,
+   "label": "open the fingers wide",
+   "tip_progress_mm": 31.91,
+   "end_beyond_jaws_mm": 5.64,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 94886.3,
+   "finger_q_mm": [
+    4.406,
+    4.134
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.9,
+   "label": "lift",
+   "tip_progress_mm": 31.9,
+   "end_beyond_jaws_mm": 5.63,
+   "loop_high_mm": 0.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 81601.3,
+   "finger_q_mm": [
+    4.443,
+    4.175
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 121.95,
+   "label": "lift",
+   "tip_progress_mm": 31.9,
+   "end_beyond_jaws_mm": 5.63,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 94970.4,
+   "finger_q_mm": [
+    4.446,
+    4.181
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.0,
+   "label": "lift",
+   "tip_progress_mm": 31.88,
+   "end_beyond_jaws_mm": 5.62,
+   "loop_high_mm": 0.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 94719.9,
+   "finger_q_mm": [
+    4.443,
+    4.178
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.05,
+   "label": "lift",
+   "tip_progress_mm": 31.88,
+   "end_beyond_jaws_mm": 5.62,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95447.9,
+   "finger_q_mm": [
+    4.474,
+    4.212
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.1,
+   "label": "lift",
+   "tip_progress_mm": 31.88,
+   "end_beyond_jaws_mm": 5.62,
+   "loop_high_mm": 0.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95200.3,
+   "finger_q_mm": [
+    4.471,
+    4.209
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.15,
+   "label": "lift",
+   "tip_progress_mm": 31.87,
+   "end_beyond_jaws_mm": 5.61,
+   "loop_high_mm": 0.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95099.0,
+   "finger_q_mm": [
+    4.47,
+    4.208
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.2,
+   "label": "lift",
+   "tip_progress_mm": 31.88,
+   "end_beyond_jaws_mm": 5.61,
+   "loop_high_mm": 0.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 109123.5,
+   "finger_q_mm": [
+    4.473,
+    4.211
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.25,
+   "label": "lift",
+   "tip_progress_mm": 31.87,
+   "end_beyond_jaws_mm": 5.61,
+   "loop_high_mm": 1.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 81800.9,
+   "finger_q_mm": [
+    4.475,
+    4.212
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.3,
+   "label": "lift",
+   "tip_progress_mm": 31.86,
+   "end_beyond_jaws_mm": 5.6,
+   "loop_high_mm": 1.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 94715.4,
+   "finger_q_mm": [
+    4.482,
+    4.224
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.35,
+   "label": "lift",
+   "tip_progress_mm": 31.88,
+   "end_beyond_jaws_mm": 5.62,
+   "loop_high_mm": 1.9,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95591.9,
+   "finger_q_mm": [
+    4.507,
+    4.252
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.4,
+   "label": "lift",
+   "tip_progress_mm": 31.85,
+   "end_beyond_jaws_mm": 5.59,
+   "loop_high_mm": 2.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 96159.0,
+   "finger_q_mm": [
+    4.54,
+    4.291
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.45,
+   "label": "lift",
+   "tip_progress_mm": 31.91,
+   "end_beyond_jaws_mm": 5.65,
+   "loop_high_mm": 2.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95937.2,
+   "finger_q_mm": [
+    4.583,
+    4.343
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.5,
+   "label": "lift",
+   "tip_progress_mm": 31.9,
+   "end_beyond_jaws_mm": 5.64,
+   "loop_high_mm": 2.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 95937.0,
+   "finger_q_mm": [
+    4.571,
+    4.339
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.55,
+   "label": "lift",
+   "tip_progress_mm": 31.91,
+   "end_beyond_jaws_mm": 5.65,
+   "loop_high_mm": 2.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 103480.9,
+   "finger_q_mm": [
+    4.641,
+    4.427
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.6,
+   "label": "lift",
+   "tip_progress_mm": 31.95,
+   "end_beyond_jaws_mm": 5.69,
+   "loop_high_mm": 3.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 102623.9,
+   "finger_q_mm": [
+    4.668,
+    4.476
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.65,
+   "label": "lift",
+   "tip_progress_mm": 30.59,
+   "end_beyond_jaws_mm": 4.33,
+   "loop_high_mm": 3.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    4.398,
+    5.061
+   ],
+   "overlap_in_step_mm": 1.262
+  },
+  {
+   "t": 122.7,
+   "label": "lift",
+   "tip_progress_mm": 27.35,
+   "end_beyond_jaws_mm": 1.09,
+   "loop_high_mm": 9.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 1.4,
+   "finger_q_mm": [
+    5.587,
+    5.575
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 122.75,
+   "label": "lift",
+   "tip_progress_mm": 27.28,
+   "end_beyond_jaws_mm": 1.02,
+   "loop_high_mm": 7.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.626,
+    5.624
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 122.8,
+   "label": "lift",
+   "tip_progress_mm": 27.25,
+   "end_beyond_jaws_mm": 0.99,
+   "loop_high_mm": 5.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 122.85,
+   "label": "lift",
+   "tip_progress_mm": 27.24,
+   "end_beyond_jaws_mm": 0.98,
+   "loop_high_mm": 7.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 122.9,
+   "label": "lift",
+   "tip_progress_mm": 27.24,
+   "end_beyond_jaws_mm": 0.98,
+   "loop_high_mm": 5.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 122.95,
+   "label": "lift",
+   "tip_progress_mm": 27.23,
+   "end_beyond_jaws_mm": 0.97,
+   "loop_high_mm": 5.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.0,
+   "label": "lift",
+   "tip_progress_mm": 27.23,
+   "end_beyond_jaws_mm": 0.97,
+   "loop_high_mm": 7.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.05,
+   "label": "lift",
+   "tip_progress_mm": 27.23,
+   "end_beyond_jaws_mm": 0.96,
+   "loop_high_mm": 7.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.1,
+   "label": "lift",
+   "tip_progress_mm": 27.23,
+   "end_beyond_jaws_mm": 0.96,
+   "loop_high_mm": 7.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.15,
+   "label": "lift",
+   "tip_progress_mm": 27.22,
+   "end_beyond_jaws_mm": 0.96,
+   "loop_high_mm": 6.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.2,
+   "label": "lift",
+   "tip_progress_mm": 27.22,
+   "end_beyond_jaws_mm": 0.96,
+   "loop_high_mm": 5.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.25,
+   "label": "lift",
+   "tip_progress_mm": 27.22,
+   "end_beyond_jaws_mm": 0.96,
+   "loop_high_mm": 6.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.3,
+   "label": "lift",
+   "tip_progress_mm": 27.22,
+   "end_beyond_jaws_mm": 0.96,
+   "loop_high_mm": 7.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.35,
+   "label": "lift",
+   "tip_progress_mm": 27.22,
+   "end_beyond_jaws_mm": 0.96,
+   "loop_high_mm": 7.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.4,
+   "label": "lift",
+   "tip_progress_mm": 27.22,
+   "end_beyond_jaws_mm": 0.96,
+   "loop_high_mm": 6.9,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.45,
+   "label": "lift",
+   "tip_progress_mm": 27.22,
+   "end_beyond_jaws_mm": 0.96,
+   "loop_high_mm": 5.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.5,
+   "label": "lift",
+   "tip_progress_mm": 27.22,
+   "end_beyond_jaws_mm": 0.96,
+   "loop_high_mm": 6.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.55,
+   "label": "lift",
+   "tip_progress_mm": 27.22,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.6,
+   "label": "lift",
+   "tip_progress_mm": 27.22,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 6.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.65,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 7.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.7,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 6.9,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.75,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 6.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.8,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 6.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.85,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 5.9,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.9,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 6.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 123.95,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 7.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.0,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 7.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.05,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 6.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.1,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 5.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.15,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 5.9,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.2,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 6.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.25,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 7.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.3,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 7.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.35,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 6.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.4,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.95,
+   "loop_high_mm": 6.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.45,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.5,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.55,
+   "label": "lift",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.625,
+    5.625
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.6,
+   "label": "fingers back to the normal opening",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.604,
+    5.604
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.65,
+   "label": "fingers back to the normal opening",
+   "tip_progress_mm": 27.21,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    5.049,
+    5.049
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.7,
+   "label": "fingers back to the normal opening",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    4.465,
+    4.465
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.75,
+   "label": "fingers back to the normal opening",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    3.882,
+    3.882
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.8,
+   "label": "fingers back to the normal opening",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    3.299,
+    3.299
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.85,
+   "label": "fingers back to the normal opening",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.715,
+    2.715
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.9,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 7.1,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.16,
+    2.16
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 124.95,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.0,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.05,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.1,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.15,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 7.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.2,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 7.0,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.25,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.3,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.35,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.4,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.45,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.5,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.55,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.6,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.65,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.7,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.75,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.8,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.85,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.8,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.9,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 125.95,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.2,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.0,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.05,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.1,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.9,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.15,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.2,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.25,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.3,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.3,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.94,
+   "loop_high_mm": 6.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.35,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.4,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.45,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.5,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.55,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.6,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.65,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.5,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.7,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.75,
+   "label": "string left alone",
+   "tip_progress_mm": 27.2,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.7,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.8,
+   "label": "string left alone",
+   "tip_progress_mm": 27.19,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.6,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  },
+  {
+   "t": 126.85,
+   "label": "string left alone",
+   "tip_progress_mm": 27.19,
+   "end_beyond_jaws_mm": 0.93,
+   "loop_high_mm": 6.4,
+   "clamp_A_squeeze_N": 0.0,
+   "finger_string_max_N": 0.0,
+   "finger_q_mm": [
+    2.137,
+    2.137
+   ],
+   "overlap_in_step_mm": 2.025
+  }
+ ],
+ "wall_s": 297,
+ "peak_memory_MB": 631,
+ "string_conversion": {
+  "string_pieces_before_after": [
+   660,
+   660
+  ],
+  "fine_pieces_at_end_A": 0,
+  "fine_piece_mm": 2.5,
+  "fine_part_mm": 0.0,
+  "time_step_ms": 1.0,
+  "max_piece_position_change_mm": 0.0,
+  "tip_position_change_mm": 0.0,
+  "hand_position_change_mm": 0.0,
+  "max_velocity_change_m_per_s": 0.0,
+  "stiff_sub_chain_welds_in_fine_part_mm_from_end_A": []
+ }
+}

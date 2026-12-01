@@ -1,0 +1,17 @@
+M08 (M08-head -> M08-throat): OK
+M09 (M09-head -> M09-throat): OK
+M07 (M07-throat -> M07-head): OK
+M10 (M10-throat -> M10-head): OK
+M06 (M06-head -> M06-throat): PROBLEM  6 carry to the next main: 6 carry to the next main (down to the start): left finger hits the racket frame
+M11 (M11-head -> M11-throat): PROBLEM  6 carry to the next main: 6 carry to the next main (down to the start): left finger hits the racket frame
+M05 (M05-throat -> M05-head): PROBLEM  1 insert: 1 insert (down to the start): left finger hits the racket frame
+M12 (M12-throat -> M12-head): PROBLEM  1 insert: 1 insert (down to the start): left finger hits the racket frame
+M04 (M04-head -> M04-throat): PROBLEM  5 pull out: 5 pull out (down to the start): right finger hits the racket frame
+M13 (M13-head -> M13-throat): PROBLEM  4 push out: 4 push out: left finger hits the racket frame; 5 pull out: 5 pull out (down to the start): left finger hits the racket frame
+M03 (M03-throat -> M03-head): PROBLEM  4 push out: 4 push out: left finger hits the racket frame
+M14 (M14-throat -> M14-head): PROBLEM  4 push out: 4 push out: right finger hits the racket frame
+M02 (M02-head -> M02-throat): PROBLEM  4 push out: 4 push out: right finger hits the racket frame
+M15 (M15-head -> M15-throat): PROBLEM  4 push out: 4 push out: left finger hits the racket frame
+M01 (M01-throat -> M01-head): PROBLEM  4 push out: 4 push out: left finger hits the racket frame; 5 pull out: no collision-free arm pose above the start
+M16 (M16-throat -> M16-head): PROBLEM  4 push out: 4 push out: right finger hits the racket frame
+{"mains_all_motions_ok": 4, "mains_total": 16, "setup": {"turntable_deg": 270.0, "robot_base": [-0.3, 0.1], "clamps": "lowered out of the way", "method": "milestone-2 motions, kinematic check"}}

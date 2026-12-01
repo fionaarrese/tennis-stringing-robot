@@ -1,0 +1,5 @@
+part M10: 769 frames (25.6 s) -> M10.mp4
+frame= 5566 fps=0.0 q=-1.0 Lsize=  196756KiB time=00:03:05.46 bitrate=8690.7kbits/s speed= 445x    
+joined C:\Users\farre\tennis-stringing-robot\research_videos\final_mains_demo\final_mains_demo.mp4
+shots ['shot_1_division_clamp_B_closed.png', 'shot_2_M07_reserve_transfer.png', 'shot_3_M06_threaded.png', 'shot_4_clamp_role_exchange.png', 'shot_5_assisted_end_B_init.png', 'shot_6_M09_threaded.png', 'shot_7_M10_tilted_insertion_diagnostic.png', 'shot_8_M10_rising_pull_routing.png']
+RENDER_DONE

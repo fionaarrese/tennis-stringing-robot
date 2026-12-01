@@ -1,0 +1,152 @@
+{
+ "after_A16": {
+  "t_s": 278.1,
+  "loops": {
+   "throat_loop_M08_M07": {
+    "length_mm": 139.4,
+    "reaches_out_mm": 57.5,
+    "highest_above_string_plane_mm": 8.2
+   },
+   "head_link_M08_M09": {
+    "length_mm": 1487.4,
+    "reaches_out_mm": 625.1,
+    "highest_above_string_plane_mm": 1.0
+   },
+   "throat_loop_M09_M10": {
+    "length_mm": 2.5,
+    "reaches_out_mm": 5.4,
+    "highest_above_string_plane_mm": -2.6,
+    "note": "the string is not at both hole entries"
+   }
+  },
+  "hole_positions_from_end_A_mm": {
+   "M07-head": 21.8,
+   "M07-throat": 360.7,
+   "M08-throat": 511.7,
+   "M08-head": 853.2,
+   "M09-head": 2353.9,
+   "M09-throat": null,
+   "M10-throat": null,
+   "M10-head": null
+  }
+ },
+ "after_B7": {
+  "t_s": 330.2,
+  "loops": {
+   "throat_loop_M08_M07": {
+    "length_mm": 218.4,
+    "reaches_out_mm": 90.0,
+    "highest_above_string_plane_mm": 18.0
+   },
+   "head_link_M08_M09": {
+    "length_mm": 1089.9,
+    "reaches_out_mm": 455.2,
+    "highest_above_string_plane_mm": 1.0
+   },
+   "throat_loop_M09_M10": {
+    "length_mm": 0.1,
+    "note": "the string is not at both hole entries"
+   }
+  },
+  "hole_positions_from_end_A_mm": {
+   "M07-head": 21.5,
+   "M07-throat": 359.9,
+   "M08-throat": 589.8,
+   "M08-head": 932.0,
+   "M09-head": 2034.9,
+   "M09-throat": 2376.5,
+   "M10-throat": null,
+   "M10-head": null
+  }
+ },
+ "after_B14": {
+  "t_s": 471.7,
+  "loops": {
+   "throat_loop_M08_M07": {
+    "length_mm": 265.7,
+    "reaches_out_mm": 107.4,
+    "highest_above_string_plane_mm": 28.0
+   },
+   "head_link_M08_M09": {
+    "length_mm": 535.7,
+    "reaches_out_mm": 223.1,
+    "highest_above_string_plane_mm": 1.0
+   },
+   "throat_loop_M09_M10": {
+    "length_mm": 158.2,
+    "reaches_out_mm": 63.5,
+    "highest_above_string_plane_mm": 12.6
+   }
+  },
+  "hole_positions_from_end_A_mm": {
+   "M07-head": 21.6,
+   "M07-throat": 359.9,
+   "M08-throat": 637.1,
+   "M08-head": 979.2,
+   "M09-head": 1527.9,
+   "M09-throat": 1869.4,
+   "M10-throat": 2039.1,
+   "M10-head": 2377.5
+  }
+ },
+ "after_B15": {
+  "t_s": 586.6,
+  "loops": {
+   "throat_loop_M08_M07": {
+    "length_mm": 264.3,
+    "reaches_out_mm": 107.4,
+    "highest_above_string_plane_mm": 27.6
+   },
+   "head_link_M08_M09": {
+    "length_mm": 216.2,
+    "reaches_out_mm": 89.3,
+    "highest_above_string_plane_mm": 8.5
+   },
+   "throat_loop_M09_M10": {
+    "length_mm": 100.5,
+    "reaches_out_mm": 40.0,
+    "highest_above_string_plane_mm": 4.7
+   }
+  },
+  "hole_positions_from_end_A_mm": {
+   "M07-head": 21.6,
+   "M07-throat": 359.9,
+   "M08-throat": 635.7,
+   "M08-head": 977.3,
+   "M09-head": 1206.5,
+   "M09-throat": 1547.5,
+   "M10-throat": 1659.6,
+   "M10-head": 1997.6
+  }
+ },
+ "after_B16": {
+  "t_s": 593.2,
+  "loops": {
+   "throat_loop_M08_M07": {
+    "length_mm": 263.4,
+    "reaches_out_mm": 107.1,
+    "highest_above_string_plane_mm": 27.3
+   },
+   "head_link_M08_M09": {
+    "length_mm": 197.3,
+    "reaches_out_mm": 82.1,
+    "highest_above_string_plane_mm": 7.3
+   },
+   "throat_loop_M09_M10": {
+    "length_mm": 120.4,
+    "reaches_out_mm": 48.5,
+    "highest_above_string_plane_mm": 5.8
+   }
+  },
+  "hole_positions_from_end_A_mm": {
+   "M07-head": 21.6,
+   "M07-throat": 359.9,
+   "M08-throat": 634.8,
+   "M08-head": 976.4,
+   "M09-head": 1186.6,
+   "M09-throat": 1527.5,
+   "M10-throat": 1659.5,
+   "M10-head": 1997.7
+  }
+ }
+}

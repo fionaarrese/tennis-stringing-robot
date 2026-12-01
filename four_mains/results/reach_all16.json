@@ -1,0 +1,647 @@
+{
+ "summary": {
+  "mains_all_motions_ok": 4,
+  "mains_total": 16,
+  "setup": {
+   "turntable_deg": 270.0,
+   "robot_base": [
+    -0.3,
+    0.1
+   ],
+   "clamps": "lowered out of the way",
+   "method": "milestone-2 motions, kinematic check"
+  }
+ },
+ "mains": [
+  {
+   "main": "M08",
+   "first": "M08-head",
+   "second": "M08-throat",
+   "next_first": "M07-throat",
+   "all_motions_ok": true,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 0
+  },
+  {
+   "main": "M09",
+   "first": "M09-head",
+   "second": "M09-throat",
+   "next_first": "M10-throat",
+   "all_motions_ok": true,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 1
+  },
+  {
+   "main": "M07",
+   "first": "M07-throat",
+   "second": "M07-head",
+   "next_first": "M06-head",
+   "all_motions_ok": true,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 2
+  },
+  {
+   "main": "M10",
+   "first": "M10-throat",
+   "second": "M10-head",
+   "next_first": "M11-head",
+   "all_motions_ok": true,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 3
+  },
+  {
+   "main": "M06",
+   "first": "M06-head",
+   "second": "M06-throat",
+   "next_first": "M05-throat",
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": false,
+     "problem": "6 carry to the next main (down to the start): left finger hits the racket frame"
+    }
+   ],
+   "installed_before": 4
+  },
+  {
+   "main": "M11",
+   "first": "M11-head",
+   "second": "M11-throat",
+   "next_first": "M12-throat",
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": false,
+     "problem": "6 carry to the next main (down to the start): left finger hits the racket frame"
+    }
+   ],
+   "installed_before": 5
+  },
+  {
+   "main": "M05",
+   "first": "M05-throat",
+   "second": "M05-head",
+   "next_first": "M04-head",
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": false,
+     "problem": "1 insert (down to the start): left finger hits the racket frame"
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 6
+  },
+  {
+   "main": "M12",
+   "first": "M12-throat",
+   "second": "M12-head",
+   "next_first": "M13-head",
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": false,
+     "problem": "1 insert (down to the start): left finger hits the racket frame"
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 7
+  },
+  {
+   "main": "M04",
+   "first": "M04-head",
+   "second": "M04-throat",
+   "next_first": "M03-throat",
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "5 pull out",
+     "ok": false,
+     "problem": "5 pull out (down to the start): right finger hits the racket frame"
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 8
+  },
+  {
+   "main": "M13",
+   "first": "M13-head",
+   "second": "M13-throat",
+   "next_first": "M14-throat",
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": false,
+     "problem": "4 push out: left finger hits the racket frame"
+    },
+    {
+     "motion": "5 pull out",
+     "ok": false,
+     "problem": "5 pull out (down to the start): left finger hits the racket frame"
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 9
+  },
+  {
+   "main": "M03",
+   "first": "M03-throat",
+   "second": "M03-head",
+   "next_first": "M02-head",
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": false,
+     "problem": "4 push out: left finger hits the racket frame"
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 10
+  },
+  {
+   "main": "M14",
+   "first": "M14-throat",
+   "second": "M14-head",
+   "next_first": "M15-head",
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": false,
+     "problem": "4 push out: right finger hits the racket frame"
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 11
+  },
+  {
+   "main": "M02",
+   "first": "M02-head",
+   "second": "M02-throat",
+   "next_first": "M01-throat",
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": false,
+     "problem": "4 push out: right finger hits the racket frame"
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 12
+  },
+  {
+   "main": "M15",
+   "first": "M15-head",
+   "second": "M15-throat",
+   "next_first": "M16-throat",
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": false,
+     "problem": "4 push out: left finger hits the racket frame"
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "6 carry to the next main",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 13
+  },
+  {
+   "main": "M01",
+   "first": "M01-throat",
+   "second": "M01-head",
+   "next_first": null,
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": false,
+     "problem": "4 push out: left finger hits the racket frame"
+    },
+    {
+     "motion": "5 pull out",
+     "ok": false,
+     "problem": "no collision-free arm pose above the start"
+    }
+   ],
+   "installed_before": 14
+  },
+  {
+   "main": "M16",
+   "first": "M16-throat",
+   "second": "M16-head",
+   "next_first": null,
+   "all_motions_ok": false,
+   "motions": [
+    {
+     "motion": "1 insert",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "2 regrasp inside",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "3 pull along the main",
+     "ok": true,
+     "problem": null
+    },
+    {
+     "motion": "4 push out",
+     "ok": false,
+     "problem": "4 push out: right finger hits the racket frame"
+    },
+    {
+     "motion": "5 pull out",
+     "ok": true,
+     "problem": null
+    }
+   ],
+   "installed_before": 15
+  }
+ ]
+}

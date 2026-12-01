@@ -1,0 +1,8818 @@
+{
+ "candidates": [
+  {
+   "base": [
+    0.3,
+    -0.1
+   ],
+   "rel_height": 0.55,
+   "robot_base_z": 0.495,
+   "holes_collision_free": 59,
+   "mains_ok": 22,
+   "crosses_ok": 37,
+   "park_pose": [
+    0.0,
+    -1.491,
+    0.0,
+    -1.982,
+    0.0,
+    1.15,
+    0.785
+   ],
+   "park_clearance_turning_mm": 30.6,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 32.0,
+   "park_ok": true,
+   "seconds": 297.4,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_pedestal"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_pedestal"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.3,
+    -0.1
+   ],
+   "rel_height": 0.45,
+   "robot_base_z": 0.595,
+   "holes_collision_free": 49,
+   "mains_ok": 21,
+   "crosses_ok": 28,
+   "park_pose": [
+    0.0,
+    -1.7,
+    0.0,
+    -3.0,
+    0.0,
+    1.15,
+    0.785
+   ],
+   "park_clearance_turning_mm": -68.5,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": -2.0,
+   "park_ok": false,
+   "seconds": 292.6,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_pedestal"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_pedestal"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_post_side_R"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "robot hits itself"
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_hub"
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_jaw1"
+    },
+    "C09+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C10+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C11+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C12+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C13+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C14+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_jaw0"
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.3,
+    -0.1
+   ],
+   "rel_height": 0.65,
+   "robot_base_z": 0.395,
+   "holes_collision_free": 59,
+   "mains_ok": 22,
+   "crosses_ok": 37,
+   "park_pose": [
+    0.0,
+    -1.491,
+    0.0,
+    -1.473,
+    0.0,
+    1.575,
+    0.785
+   ],
+   "park_clearance_turning_mm": 60.0,
+   "park_clearance_fixed_mm": 55.0,
+   "park_profile_clearance_mm": 130.0,
+   "park_ok": true,
+   "seconds": 308.0,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_pedestal"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.3,
+    0.0
+   ],
+   "rel_height": 0.45,
+   "robot_base_z": 0.595,
+   "holes_collision_free": 29,
+   "mains_ok": 22,
+   "crosses_ok": 7,
+   "park_pose": [
+    0.0,
+    -1.7,
+    0.0,
+    -3.0,
+    0.0,
+    1.15,
+    0.785
+   ],
+   "park_clearance_turning_mm": -68.5,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": -2.0,
+   "park_ok": false,
+   "seconds": 464.7,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C09+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C10+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C11+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C12+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C13+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_jawbase"
+    },
+    "C14+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_housing"
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M16-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.3,
+    0.0
+   ],
+   "rel_height": 0.55,
+   "robot_base_z": 0.495,
+   "holes_collision_free": 59,
+   "mains_ok": 22,
+   "crosses_ok": 37,
+   "park_pose": [
+    0.0,
+    -1.491,
+    0.0,
+    -1.982,
+    0.0,
+    1.15,
+    0.785
+   ],
+   "park_clearance_turning_mm": 29.3,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 32.0,
+   "park_ok": false,
+   "seconds": 291.0,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_foot"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.3,
+    0.0
+   ],
+   "rel_height": 0.65,
+   "robot_base_z": 0.395,
+   "holes_collision_free": 57,
+   "mains_ok": 21,
+   "crosses_ok": 36,
+   "park_pose": [
+    0.0,
+    -1.491,
+    0.0,
+    -1.473,
+    0.0,
+    1.575,
+    0.785
+   ],
+   "park_clearance_turning_mm": 60.0,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 130.0,
+   "park_ok": true,
+   "seconds": 308.1,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_head_block"
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.38,
+    -0.1
+   ],
+   "rel_height": 0.45,
+   "robot_base_z": 0.595,
+   "holes_collision_free": 57,
+   "mains_ok": 21,
+   "crosses_ok": 36,
+   "park_pose": [
+    0.0,
+    -1.491,
+    0.0,
+    -3.0,
+    0.0,
+    2.425,
+    0.785
+   ],
+   "park_clearance_turning_mm": 6.0,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 6.0,
+   "park_ok": false,
+   "seconds": 277.0,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 0,
+     "reason": "insertion path",
+     "detail": "start pose works but the straight push does not"
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 90.0,
+     "level": 0,
+     "reason": "reach/orientation",
+     "detail": "no aligned IK solution from 13 starts"
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_hub"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.38,
+    -0.1
+   ],
+   "rel_height": 0.55,
+   "robot_base_z": 0.495,
+   "holes_collision_free": 60,
+   "mains_ok": 22,
+   "crosses_ok": 38,
+   "park_pose": [
+    0.0,
+    -1.7,
+    0.0,
+    -2.491,
+    0.0,
+    2.0,
+    0.785
+   ],
+   "park_clearance_turning_mm": 49.6,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 49.6,
+   "park_ok": true,
+   "seconds": 276.1,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_hub"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.38,
+    -0.1
+   ],
+   "rel_height": 0.65,
+   "robot_base_z": 0.395,
+   "holes_collision_free": 60,
+   "mains_ok": 22,
+   "crosses_ok": 38,
+   "park_pose": [
+    0.0,
+    -1.491,
+    0.0,
+    -1.727,
+    0.0,
+    1.575,
+    0.785
+   ],
+   "park_clearance_turning_mm": 60.0,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 145.9,
+   "park_ok": true,
+   "seconds": 203.9,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.38,
+    0.0
+   ],
+   "rel_height": 0.45,
+   "robot_base_z": 0.595,
+   "holes_collision_free": 52,
+   "mains_ok": 22,
+   "crosses_ok": 30,
+   "park_pose": [
+    0.0,
+    -1.7,
+    0.0,
+    -3.0,
+    0.0,
+    1.15,
+    0.785
+   ],
+   "park_clearance_turning_mm": -26.1,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": -2.0,
+   "park_ok": false,
+   "seconds": 301.2,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C10+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C11+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C12+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C13+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_jawbase"
+    },
+    "C14+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_brake_ring"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_hub"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_hub"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.38,
+    0.0
+   ],
+   "rel_height": 0.55,
+   "robot_base_z": 0.495,
+   "holes_collision_free": 59,
+   "mains_ok": 22,
+   "crosses_ok": 37,
+   "park_pose": [
+    0.0,
+    -1.7,
+    0.0,
+    -2.491,
+    0.0,
+    2.0,
+    0.785
+   ],
+   "park_clearance_turning_mm": 42.9,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 42.9,
+   "park_ok": true,
+   "seconds": 283.2,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_hub"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_hub"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_hub"
+    }
+   }
+  },
+  {
+   "base": [
+    0.38,
+    0.0
+   ],
+   "rel_height": 0.65,
+   "robot_base_z": 0.395,
+   "holes_collision_free": 57,
+   "mains_ok": 22,
+   "crosses_ok": 35,
+   "park_pose": [
+    0.0,
+    -1.491,
+    0.0,
+    -1.727,
+    0.0,
+    1.575,
+    0.785
+   ],
+   "park_clearance_turning_mm": 60.0,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 139.8,
+   "park_ok": true,
+   "seconds": 296.1,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C10+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_housing"
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.46,
+    -0.1
+   ],
+   "rel_height": 0.45,
+   "robot_base_z": 0.595,
+   "holes_collision_free": 58,
+   "mains_ok": 21,
+   "crosses_ok": 37,
+   "park_pose": [
+    0.0,
+    -1.7,
+    0.0,
+    -2.745,
+    0.0,
+    2.0,
+    0.785
+   ],
+   "park_clearance_turning_mm": 42.0,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 42.0,
+   "park_ok": true,
+   "seconds": 212.8,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 0,
+     "reason": "insertion path",
+     "detail": "start pose works but the straight push does not"
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 90.0,
+     "level": 0,
+     "reason": "reach/orientation",
+     "detail": "no aligned IK solution from 13 starts"
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.46,
+    -0.1
+   ],
+   "rel_height": 0.55,
+   "robot_base_z": 0.495,
+   "holes_collision_free": 60,
+   "mains_ok": 22,
+   "crosses_ok": 38,
+   "park_pose": [
+    0.0,
+    -1.282,
+    0.0,
+    -2.236,
+    0.0,
+    2.0,
+    0.785
+   ],
+   "park_clearance_turning_mm": 60.0,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 108.5,
+   "park_ok": true,
+   "seconds": 180.5,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    }
+   }
+  },
+  {
+   "base": [
+    0.46,
+    -0.1
+   ],
+   "rel_height": 0.65,
+   "robot_base_z": 0.395,
+   "holes_collision_free": 60,
+   "mains_ok": 22,
+   "crosses_ok": 38,
+   "park_pose": [
+    0.0,
+    -1.491,
+    0.0,
+    -0.2,
+    0.0,
+    2.85,
+    0.785
+   ],
+   "park_clearance_turning_mm": 60.0,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 198.5,
+   "park_ok": true,
+   "seconds": 158.1,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_chassis"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.46,
+    0.0
+   ],
+   "rel_height": 0.45,
+   "robot_base_z": 0.595,
+   "holes_collision_free": 54,
+   "mains_ok": 22,
+   "crosses_ok": 32,
+   "park_pose": [
+    0.0,
+    -1.7,
+    0.0,
+    -2.745,
+    0.0,
+    2.0,
+    0.785
+   ],
+   "park_clearance_turning_mm": 43.6,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 43.6,
+   "park_ok": true,
+   "seconds": 274.9,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_post_throat_R"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_housing"
+    },
+    "C09+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C10+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C11+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_puller_body"
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.46,
+    0.0
+   ],
+   "rel_height": 0.55,
+   "robot_base_z": 0.495,
+   "holes_collision_free": 60,
+   "mains_ok": 22,
+   "crosses_ok": 38,
+   "park_pose": [
+    0.0,
+    -1.7,
+    0.0,
+    -2.491,
+    0.0,
+    2.0,
+    0.785
+   ],
+   "park_clearance_turning_mm": 60.0,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 98.4,
+   "park_ok": true,
+   "seconds": 265.7,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_bar"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  },
+  {
+   "base": [
+    0.46,
+    0.0
+   ],
+   "rel_height": 0.65,
+   "robot_base_z": 0.395,
+   "holes_collision_free": 59,
+   "mains_ok": 22,
+   "crosses_ok": 37,
+   "park_pose": [
+    0.0,
+    -1.7,
+    0.0,
+    -0.709,
+    0.0,
+    3.275,
+    0.785
+   ],
+   "park_clearance_turning_mm": 60.0,
+   "park_clearance_fixed_mm": 60.0,
+   "park_profile_clearance_mm": 188.7,
+   "park_ok": true,
+   "seconds": 268.7,
+   "holes": {
+    "M08-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M07-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M06-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M05-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M04-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M03-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19-y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-throat": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C10-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M01-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01-y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M02-head": {
+     "angle": 90.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M03-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M04-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M05-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M06-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M07-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M08-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M09-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M10-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M11-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M12-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C01+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C02+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-head": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C03+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C04+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C05+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C06+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C07+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C08+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C09+y": {
+     "angle": 0.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_housing"
+    },
+    "C10+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C11+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C12+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C13+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C14+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C15+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C16+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C17+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C18+y": {
+     "angle": 0.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M16-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "C19+y": {
+     "angle": 180.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M15-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M14-throat": {
+     "angle": 270.0,
+     "level": 2,
+     "reason": null,
+     "detail": null
+    },
+    "M13-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M12-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M11-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    },
+    "M10-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits tf7000_foot"
+    },
+    "M09-throat": {
+     "angle": 90.0,
+     "level": 1,
+     "reason": "collision",
+     "detail": "arm/hand hits the frame"
+    }
+   }
+  }
+ ],
+ "best": {
+  "base": [
+   0.38,
+   -0.1
+  ],
+  "rel_height": 0.55,
+  "physics": {
+   "M03-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M02-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C19-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M01-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C18-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C17-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C16-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C15-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C14-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C13-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C12-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C11-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C10-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C09-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C08-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C07-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C06-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C05-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C04-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C03-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M01-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.8,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C02-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C01-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M02-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.8,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M03-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M04-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M05-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M06-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M07-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M08-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M09-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M10-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M11-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M12-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M13-head": {
+    "ok": false,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [
+     [
+      "probe",
+      "racket_col_ring_0122_mid0"
+     ],
+     [
+      "probe",
+      "racket_col_ring_0122_top"
+     ],
+     [
+      "probe",
+      "racket_col_ring_0123_mid0"
+     ]
+    ],
+    "turntable_moved_deg": 0.0
+   },
+   "M14-head": {
+    "ok": false,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [
+     [
+      "probe",
+      "racket_col_ring_0124_top"
+     ],
+     [
+      "probe",
+      "racket_col_ring_0125_mid0"
+     ],
+     [
+      "probe",
+      "racket_col_ring_0125_top"
+     ]
+    ],
+    "turntable_moved_deg": 0.0
+   },
+   "M15-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C01+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C02+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M16-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C03+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C04+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C05+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C06+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C07+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C08+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C09+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C10+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C11+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C12+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C13+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C14+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C15+y": {
+    "ok": true,
+    "tip_past_exit_mm": 25.0,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C16+y": {
+    "ok": true,
+    "tip_past_exit_mm": 25.0,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C17+y": {
+    "ok": true,
+    "tip_past_exit_mm": 25.0,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C18+y": {
+    "ok": true,
+    "tip_past_exit_mm": 25.0,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M16-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C19+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M15-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M14-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 25.0,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   }
+  },
+  "physics_ok": 58
+ },
+ "old": {
+  "base": [
+   0.3,
+   -0.1
+  ],
+  "rel_height": 0.55,
+  "physics": {
+   "M03-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M02-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M01-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C18-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C17-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C16-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C15-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C14-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C13-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C12-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C11-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C10-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C09-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C08-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C07-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C06-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C05-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C04-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C03-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M01-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C02-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C01-y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M02-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M03-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M04-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M05-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M06-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M07-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M08-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M09-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M10-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M11-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M12-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M13-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M14-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M15-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C01+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C02+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M16-head": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C03+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C04+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C05+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C06+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C07+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C08+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C09+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C10+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C11+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C12+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C13+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C14+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C15+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C16+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C17+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C18+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M16-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "C19+y": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M15-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   },
+   "M14-throat": {
+    "ok": true,
+    "tip_past_exit_mm": 24.9,
+    "contacts": [],
+    "turntable_moved_deg": 0.0
+   }
+  },
+  "physics_ok": 59
+ },
+ "chosen": {
+  "base": [
+   0.3,
+   -0.1
+  ],
+  "rel_height": 0.55,
+  "reason": "most holes verified in physics (59/70; candidate (0.38,-0.10) reached 60/70 kinematically but only 58 in physics: the probe touches the frame at M13-head and M14-head while the arm lags). Same placement as the earlier milestones; its park pose clears the turning racket by 30.6 mm (the 0.38 m placement would give 49.6 mm)."
+ }
+}

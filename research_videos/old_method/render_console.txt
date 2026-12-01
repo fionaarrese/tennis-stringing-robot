@@ -1,0 +1,8 @@
+video1 20.5 s
+video2 17.0 s
+video3 14.3 s
+saved screenshot_setup_overview.png
+saved screenshot_B13_start_racket_reserve.png
+saved screenshot_B13_start_loop.png
+saved screenshot_B13_end_loop_tight.png
+saved screenshot_B13_end_grip.png

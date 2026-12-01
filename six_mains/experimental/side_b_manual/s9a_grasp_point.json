@@ -1,0 +1,25 @@
+{
+ "grasp_point_m": [
+  0.015222088545737884,
+  -0.20813962630239743,
+  1.03736506168796
+ ],
+ "grasp_from_end_B_mm": 80,
+ "outside_M09_head_mm": 31.1,
+ "clearance_to_other_string_mm": 21.8,
+ "string_slope_down_deg": 17.1,
+ "hand_to_solids_open_at_grasp_mm": [
+  9.6,
+  [
+   "R_pad_11",
+   "tf7000_post_head_L"
+  ]
+ ],
+ "hand_to_solids_open_on_axis_mm": [
+  9.09,
+  [
+   "R_pad_11",
+   "tf7000_post_head_L"
+  ]
+ ]
+}

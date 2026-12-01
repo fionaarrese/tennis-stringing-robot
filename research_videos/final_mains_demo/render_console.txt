@@ -1,0 +1,13 @@
+part intro: 350 frames (11.7 s) -> intro.mp4
+part division: 1086 frames (36.2 s) -> division.mp4
+part sideA_M07: 1318 frames (43.9 s) -> sideA_M07.mp4
+part sideA_M06: 521 frames (17.4 s) -> sideA_M06.mp4
+part exchange: 220 frames (7.3 s) -> exchange.mp4
+part init: 221 frames (7.4 s) -> init.mp4
+part M09: 541 frames (18.0 s) -> M09.mp4
+part M10: 769 frames (25.6 s) -> M10.mp4
+part final: 540 frames (18.0 s) -> final.mp4
+frame= 5566 fps=0.0 q=-1.0 Lsize=  196777KiB time=00:03:05.46 bitrate=8691.6kbits/s speed= 440x    
+joined C:\Users\farre\tennis-stringing-robot\research_videos\final_mains_demo\final_mains_demo.mp4
+shots ['shot_1_division_clamp_B_closed.png', 'shot_2_M07_reserve_transfer.png', 'shot_3_M06_threaded.png', 'shot_4_clamp_role_exchange.png', 'shot_5_assisted_end_B_init.png', 'shot_6_M09_threaded.png', 'shot_7_M10_tilted_insertion_diagnostic.png', 'shot_8_M10_rising_pull_routing.png']
+RENDER_DONE

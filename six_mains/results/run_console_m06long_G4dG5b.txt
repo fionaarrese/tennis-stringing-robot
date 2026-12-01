@@ -1,0 +1,123 @@
+continuing from the saved state after step G4c (t = 1153.9 s)
+    finger-string contact: Setting A from L4 applied at G4d (t 1153.856): [0.002, 1.0] -> [0.002, 2.0], priority 1, 34 finger geoms
+    G4c pull {"rise": 30, "heading": 30, "L_mm": 100, "planner": {"min_residual_loop_mm": 50.0, "other_judged_mm": 50.0}, "tail_before_after_mm": [262.0, 348.4], "max_pull_N": 0.874, "max_slip_mm": 0.01}
+  ok   step G4d: Option 1 (user, 2026-11-24): the validated G4c draw again, to a ~400 mm tail (longer, looser U loop)
+    [G4d] ok=True wall 202.2 s, mem 638 MB, overlap 0.15 mm, monitor {"physics_steps": 13900, "max_finger_string_force_N": [33.8, 1158.2055], "max_jaw_string_force_N": [7.8, 1160.1065], "max_arm_joint_speed_rad_s": [0.266, 1159.522], "max_solver_iterations": 20}
+        {"step": "G4d", "name": "Option 1 (user, 2026-11-24): the validated G4c draw again, to a ~400 mm tail (longer, looser U loop)", "t_start": 1153.86, "tail_shape": {"tail_mm": 349.2, "min_bend_radius_mm": 126.3, "mean_curvature_1_per_m": 1.66, "bending_energy_index": 2.111}, "pulls": [{"rise": 30, "heading": 30, "L_mm": 100, "planner": {"min_residual_loop_mm": 50.0, "other_judged_mm": 50.0}, "tail_before_after_mm": [262.0, 348.4], "rows": [{"t": 1155.01, "hand_mm": 4.1, "tail_out_mm": 265.2, "pull_N": 0.464, "slip_mm": 0.0}, {"t": 1156.61, "hand_mm": 34.2, "tail_out_mm": 292.7, "pull_N": 0.609, "slip_mm": 0.0}, {"t": 1158.21, "hand_mm": 64.2, "tail_out_mm": 320.3, "pull_N": 0.676, "slip_mm": 0
+    WARNING t=1169.967: string-solid overlap 0.314 mm > half the limit (0.3125 mm) at piece 548 (tf7000_clampA_head, [-26, -89, 1039] mm)
+    G5a tail shape {"tail_mm": 348.9, "min_bend_radius_mm": 24.5, "mean_curvature_1_per_m": 15.65, "bending_energy_index": 129.417, "axial_load_on_grip_N": 0.113, "load_on_grip_N": 0.328}
+  ok   step G5a: carry end A round to M05-throat, aimed along an entry line 8-10 deg toward the racket centre
+    [G5a] ok=True wall 544.1 s, mem 638 MB, overlap 0.205 mm, monitor {"physics_steps": 27909, "max_finger_string_force_N": [37.3, 1164.322], "max_jaw_string_force_N": [27.3, 1170.7125], "max_arm_joint_speed_rad_s": [0.752, 1163.234], "max_solver_iterations": 24}
+        {"step": "G5a", "name": "carry end A round to M05-throat, aimed along an entry line 8-10 deg toward the racket centre", "t_start": 1160.81, "tried": [], "plan": {"yaw": -8.0, "via_mm": [[80, 200, 80], [80, 100, 50], [40, 50, 50]], "final_move_from_dz_mm": 50, "lead_mm": 12.4, "min_residual_loop_mm": 10.0, "other_judged_mm": 24.9}, "lowering_worked_tail_gap_mm": 3.0, "tail_shape_held": {"tail_mm": 348.9, "min_bend_radius_mm": 24.5, "mean_curvature_1_per_m": 15.65, "bending_energy_index": 129.417, "axial_load_on_grip_N": 0.113, "load_on_grip_N": 0.328}, "aim_offsets_mm": [0.02], "tip_before_entry_mm": 6.0, "grip_behind_tip_mm": 12.3, "residual_loop": {"moved_max_mm": 0.256, "grew_mm": 0.0}, "t
+    WARNING t=1174.761: string-solid overlap 0.359 mm > half the limit (0.3125 mm) at piece 547 (tf7000_clampA_head, [-26, -93, 1039] mm)
+    G5b stroke {"k": 1, "planner": {"min_residual_loop_mm": 11.1, "other_judged_mm": 19.9, "worked_tail_mm": 7.6}, "depth_before_after_mm": [-6.0, 5.0], "pad_out_before_after_mm": [18.4, 7.2], "max_force_N": 0.33, "max_slip_mm": 0.0}
+    G5b before release 1: {"tail_mm": 348.8, "min_bend_radius_mm": 25.3, "mean_curvature_1_per_m": 15.4, "bending_energy_index": 124.371, "axial_load_on_grip_N": 0.089, "load_on_grip_N": 0.289}
+    G5b release probe 1: {"grip_eased_to_N": 0.5, "end_crept_out_mm": 7.91, "slip_in_fingers_mm": 5.88, "axial_load_eased_N": null}
+  FAIL step G5b: guarded angled push strokes into M05-throat with regrasps until the end is 38.7 mm in  -> G5b: grip back to full (probe 1 failed): string-racket overlap 1.247 mm (limit 0.625 mm) at piece 613 (racket_col_throat_0271)
+    [G5b] ok=False wall 207.3 s, mem 638 MB, overlap 1.142 mm, monitor {"physics_steps": 12401, "max_finger_string_force_N": [26.0, 1180.94], "max_jaw_string_force_N": [7.8, 1178.7485], "max_arm_joint_speed_rad_s": [0.022, 1175.247], "max_solver_iterations": 28}
+        {"step": "G5b", "name": "guarded angled push strokes into M05-throat with regrasps until the end is 38.7 mm in", "t_start": 1174.76, "ok": false, "detail": "G5b: grip back to full (probe 1 failed): string-racket overlap 1.247 mm (limit 0.625 mm) at piece 613 (racket_col_throat_0271)", "t_end": 1180.96, "robot_contacts_so_far": 0, "wall_seconds": 207.3, "validation": {"contacts": {"normal": {"clamp A holds the string": {"samples": 311, "episodes": 1, "contact_s": 6.22, "longest_episode_s": 6.22, "first_t": 1174.761, "max_force_N": 7.825, "max_total_force_N": 57.677, "max_overlap_mm": 0.4762, "max_contacts": 12, "last_t": 1180.961}, "clamp B holds the string": {"samples": 311, "episodes": 1, "
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 85,
+ "steps_total": 89,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "left_finger touches the string 120 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 246.535,
+   "piece": 24
+  },
+  {
+   "what": "hand touches the string 0 mm from end B (robot body)",
+   "part": "hand",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.225,
+   "piece": 0
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.37,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 2445 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: open the fingers wide",
+   "t": 433.58,
+   "piece": 489
+  },
+  {
+   "what": "left_finger touches the string 2455 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: lift the wide-open hand 50 mm straight up",
+   "t": 433.945,
+   "piece": 491
+  },
+  {
+   "what": "left_finger touches the string 2945 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "N5: open the fingers",
+   "t": 776.265,
+   "piece": 589
+  },
+  {
+   "what": "left_finger touches the string 2945 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "N5: lift",
+   "t": 776.435,
+   "piece": 589
+  },
+  {
+   "what": "right_finger touches the string 3065 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "T01: open the fingers wide",
+   "t": 809.48,
+   "piece": 613
+  },
+  {
+   "what": "right_finger touches the string 3050 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "T01: lift the open hand",
+   "t": 809.6,
+   "piece": 610
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.0011421995931396537,
+  "where": "G5b: grip back to full (probe 1 failed)",
+  "t": 1180.96,
+  "pos": [
+   -0.0221,
+   0.2343,
+   1.0547
+  ],
+  "value_mm": 1.142
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.0004880425787225634,
+  "where": "G5a: lower the end in front of M05-throat",
+  "t": 1172.365,
+  "part": "tf7000_clampA_head",
+  "value_mm": 0.488
+ },
+ "number_of_grasps": 34,
+ "simulated_seconds": 1181.0,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 958 s, peak memory 638 MB

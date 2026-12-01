@@ -1,0 +1,16 @@
+part title: 120 frames (4.0 s)
+part 00: 150 frames (5.0 s)
+part 01: 120 frames (4.0 s)
+part 02: 105 frames (3.5 s)
+part 03: 90 frames (3.0 s)
+part 04: 135 frames (4.5 s)
+part 05: 120 frames (4.0 s)
+part 06: 105 frames (3.5 s)
+part 07: 90 frames (3.0 s)
+part 08: 105 frames (3.5 s)
+part summary: 240 frames (8.0 s)
+joined 11 parts -> C:\Users\farre\tennis-stringing-robot\research_videos\research_progress_nov2026\string_division_complete.mp4
+shot division_screenshot_1_final_stroke.png
+shot division_screenshot_2_clamp_B_closed.png
+shot division_screenshot_3_division_held.png
+RENDER_DONE

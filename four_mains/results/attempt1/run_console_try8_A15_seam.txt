@@ -1,0 +1,47 @@
+continuing from the saved state after step A14 (t = 231.2 s)
+  FAIL step A15: end A: take the slack out of the loop around the frame  -> snug the loop: lost the grip
+        {"step": "A15", "name": "end A: take the slack out of the loop around the frame", "t_start": 231.2, "ok": false, "detail": "snug the loop: lost the grip", "t_end": 278.17, "robot_contacts_so_far": 0, "wall_seconds": 178.5, "loop_before": {"loop_length_mm": 162.6, "loop_reaches_out_mm": 68.0, "loop_highest_above_racket_plane_mm": 10.4}, "tip_out_of_M07_head_after_release_mm": 11.5, "grip_force_N": {"left": 40.2, "right": 38.1}, "grip_during_pull": {"n": 3304, "max_squeeze_N": 154044.57, "min_squeeze_N": 0.0, "max_pull_N": 2.016, "max_finger_string_overlap_mm": 0.639, "pull_spikes_over_4N": 0, "ms_with_string_frame_overlap_over_0.625mm": 140}, "max_string_frame_overlap_mm_so_far": 2.843, "robo
+{
+ "four_central_mains_complete": false,
+ "steps_ok": 18,
+ "steps_total": 34,
+ "string_runs_through_the_eight_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [],
+ "deepest_string_frame_overlap": {
+  "value": -0.00284301725333326,
+  "where": "pull M08 out of the head: loop slack out",
+  "t": 278.11,
+  "pos": [
+   -0.0072,
+   0.1637,
+   1.0484
+  ],
+  "value_mm": 2.843
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.001241890485477746,
+  "where": "pull M08 out of the head: loop slack out",
+  "t": 278.14,
+  "part": "tf7000_clampA_jaw0",
+  "value_mm": 1.242
+ },
+ "number_of_grasps": 18,
+ "simulated_seconds": 278.2,
+ "string": {
+  "pieces": 364,
+  "length_m": 1.82,
+  "piece_length_mm": 5.0
+ },
+ "setup": {
+  "machine": "TF7000 (stringing_machine/)",
+  "turntable_deg": 270.0,
+  "string_plane_height_m": 1.045,
+  "robot_base": [
+   -0.3,
+   0.1
+  ],
+  "clamps": "A on M07 11 mm inside the throat; B on M09 11 mm inside the head, later on M10 60 mm inside the throat"
+ }
+}
+wall time 182 s

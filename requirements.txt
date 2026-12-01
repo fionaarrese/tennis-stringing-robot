@@ -1,0 +1,15 @@
+# Tennis-stringing robot (MuJoCo simulation). Python 3.13 (tested with 3.13.0 on Windows 11).
+# Versions are the ones in the research environment (.venv, pip freeze 2026-12-01).
+mujoco==3.15.0
+numpy==2.5.3
+pillow==13.0.0
+imageio==2.38.1
+imageio-ffmpeg==0.6.0
+matplotlib==3.11.2
+psutil==7.2.2
+trimesh==5.1.1
+manifold3d==3.5.4
+
+# Optional, only for regenerating the racket from its reference documents / SolidWorks (not needed to run or replay):
+#   pymupdf==2.0        racket_v3/extract_references.py (needs the non-public reference PDF)
+#   pywin32==312        racket_v3/run_solidworks_v3.py (Windows + SolidWorks only)

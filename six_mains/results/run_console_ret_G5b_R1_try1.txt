@@ -1,0 +1,231 @@
+continuing from the saved state after step G5a (t = 1168.6 s)
+    finger-string contact: Setting A from L4 applied at G5b (t 1168.570): [0.002, 1.0] -> [0.002, 2.0], priority 1, 34 finger geoms
+    G5b stroke {"k": 1, "planner": {"min_residual_loop_mm": 11.0, "other_judged_mm": 20.5, "worked_tail_mm": 2.6}, "depth_before_after_mm": [-6.0, 3.0], "pad_out_before_after_mm": [18.4, 9.3], "max_force_N": 0.31, "max_slip_mm": 0.0}
+    G5b before release 1: {"tail_mm": 261.7, "min_bend_radius_mm": 21.9, "mean_curvature_1_per_m": 20.63, "bending_energy_index": 144.093, "axial_load_on_grip_N": -0.094, "load_on_grip_N": 0.282}
+  FAIL step G5b: guarded angled push strokes into M05-throat with regrasps until the end is 38.7 mm in  -> G5b: release probe 1: does the end creep out?: the robot presses on loose string with 5.51 N (limit 1.0 N, piece 677)
+    [G5b] ok=False wall 177.0 s, mem 728 MB, overlap 0.246 mm, monitor {"physics_steps": 10121, "max_finger_string_force_N": [13.8, 1170.0765], "max_jaw_string_force_N": [9.5, 1173.528], "max_arm_joint_speed_rad_s": [0.022, 1169.0565], "max_solver_iterations": 26}
+        {"step": "G5b", "name": "guarded angled push strokes into M05-throat with regrasps until the end is 38.7 mm in", "t_start": 1168.57, "ok": false, "detail": "G5b: release probe 1: does the end creep out?: the robot presses on loose string with 5.51 N (limit 1.0 N, piece 677)", "t_end": 1173.63, "robot_contacts_so_far": 0, "wall_seconds": 177.0, "validation": {"contacts": {"normal": {"clamp A holds the string": {"samples": 254, "episodes": 1, "contact_s": 5.08, "longest_episode_s": 5.08, "first_t": 1168.571, "max_force_N": 5.162, "max_total_force_N": 58.454, "max_overlap_mm": 0.279, "max_contacts": 18, "last_t": 1173.631}, "clamp B holds the string": {"samples": 254, "episodes": 1, "contact_s"
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 84,
+ "steps_total": 89,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "left_finger touches the string 120 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 246.535,
+   "piece": 24
+  },
+  {
+   "what": "hand touches the string 0 mm from end B (robot body)",
+   "part": "hand",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.225,
+   "piece": 0
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.37,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 2445 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: open the fingers wide",
+   "t": 433.58,
+   "piece": 489
+  },
+  {
+   "what": "left_finger touches the string 2455 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: lift the wide-open hand 50 mm straight up",
+   "t": 433.945,
+   "piece": 491
+  },
+  {
+   "what": "left_finger touches the string 2945 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "N5: open the fingers",
+   "t": 776.265,
+   "piece": 589
+  },
+  {
+   "what": "left_finger touches the string 2945 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "N5: lift",
+   "t": 776.435,
+   "piece": 589
+  },
+  {
+   "what": "right_finger touches the string 3065 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "T01: open the fingers wide",
+   "t": 809.48,
+   "piece": 613
+  },
+  {
+   "what": "right_finger touches the string 3050 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "T01: lift the open hand",
+   "t": 809.6,
+   "piece": 610
+  },
+  {
+   "what": "left_finger touches the string 3370 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.59,
+   "piece": 674
+  },
+  {
+   "what": "right_finger touches the string 3380 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.6,
+   "piece": 676
+  },
+  {
+   "what": "left_finger touches the string 3355 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.605,
+   "piece": 671
+  },
+  {
+   "what": "right_finger touches the string 3370 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.605,
+   "piece": 674
+  },
+  {
+   "what": "hand touches the string 3310 mm from end B (robot body)",
+   "part": "hand",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.61,
+   "piece": 662
+  },
+  {
+   "what": "left_finger touches the string 3355 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.61,
+   "piece": 671
+  },
+  {
+   "what": "right_finger touches the string 3360 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.61,
+   "piece": 672
+  },
+  {
+   "what": "hand touches the string 3310 mm from end B (robot body)",
+   "part": "hand",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.615,
+   "piece": 662
+  },
+  {
+   "what": "left_finger touches the string 3345 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.615,
+   "piece": 669
+  },
+  {
+   "what": "hand touches the string 3310 mm from end B (robot body)",
+   "part": "hand",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.62,
+   "piece": 662
+  },
+  {
+   "what": "left_finger touches the string 3345 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.62,
+   "piece": 669
+  },
+  {
+   "what": "right_finger touches the string 3355 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.62,
+   "piece": 671
+  },
+  {
+   "what": "hand touches the string 3310 mm from end B (robot body)",
+   "part": "hand",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.625,
+   "piece": 662
+  },
+  {
+   "what": "left_finger touches the string 3385 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.625,
+   "piece": 677
+  },
+  {
+   "what": "right_finger touches the string 3350 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.625,
+   "piece": 670
+  },
+  {
+   "what": "hand touches the string 3310 mm from end B (robot body)",
+   "part": "hand",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.63,
+   "piece": 662
+  },
+  {
+   "what": "left_finger touches the string 3345 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "G5b: release probe 1: does the end creep out?",
+   "t": 1173.63,
+   "piece": 669
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.0005576407890641748,
+  "where": "T04: ease the pull off before letting go",
+  "t": 899.77,
+  "pos": [
+   -0.0276,
+   -0.1738,
+   1.0427
+  ],
+  "value_mm": 0.558
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.00044425435270644385,
+  "where": "T02: back the open hand out",
+  "t": 845.83,
+  "part": "tf7000_post_head_R",
+  "value_mm": 0.444
+ },
+ "number_of_grasps": 34,
+ "simulated_seconds": 1173.6,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 179 s, peak memory 728 MB

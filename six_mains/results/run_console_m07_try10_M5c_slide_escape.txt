@@ -1,0 +1,119 @@
+continuing from the saved state after step M5b (t = 823.1 s)
+    finger-string contact: Setting A from L4 applied at M5c (t 823.111): [0.002, 1.0] -> [0.002, 2.0], priority 1, 34 finger geoms
+    M5c before regrasp 3 pre-settle t=824.113: loop RMS 7.1 mm/s, fastest 21.0 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=825.115: loop RMS 8.9 mm/s, fastest 17.2 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=826.117: loop RMS 11.42 mm/s, fastest 33.7 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=827.119: loop RMS 10.57 mm/s, fastest 30.9 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=828.121: loop RMS 7.17 mm/s, fastest 17.7 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=829.123: loop RMS 4.33 mm/s, fastest 12.5 mm/s
+    M5c before regrasp 3 pre-settle t=830.125: loop RMS 9.01 mm/s, fastest 19.7 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=831.127: loop RMS 11.03 mm/s, fastest 30.4 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=832.129: loop RMS 10.29 mm/s, fastest 31.4 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=833.131: loop RMS 5.94 mm/s, fastest 12.1 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=834.133: loop RMS 7.72 mm/s, fastest 18.6 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=835.135: loop RMS 10.28 mm/s, fastest 27.8 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=836.137: loop RMS 10.15 mm/s, fastest 23.8 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=837.139: loop RMS 7.15 mm/s, fastest 17.9 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=838.141: loop RMS 3.12 mm/s, fastest 8.9 mm/s
+    M5c before regrasp 3 pre-settle t=839.143: loop RMS 8.0 mm/s, fastest 18.8 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=840.145: loop RMS 10.09 mm/s, fastest 26.4 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=841.147: loop RMS 10.08 mm/s, fastest 25.5 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=842.149: loop RMS 6.02 mm/s, fastest 13.5 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=843.151: loop RMS 7.23 mm/s, fastest 17.1 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=844.153: loop RMS 9.82 mm/s, fastest 26.9 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=845.155: loop RMS 9.73 mm/s, fastest 22.7 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=846.157: loop RMS 7.0 mm/s, fastest 18.8 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=847.159: loop RMS 2.57 mm/s, fastest 7.1 mm/s
+    M5c before regrasp 3 pre-settle t=848.161: loop RMS 7.47 mm/s, fastest 16.8 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=849.163: loop RMS 9.6 mm/s, fastest 25.6 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=850.165: loop RMS 9.62 mm/s, fastest 23.8 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=851.167: loop RMS 6.16 mm/s, fastest 16.0 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=852.169: loop RMS 6.59 mm/s, fastest 15.5 mm/s (still moving)
+    M5c before regrasp 3 pre-settle t=853.171: loop RMS 9.39 mm/s, fastest 26.7 mm/s (still moving)
+    M5c before regrasp 3: pre-settle done {"waited_s": 30.06, "ended": "cap 30 s reached - the 10 s check decides"}
+    M5c before regrasp 3 settle t=854.171: near grasp 7.07 mm/s (23 pts), moving elsewhere 64 pts (range up to 21.0 mm), gap approach 25.8 / stroke None mm, KE ratio None  NOT OK: string near the grasp point moving 7.07 mm/s
+    M5c before regrasp 3 settle t=855.172: near grasp 3.98 mm/s (22 pts), moving elsewhere 65 pts (range up to 33.9 mm), gap approach 18.7 / stroke None mm, KE ratio None
+    M5c before regrasp 3 settle t=856.172: near grasp 2.53 mm/s (22 pts), moving elsewhere 65 pts (range up to 36.8 mm), gap approach 18.6 / stroke None mm, KE ratio 0.14
+    M5c before grasp 3: {"grip": 3, "t": 823.111, "presettle": {"waited_s": 30.06, "ended": "cap 30 s reached - the 10 s check decides", "rows": [{"t": 824.113, "loop_rms_mm_s": 7.1, "loop_fastest_mm_s": 21.0, "ok": false}, {"t": 825.115, "loop_rms_mm_s": 8.9, "loop_fastest_mm_s": 17.2, "ok": false}, {"t": 826.117, "loop_rms_mm_s": 11.42, "loop_fastest_mm_s": 33.7, "ok": false}, {"t": 827.119, "loop_rms_mm_s": 10.57, "loop_fastest_mm_s": 30.9, "ok": false}, {"t": 828.121, "loop_rms_mm_s": 7.17, "loop_fastest_mm_s": 17.7, "ok": false}, {"t": 829.123, "loop_rms_mm_s": 4.33, "loop_fastest_mm_s": 12.5, "ok": true}, {"t": 830.125, "loop_rms_mm_s": 9.01, "loop_fastest_mm_s": 19.7, "ok": false}, {"t": 831.127, "loop_rms_mm_s": 11.03, "loop_fastest_mm_s": 30.4, "ok": false}, {"t": 832.129, "loop_rms_mm_s": 10.29, "loop_fastest_mm_s": 31.4, "ok": false}, {"t": 833.131, "loop_rms_mm_s": 5.94, "loop_fastest_mm_s": 12.1, "ok": false}, {"t": 834.133, "loop_rms_mm_s": 7.72, "loop_fastest_mm_s": 18.6, "ok": false}, {"t": 835.135, "loop_rms_mm_s": 10.28, "loop_fastest_mm_s": 27.8, "ok": false}, {"t": 836.137, "loop_rms_mm_s": 10.15, "loop_fastest_mm_s": 23.8, "ok": false}, {"t": 837.139, "loop_rms_mm_s": 7.15, "loop_fastest_mm_s": 17.9, "ok": false}, {"t": 838.141, "loop_rms_mm_s": 3.12, "loop_fastest_mm_s": 8.9, "ok": true}, {"t": 839.143, "loop_rms_mm_s": 8.0, "loop_fastest_mm_s": 18.8, "ok": false}, {"t": 840.145, "loop_rms_mm_s": 10.09, "loop_fastest_mm_s": 26.4, "ok": false}, {"t": 841.147, "loop_rms_mm_s": 10.08, "loop_fastest_mm_s": 25.5, "ok": false}, {"t": 842.149, "loop_rms_mm_s": 6.02, "loop_fastest_mm_s": 13.5, "ok": false}, {"t": 843.151, "loop_rms_mm_s": 7.23, "loop_fastest_mm_s": 17.1, "ok": false}, {"t": 844.153, "loop_rms_mm_s": 9.82, "loop_fastest_mm_s": 26.9, "ok": false}, {"t": 845.155, "loop_rms_mm_s": 9.73, "loop_fastest_mm_s": 22.7, "ok": false}, {"t": 846.157, "loop_rms_mm_s": 7.0, "loop_fastest_mm_s": 18.8, "ok": false}, {"t": 847.159, "loop_rms_mm_s": 2.57, "loop_fastest_mm_s": 7.1, "ok": true}, {"t": 848.161, "loop_rms_mm_s": 7.47, "loop_fastest_mm_s": 16.8, "ok": false}, {"t": 849.163, "loop_rms_mm_s": 9.6, "loop_fastest_mm_s": 25.6, "ok": false}, {"t": 850.165, "loop_rms_mm_s": 9.62, "loop_fastest_mm_s": 23.8, "ok": false}, {"t": 851.167, "loop_rms_mm_s": 6.16, "loop_fastest_mm_s": 16.0, "ok": false}, {"t": 852.169, "loop_rms_mm_s": 6.59, "loop_fastest_mm_s": 15.5, "ok": false}, {"t": 853.171, "loop_rms_mm_s": 9.39, "loop_fastest_mm_s": 26.7, "ok": false}]}, "released_loop": null, "legs": {"loop_mm": 570.2, "M08_leg_to_other_loop_string_mm": {"12mm": 3.4, "20mm": 3.8, "30mm": 9.5, "40mm": 16.6, "60mm": 32.1, "80mm": 48.4}}}
+    WARNING t=862.971: string-solid overlap 0.313 mm > half the limit (0.3125 mm) at piece 595 (racket_col_ring_0106_top, [-17, -162, 1047] mm)
+    M5c: {"step": "M5c", "snug": false, "loop_before_after_mm": [570.2, 443.6], "tail_out_before_after_mm": [360.2, 486.8], "drawn_out_of_M07_head_mm": 126.6, "hand_travel_mm": 135.7, "max_pull_force_N": 0.138, "max_grip_slip_mm": 0.26, "grip_force_N": {"left": 30.0, "right": 30.0}, "stopped_because": null, "pull_line": "M07-head: heading -20 deg, rise 20 deg", "grasps_in_step": 1, "still_holding": false, "clamp_A": {"closed": true, "squeeze_N": 27.5, "string_at_jaws_from_end_A_mm": 814.8}}
+  FAIL step M5c: M07-head stroke 3 (string-tracking, clamp A holds at every release)  -> M5c: release to grasp again: the string left the open fingers during the slide (12.17 mm)
+    [M5c] ok=False wall 1276.4 s, mem 636 MB, overlap 0.459 mm, monitor {"physics_steps": 144734, "max_finger_string_force_N": [30.0, 873.1235], "max_jaw_string_force_N": [7.5, 878.4015], "max_arm_joint_speed_rad_s": [0.654, 862.592], "max_solver_iterations": 24}
+        {"step": "M5c", "name": "M07-head stroke 3 (string-tracking, clamp A holds at every release)", "t_start": 823.11, "ok": false, "detail": "M5c: release to grasp again: the string left the open fingers during the slide (12.17 mm)", "t_end": 895.48, "robot_contacts_so_far": 0, "wall_seconds": 1276.4, "before": {"loop_mm": 570.2, "tail_out_of_M07_head_mm": 360.2, "side_B": {"to_grasp_points": {"12mm": 7.1, "16mm": 6.8, "20mm": 6.3, "24mm": 6.4, "30mm": 7.2, "40mm": 10.4}, "best_12_30_mm": 7.2, "min_12_30_mm": 6.3, "to_M07_head_entry_mm": 9.8, "open_finger_rule_mm": 13.0, "a_grasp_point_meets_rule": false}, "clamp_A": {"closed": true, "squeeze_N": 28.2, "string_at_jaws_from_end_A_mm": 688.2}}, "s
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 31,
+ "steps_total": 39,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "left_finger touches the string 120 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 246.535,
+   "piece": 24
+  },
+  {
+   "what": "hand touches the string 0 mm from end B (robot body)",
+   "part": "hand",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.225,
+   "piece": 0
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.37,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 2445 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: open the fingers wide",
+   "t": 433.58,
+   "piece": 489
+  },
+  {
+   "what": "left_finger touches the string 2455 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: lift the wide-open hand 50 mm straight up",
+   "t": 433.945,
+   "piece": 491
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.000533785914902034,
+  "where": "end B: draw it back out of M09-head (slow, end B leaving)",
+  "t": 241.395,
+  "pos": [
+   0.0038,
+   -0.1768,
+   1.0472
+  ],
+  "value_mm": 0.534
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.00033231242703995263,
+  "where": "M5c: release to grasp again: slide back along the string (open)",
+  "t": 884.18,
+  "part": "tf7000_chassis",
+  "value_mm": 0.332
+ },
+ "number_of_grasps": 24,
+ "simulated_seconds": 895.5,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 1284 s, peak memory 758 MB

@@ -1,0 +1,54 @@
+{
+ "log": [
+  {
+   "stage": "C0",
+   "t_start": 0.0,
+   "clamp_A_jaw_centre_mm": [
+    40.0,
+    25.0,
+    1044.5
+   ],
+   "settle_motion_per_s_mm": [
+    1.1
+   ],
+   "tip_mm": [
+    98.2,
+    160.3,
+    1286.9
+   ],
+   "base_mm": [
+    -0.0,
+    20.0,
+    1050.0
+   ],
+   "ok": true,
+   "t_end": 11.6,
+   "wall_s": 14.4,
+   "monitor": {
+    "string_string_overlap_mm": 0.0,
+    "robot_anchor_N": 0.0,
+    "robot_loose_tail_N": 0.332
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 8
+  },
+  {
+   "stage": "C1",
+   "t_start": 11.6,
+   "ok": false,
+   "detail": "physics-step stop: the open hand presses on the loose tail with 1.22 N during 'C1: tracking grasp 90 mm behind the tip: beside the string (80 mm out)'",
+   "t_end": 14.55,
+   "wall_s": 3.5,
+   "monitor": {
+    "string_string_overlap_mm": 0.0,
+    "robot_anchor_N": 0.0,
+    "robot_loose_tail_N": 1.225
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 11
+  }
+ ],
+ "notes": {}
+}

@@ -1,0 +1,40 @@
+part title: 120 frames (4.0 s) -> title.mp4
+part 00: 165 frames (5.5 s) -> 00.mp4
+part 01: 105 frames (3.5 s) -> 01.mp4
+part 02: 90 frames (3.0 s) -> 02.mp4
+part 03: 105 frames (3.5 s) -> 03.mp4
+part 04: 60 frames (2.0 s) -> 04.mp4
+part 05: 75 frames (2.5 s) -> 05.mp4
+part 06: 105 frames (3.5 s) -> 06.mp4
+part 07: 90 frames (3.0 s) -> 07.mp4
+part 08: 60 frames (2.0 s) -> 08.mp4
+part 09: 60 frames (2.0 s) -> 09.mp4
+part 10: 60 frames (2.0 s) -> 10.mp4
+part 11: 60 frames (2.0 s) -> 11.mp4
+part 12: 54 frames (1.8 s) -> 12.mp4
+part 13: 96 frames (3.2 s) -> 13.mp4
+part 14: 105 frames (3.5 s) -> 14.mp4
+part 15: 225 frames (7.5 s) -> 15.mp4
+We had to kill ffmpeg to stop it.
+part 16: 75 frames (2.5 s) -> 16.mp4
+part 17: 75 frames (2.5 s) -> 17.mp4
+part 18: 135 frames (4.5 s) -> 18.mp4
+part 19: 135 frames (4.5 s) -> 19.mp4
+part 20: 60 frames (2.0 s) -> 20.mp4
+part 21: 150 frames (5.0 s) -> 21.mp4
+part 22: 75 frames (2.5 s) -> 22.mp4
+part 23: 135 frames (4.5 s) -> 23.mp4
+part status: 270 frames (9.0 s) -> status.mp4
+joined 26 parts -> C:\Users\farre\tennis-stringing-robot\research_videos\research_progress_nov2026\research_progress_nov2026.mp4
+shot screenshot_1_overview_clamps_routing.png
+shot screenshot_2_push_through_M08_head.png
+shot screenshot_3_carry_around_frame.png
+shot screenshot_4_loop_after_stroke_5.png
+shot screenshot_5_string_tracking_grasp.png
+shot screenshot_6_contact_comparison.png
+shot screenshot_7_L6_sideways_pull.png
+shot screenshot_8_L6_release_contact.png
+shot screenshot_9_L6_wide_release_pass.png
+shot screenshot_10_L7_settling_stop.png
+We had to kill ffmpeg to stop it.
+RENDER_DONE

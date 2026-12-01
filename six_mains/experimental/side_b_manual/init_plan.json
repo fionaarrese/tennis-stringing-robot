@@ -1,0 +1,11603 @@
+{
+ "checkpoint": "side_b/after_X3",
+ "end_B_xyz_mm": [
+  526.6,
+  -908.7,
+  0.6
+ ],
+ "M09_head_entry_mm": [
+  5.4,
+  -177.0,
+  1045.0
+ ],
+ "M09_head_dir": [
+  0.0,
+  1.0,
+  0.0
+ ],
+ "M09_head_channel_mm": 13.4,
+ "probe_geom_radius_mm": 0.625,
+ "waypoints_mm": [
+  [
+   "lift",
+   [
+    526.6,
+    -908.7,
+    0.6
+   ],
+   [
+    526.6,
+    -908.7,
+    1045.0
+   ]
+  ],
+  [
+   "transfer",
+   [
+    526.6,
+    -908.7,
+    1045.0
+   ],
+   [
+    5.4,
+    -297.0,
+    1045.0
+   ]
+  ],
+  [
+   "to_axis",
+   [
+    5.4,
+    -297.0,
+    1045.0
+   ],
+   [
+    5.4,
+    -297.0,
+    1045.0
+   ]
+  ],
+  [
+   "approach",
+   [
+    5.4,
+    -297.0,
+    1045.0
+   ],
+   [
+    5.4,
+    -187.0,
+    1045.0
+   ]
+  ],
+  [
+   "insert",
+   [
+    5.4,
+    -187.0,
+    1045.0
+   ],
+   [
+    5.4,
+    -123.4,
+    1045.0
+   ]
+  ]
+ ],
+ "min_clearance_per_leg_mm": {
+  "lift": {
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  "transfer": {
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  "to_axis": {
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  "approach": {
+   "racket": [
+    8.7,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    3.9,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  "insert": {
+   "racket": [
+    0.4,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    3.9,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  }
+ },
+ "side_B_string_mm": 1664.9,
+ "string_hole_M08_head_mm": [
+  -5.4,
+  -177.0,
+  1045.0
+ ],
+ "rows": [
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    0.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    5.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    10.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    15.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    20.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    25.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    30.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    35.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    40.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    45.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    50.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    55.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    60.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    65.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    70.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    75.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    81.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    86.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    91.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    96.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    101.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    106.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    111.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    116.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    121.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    126.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    131.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    136.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    141.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    146.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    151.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    156.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    161.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    166.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    171.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    176.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    181.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    186.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    191.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    196.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    201.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    206.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    211.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    216.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    221.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    226.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    231.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    236.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    241.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    246.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    251.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    256.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    261.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    266.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    271.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    276.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    281.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    286.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    291.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    296.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    301.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    306.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    311.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    317.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    322.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    327.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    332.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    337.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    342.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    347.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    352.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    357.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    362.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    367.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    372.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    377.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    382.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    387.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    392.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    397.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    402.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    407.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    412.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    417.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    422.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    427.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    432.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    437.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    442.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    447.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    452.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    457.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    462.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    467.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    472.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    477.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    482.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    487.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    492.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    497.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    502.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    507.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    512.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    517.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    522.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    527.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    532.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    537.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    542.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    547.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    552.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    558.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    563.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    568.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    573.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    578.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    583.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    588.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    593.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    598.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    603.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    608.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    613.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    618.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    623.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    628.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    633.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    638.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    643.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    648.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    653.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    658.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    663.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    668.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    673.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    678.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    683.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    688.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    693.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    698.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    703.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    708.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    713.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    718.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    723.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    728.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    733.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    738.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    743.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    748.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    753.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    758.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    763.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    768.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    773.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    778.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    783.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    788.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    793.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    799.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    804.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    809.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    814.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    819.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    824.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    829.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    834.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    839.1
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    844.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    849.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    854.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    859.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    864.2
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    869.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    874.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    879.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    884.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    889.3
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    894.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    899.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    904.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    909.4
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    914.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    919.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    924.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    929.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    934.5
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    939.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    944.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    949.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    954.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    959.6
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    964.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    969.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    974.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    979.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    984.7
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    989.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    994.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    999.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    1004.8
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    1009.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    1014.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    1019.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    1024.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    1029.9
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    1035.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    1040.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "lift",
+   "p_mm": [
+    526.6,
+    -908.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    526.6,
+    -908.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    523.4,
+    -904.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    520.1,
+    -901.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    516.9,
+    -897.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    513.6,
+    -893.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    510.3,
+    -889.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    507.1,
+    -885.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    503.8,
+    -881.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    500.6,
+    -878.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    497.3,
+    -874.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    494.1,
+    -870.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    490.8,
+    -866.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    487.5,
+    -862.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    484.3,
+    -859.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    481.0,
+    -855.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    477.8,
+    -851.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    474.5,
+    -847.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    471.3,
+    -843.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    468.0,
+    -839.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    464.7,
+    -836.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    461.5,
+    -832.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    458.2,
+    -828.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    455.0,
+    -824.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    451.7,
+    -820.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    448.5,
+    -816.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    445.2,
+    -813.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    441.9,
+    -809.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    438.7,
+    -805.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    435.4,
+    -801.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    432.2,
+    -797.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    428.9,
+    -794.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    425.6,
+    -790.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    422.4,
+    -786.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    419.1,
+    -782.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    415.9,
+    -778.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    412.6,
+    -774.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    409.4,
+    -771.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    406.1,
+    -767.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    402.8,
+    -763.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    399.6,
+    -759.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    396.3,
+    -755.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    393.1,
+    -751.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    389.8,
+    -748.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    386.6,
+    -744.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    383.3,
+    -740.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    380.0,
+    -736.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    376.8,
+    -732.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    373.5,
+    -729.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    370.3,
+    -725.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    367.0,
+    -721.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    363.7,
+    -717.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    360.5,
+    -713.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    357.2,
+    -709.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    354.0,
+    -706.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    350.7,
+    -702.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    347.5,
+    -698.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    344.2,
+    -694.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    340.9,
+    -690.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    337.7,
+    -686.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    334.4,
+    -683.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    331.2,
+    -679.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    327.9,
+    -675.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    324.7,
+    -671.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    321.4,
+    -667.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    318.1,
+    -664.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    314.9,
+    -660.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    311.6,
+    -656.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    308.4,
+    -652.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    305.1,
+    -648.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    301.9,
+    -644.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    298.6,
+    -641.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    295.3,
+    -637.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    292.1,
+    -633.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    288.8,
+    -629.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    285.6,
+    -625.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    282.3,
+    -622.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    279.0,
+    -618.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    275.8,
+    -614.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    272.5,
+    -610.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    269.3,
+    -606.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    266.0,
+    -602.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    262.8,
+    -599.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    259.5,
+    -595.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    256.2,
+    -591.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    253.0,
+    -587.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    249.7,
+    -583.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    246.5,
+    -579.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    243.2,
+    -576.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    240.0,
+    -572.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    236.7,
+    -568.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    233.4,
+    -564.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    230.2,
+    -560.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    226.9,
+    -557.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    223.7,
+    -553.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    220.4,
+    -549.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    217.1,
+    -545.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    213.9,
+    -541.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    210.6,
+    -537.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    207.4,
+    -534.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    204.1,
+    -530.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    200.9,
+    -526.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    197.6,
+    -522.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    194.3,
+    -518.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    191.1,
+    -514.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    187.8,
+    -511.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    184.6,
+    -507.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    181.3,
+    -503.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    178.1,
+    -499.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    174.8,
+    -495.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    171.5,
+    -492.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    168.3,
+    -488.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    165.0,
+    -484.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    161.8,
+    -480.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    158.5,
+    -476.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    155.3,
+    -472.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    152.0,
+    -469.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    148.7,
+    -465.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    145.5,
+    -461.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    142.2,
+    -457.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    139.0,
+    -453.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    135.7,
+    -449.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    132.4,
+    -446.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    129.2,
+    -442.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    125.9,
+    -438.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    122.7,
+    -434.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    119.4,
+    -430.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    116.2,
+    -427.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    112.9,
+    -423.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    109.6,
+    -419.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    106.4,
+    -415.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    103.1,
+    -411.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    99.9,
+    -407.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    96.6,
+    -404.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    93.4,
+    -400.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    90.1,
+    -396.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    86.8,
+    -392.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    83.6,
+    -388.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    80.3,
+    -384.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    77.1,
+    -381.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    73.8,
+    -377.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    70.5,
+    -373.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    67.3,
+    -369.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    64.0,
+    -365.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    60.8,
+    -362.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    57.5,
+    -358.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    54.3,
+    -354.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    51.0,
+    -350.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    47.7,
+    -346.7,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    44.5,
+    -342.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    41.2,
+    -339.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    38.0,
+    -335.2,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    34.7,
+    -331.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    31.5,
+    -327.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    28.2,
+    -323.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    24.9,
+    -319.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    21.7,
+    -316.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    18.4,
+    -312.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    15.2,
+    -308.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    11.9,
+    -304.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    8.7,
+    -300.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "transfer",
+   "p_mm": [
+    5.4,
+    -297.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "to_axis",
+   "p_mm": [
+    5.4,
+    -297.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "to_axis",
+   "p_mm": [
+    5.4,
+    -297.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -297.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -291.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -286.5,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -281.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -276.0,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -270.8,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -265.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -260.3,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -255.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -249.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    50.0,
+    null
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -244.6,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    48.4,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -239.4,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    43.1,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -234.1,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    37.9,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -228.9,
+    1045.0
+   ],
+   "racket": [
+    50.0,
+    null
+   ],
+   "TF7000": [
+    32.8,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -223.7,
+    1045.0
+   ],
+   "racket": [
+    45.3,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    27.6,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -218.4,
+    1045.0
+   ],
+   "racket": [
+    40.1,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    22.4,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -213.2,
+    1045.0
+   ],
+   "racket": [
+    34.8,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    17.3,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -207.9,
+    1045.0
+   ],
+   "racket": [
+    29.6,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    12.4,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -202.7,
+    1045.0
+   ],
+   "racket": [
+    24.4,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    7.7,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -197.5,
+    1045.0
+   ],
+   "racket": [
+    19.1,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    4.4,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -192.2,
+    1045.0
+   ],
+   "racket": [
+    13.9,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    3.9,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "approach",
+   "p_mm": [
+    5.4,
+    -187.0,
+    1045.0
+   ],
+   "racket": [
+    8.7,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    3.9,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -187.0,
+    1045.0
+   ],
+   "racket": [
+    8.7,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    3.9,
+    "tf7000_post_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -181.7,
+    1045.0
+   ],
+   "racket": [
+    3.4,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    3.9,
+    "tf7000_pad_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -176.4,
+    1045.0
+   ],
+   "racket": [
+    0.4,
+    "racket_col_ring_0111_mid0"
+   ],
+   "TF7000": [
+    3.9,
+    "tf7000_pad_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -171.1,
+    1045.0
+   ],
+   "racket": [
+    0.4,
+    "racket_col_ring_0112_mid0"
+   ],
+   "TF7000": [
+    6.3,
+    "tf7000_pad_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -165.8,
+    1045.0
+   ],
+   "racket": [
+    0.4,
+    "racket_col_ring_0112_mid0"
+   ],
+   "TF7000": [
+    10.9,
+    "tf7000_pad_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -160.5,
+    1045.0
+   ],
+   "racket": [
+    1.8,
+    "racket_col_ring_0112_mid0"
+   ],
+   "TF7000": [
+    14.4,
+    "tf7000_lip_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -155.2,
+    1045.0
+   ],
+   "racket": [
+    7.0,
+    "racket_col_ring_0112_mid0"
+   ],
+   "TF7000": [
+    18.6,
+    "tf7000_lip_head_L"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -149.9,
+    1045.0
+   ],
+   "racket": [
+    12.3,
+    "racket_col_ring_0112_mid0"
+   ],
+   "TF7000": [
+    19.8,
+    "tf7000_clampB_jaw1"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -144.6,
+    1045.0
+   ],
+   "racket": [
+    17.5,
+    "racket_col_ring_0112_mid0"
+   ],
+   "TF7000": [
+    17.0,
+    "tf7000_clampB_jaw1"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -139.3,
+    1045.0
+   ],
+   "racket": [
+    22.8,
+    "racket_col_ring_0112_mid0"
+   ],
+   "TF7000": [
+    15.5,
+    "tf7000_clampB_jaw1"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -134.0,
+    1045.0
+   ],
+   "racket": [
+    28.1,
+    "racket_col_ring_0113_mid0"
+   ],
+   "TF7000": [
+    15.4,
+    "tf7000_clampB_jaw1"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -128.7,
+    1045.0
+   ],
+   "racket": [
+    33.4,
+    "racket_col_ring_0113_mid0"
+   ],
+   "TF7000": [
+    15.5,
+    "tf7000_clampB_jaw1"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "leg": "insert",
+   "p_mm": [
+    5.4,
+    -123.4,
+    1045.0
+   ],
+   "racket": [
+    38.7,
+    "racket_col_ring_0113_mid0"
+   ],
+   "TF7000": [
+    16.7,
+    "tf7000_clampB_jaw1"
+   ],
+   "robot": [
+    50.0,
+    null
+   ],
+   "floor": [
+    50.0,
+    null
+   ],
+   "other": [
+    50.0,
+    null
+   ]
+  }
+ ]
+}

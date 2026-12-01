@@ -1,0 +1,45 @@
+continuing from the saved state after step A9 (t = 211.0 s)
+  ok   step A10: end A: ONE push into M07-throat, past clamp A
+    [A10] ok=True wall 462.3 s, mem 632 MB, overlap 0.167 mm, monitor {"physics_steps": 15584, "max_finger_string_force_N": [34.3, 216.008], "max_jaw_string_force_N": [5.6, 211.0325], "max_arm_joint_speed_rad_s": [0.206, 213.4235], "max_solver_iterations": 25}
+        {"step": "A10", "name": "end A: ONE push into M07-throat, past clamp A", "t_start": 210.97, "free_end_in_hand_before_A10": {"up_deg": 13.53, "sideways_deg": 0.0}, "monitor": [{"segment": "after aim", "t": 210.97, "free_end_in_hand_up_deg": 13.53, "free_end_in_hand_sideways_deg": 0.0, "change_since_start_deg": 0.0, "slip_mm": 0.0, "min_finger_force_N": 29.9, "tip_past_hole_entry_mm": -5.8, "overlap_so_far_mm": 0.0}, {"segment": "tilted push", "t": 212.56, "free_end_in_hand_up_deg": 15.21, "free_end_in_hand_sideways_deg": -0.01, "change_since_start_deg": 1.68, "slip_mm": 0.003, "min_finger_force_N": 29.9, "tip_past_hole_entry_mm": 5.2, "overlap_so_far_mm": 0.03}, {"segment": "levelling 1/7", "
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 12,
+ "steps_total": 17,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [],
+ "deepest_string_frame_overlap": {
+  "value": -0.0005260256144895692,
+  "where": "carry the tip up and around the frame",
+  "t": 199.095,
+  "pos": [
+   -0.0,
+   0.3062,
+   1.055
+  ],
+  "value_mm": 0.526
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.00023429568607093116,
+  "where": "A2: release outside",
+  "t": 75.155,
+  "part": "tf7000_post_head_R",
+  "value_mm": 0.234
+ },
+ "number_of_grasps": 9,
+ "simulated_seconds": 218.8,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 470 s, peak memory 632 MB

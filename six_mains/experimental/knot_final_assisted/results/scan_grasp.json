@@ -1,0 +1,354 @@
+{
+ "P1 W25": {
+  "ok": true,
+  "local": [
+   7.2,
+   -9.7,
+   24.8
+  ],
+  "rej": [
+   [
+    "P1 link4 on tf7000_post_side_L",
+    7
+   ],
+   [
+    "P1 link5 on tf7000_chassis",
+    7
+   ],
+   [
+    "P1 hand on fc_tray_body",
+    6
+   ]
+  ]
+ },
+ "P1 W35": {
+  "ok": false,
+  "local": [
+   9.3,
+   -11.9,
+   34.9
+  ],
+  "rej": [
+   [
+    "P1 link5 on tf7000_chassis",
+    11
+   ],
+   [
+    "P1 hand on fc_tray_body",
+    7
+   ],
+   [
+    "P1 link4 on tf7000_post_side_L",
+    4
+   ]
+  ]
+ },
+ "P1 W45": {
+  "ok": false,
+  "local": [
+   11.4,
+   -14.2,
+   45.4
+  ],
+  "rej": [
+   [
+    "P1 link5 on tf7000_chassis",
+    11
+   ],
+   [
+    "P1 hand on fc_tray_body",
+    6
+   ],
+   [
+    "P1 link4 on tf7000_post_side_L",
+    6
+   ]
+  ]
+ },
+ "P1 W60": {
+  "ok": false,
+  "local": [
+   14.4,
+   -17.5,
+   59.8
+  ],
+  "rej": [
+   [
+    "P1 left_finger on fc_tray_body",
+    14
+   ],
+   [
+    "P1 hand on fc_tray_body",
+    11
+   ],
+   [
+    "P1 link5 on tf7000_chassis",
+    10
+   ]
+  ]
+ },
+ "P1 W80": {
+  "ok": false,
+  "local": [
+   18.3,
+   -22.0,
+   78.8
+  ],
+  "rej": [
+   [
+    "P1 hand on fc_tray_body",
+    12
+   ],
+   [
+    "P1 left_finger on fc_tray_body",
+    12
+   ],
+   [
+    "P1 link5 on fc_tray_body",
+    8
+   ]
+  ]
+ },
+ "P1 W130": {
+  "ok": false,
+  "local": [
+   29.0,
+   -34.8,
+   131.2
+  ],
+  "rej": [
+   [
+    "P1 hand on fc_tray_body",
+    25
+   ],
+   [
+    "P1 link5 on tf7000_chassis",
+    15
+   ],
+   [
+    "P1 link5 on fc_tray_body",
+    8
+   ]
+  ]
+ },
+ "P1 W170": {
+  "ok": false,
+  "local": [
+   36.8,
+   -44.3,
+   169.3
+  ],
+  "rej": [
+   [
+    "P1 hand on fc_tray_body",
+    24
+   ],
+   [
+    "P1 link5 on tf7000_chassis",
+    15
+   ],
+   [
+    "P1 link5 on tf7000_bar",
+    6
+   ]
+  ]
+ },
+ "P1 W210": {
+  "ok": false,
+  "local": [
+   45.6,
+   -55.0,
+   212.1
+  ],
+  "rej": [
+   [
+    "P1 hand on fc_tray_body",
+    22
+   ],
+   [
+    "P1 link5 on tf7000_chassis",
+    13
+   ],
+   [
+    "P1 link5 on fc_tray_body",
+    8
+   ]
+  ]
+ },
+ "P2 W25": {
+  "ok": true,
+  "local": [
+   7.2,
+   -9.7,
+   24.8
+  ],
+  "rej": [
+   [
+    "P2 p2_hand on tf7000_post_head_R",
+    14
+   ],
+   [
+    "P2 p2_hand on tf7000_bar",
+    12
+   ],
+   [
+    "P2 p2_link6 on tf7000_chassis",
+    8
+   ]
+  ]
+ },
+ "P2 W35": {
+  "ok": true,
+  "local": [
+   9.3,
+   -11.9,
+   34.9
+  ],
+  "rej": [
+   [
+    "P2 p2_hand on fc_tray_body",
+    12
+   ],
+   [
+    "P2 p2_link6 on tf7000_chassis",
+    12
+   ],
+   [
+    "P2 p2_hand on tf7000_bar",
+    10
+   ]
+  ]
+ },
+ "P2 W45": {
+  "ok": true,
+  "local": [
+   11.4,
+   -14.2,
+   45.4
+  ],
+  "rej": [
+   [
+    "P2 p2_hand on fc_tray_body",
+    12
+   ],
+   [
+    "P2 p2_hand on tf7000_bar",
+    10
+   ],
+   [
+    "P2 p2_link6 on tf7000_chassis",
+    10
+   ]
+  ]
+ },
+ "P2 W60": {
+  "ok": false,
+  "local": [
+   14.4,
+   -17.5,
+   59.8
+  ],
+  "rej": [
+   [
+    "P2 p2_hand on fc_tray_body",
+    11
+   ],
+   [
+    "P2 p2_link7 on fc_tray_body",
+    11
+   ],
+   [
+    "P2 p2_left_finger on fc_tray_body",
+    10
+   ]
+  ]
+ },
+ "P2 W80": {
+  "ok": false,
+  "local": [
+   18.3,
+   -22.0,
+   78.8
+  ],
+  "rej": [
+   [
+    "P2 p2_left_finger on fc_tray_body",
+    10
+   ],
+   [
+    "P2 p2_hand on fc_tray_body",
+    7
+   ],
+   [
+    "P2 p2_link6 on fc_tray_body",
+    7
+   ]
+  ]
+ },
+ "P2 W130": {
+  "ok": false,
+  "local": [
+   29.0,
+   -34.8,
+   131.2
+  ],
+  "rej": [
+   [
+    "P2 p2_hand on fc_tray_body",
+    14
+   ],
+   [
+    "P2 p2_link5 on fc_tray_body",
+    10
+   ],
+   [
+    "P2 p2_link6 on fc_tray_body",
+    8
+   ]
+  ]
+ },
+ "P2 W170": {
+  "ok": false,
+  "local": [
+   36.8,
+   -44.3,
+   169.3
+  ],
+  "rej": [
+   [
+    "P2 p2_hand on fc_tray_body",
+    11
+   ],
+   [
+    "P2 p2_link6 on fc_tray_body",
+    6
+   ],
+   [
+    "P2 p2_link5 on fc_tray_body",
+    5
+   ]
+  ]
+ },
+ "P2 W210": {
+  "ok": false,
+  "local": [
+   45.6,
+   -55.0,
+   212.1
+  ],
+  "rej": [
+   [
+    "P2 p2_link5 on fc_tray_body",
+    11
+   ],
+   [
+    "P2 p2_hand on fc_tray_body",
+    10
+   ],
+   [
+    "P2 p2_link7 on fc_tray_body",
+    6
+   ]
+  ]
+ }
+}

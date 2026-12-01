@@ -1,0 +1,126 @@
+{
+ "site": "5H_right",
+ "plan": "feed_plan_t3_live2.json",
+ "resume": "_t3 after_F1",
+ "stages": {},
+ "stop": "F2: Panda 2 closes on the passage-side leg: Panda 2 did not grip the string ({'left': 0.0, 'right': 0.0})",
+ "at_stop": {
+  "label": "at stop",
+  "t": 85.785,
+  "signature": [
+   "A-"
+  ],
+  "topology_ok": false,
+  "tail_tail_gap_mm": 0.25,
+  "tail_anchor_gap_mm": -0.0,
+  "arc_inner_to_mouth_mm": 54.69,
+  "pieces_touching_anchor": 6,
+  "wrap_U_mm": -2.3,
+  "tip_local_mm": [
+   -0.5,
+   -58.0,
+   103.7
+  ],
+  "energy_pot_J": 1140.453,
+  "energy_kin_J": 5e-06,
+  "speed_mm_s": 0.0,
+  "plastic_dissipated_J": 0.02719,
+  "max_elastic_moment_Nm": 0.026,
+  "yield_events": 0,
+  "max_new_plastic_rotation_deg": 14.5,
+  "max_permanent_curvature_per_mm": 1.103,
+  "monitor": {
+   "max_ss_overlap_mm": 0.067,
+   "max_ss_where": [
+    "tail_g154",
+    "anchor_g21",
+    "F2: Panda 2 follows the string point",
+    83.5595
+   ],
+   "max_racket_overlap_mm": 0.377,
+   "max_machine_overlap_mm": 0.0,
+   "max_ss_force_N": 4.491,
+   "max_racket_force_N": 51.303,
+   "max_speed_mm_s": 0.0,
+   "max_grommet_overlap_mm": 0.021,
+   "max_grommet_force_N": 2.311,
+   "max_racket_where": [
+    "racket_col_ring_0118",
+    "tail_g144",
+    [
+     12.7,
+     9.5,
+     -4.2
+    ],
+    "F2: Panda 2 transfers"
+   ],
+   "max_open_hand_on_tail_N": 0.37,
+   "max_robot_on_anchor_N": 0.0,
+   "max_grip_N": 0.0,
+   "max_finger_tail_overlap_mm": 0.017,
+   "panda_panda_contacts": 0,
+   "max_slip_mm": 0.218
+  },
+  "P1": {
+   "pad_local_mm": [
+    -0.5,
+    -48.1,
+    103.6
+   ],
+   "finger_N": {
+    "left": 36.09,
+    "right": 42.22
+   },
+   "string_on_hand_N": 1.105,
+   "holding": true
+  },
+  "P2": {
+   "pad_local_mm": [
+    -18.2,
+    55.8,
+    12.1
+   ],
+   "finger_N": {
+    "left": 0.0,
+    "right": 0.0
+   },
+   "string_on_hand_N": 0.0,
+   "holding": false
+  }
+ },
+ "runtime_s": 132.0,
+ "sim_time_s": 85.785,
+ "monitor": {
+  "max_ss_overlap_mm": 0.067,
+  "max_ss_where": [
+   "tail_g154",
+   "anchor_g21",
+   "F2: Panda 2 follows the string point",
+   83.5595
+  ],
+  "max_racket_overlap_mm": 0.377,
+  "max_machine_overlap_mm": 0.0,
+  "max_ss_force_N": 4.491,
+  "max_racket_force_N": 51.303,
+  "max_speed_mm_s": 0.0,
+  "max_grommet_overlap_mm": 0.021,
+  "max_grommet_force_N": 2.311,
+  "max_racket_where": [
+   "racket_col_ring_0118",
+   "tail_g144",
+   [
+    12.7,
+    9.5,
+    -4.2
+   ],
+   "F2: Panda 2 transfers"
+  ],
+  "max_open_hand_on_tail_N": 0.37,
+  "max_robot_on_anchor_N": 0.0,
+  "max_grip_N": 0.0,
+  "max_finger_tail_overlap_mm": 0.017,
+  "panda_panda_contacts": 0,
+  "max_slip_mm": 0.218
+ },
+ "plastic_dissipated_J": 0.02719
+}

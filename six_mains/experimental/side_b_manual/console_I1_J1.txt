@@ -1,0 +1,145 @@
+continuing from the saved state after step X3 (t = 1148.4 s)
+    finger-string contact: Setting A from L4 applied at I1 (t 1148.406): [0.002, 1.0] -> [0.002, 2.0], priority 1, 34 finger geoms
+    WARNING t=1156.707: string-solid overlap 0.313 mm > half the limit (0.3125 mm) at piece 659 (racket_col_ring_0006_mid0, [-28, 160, 1044] mm)
+    WARNING t=1165.707: string-solid overlap 0.374 mm > half the limit (0.3125 mm) at piece 658 (racket_col_ring_0006_mid0, [-28, 160, 1044] mm)
+    I1 settle {'t': 1192.8, 'max_mm_per_s': 31.84, 'end_B_60_pieces_max_mm_per_s': 15.25, 'depth_mm': 45.7}
+    I1 settle {'t': 1193.8, 'max_mm_per_s': 34.31, 'end_B_60_pieces_max_mm_per_s': 2.87, 'depth_mm': 45.66}
+    I1 settle {'t': 1194.8, 'max_mm_per_s': 54.4, 'end_B_60_pieces_max_mm_per_s': 9.92, 'depth_mm': 45.65}
+    I1 settle {'t': 1195.8, 'max_mm_per_s': 50.16, 'end_B_60_pieces_max_mm_per_s': 9.84, 'depth_mm': 45.65}
+    I1 settle {'t': 1196.8, 'max_mm_per_s': 27.9, 'end_B_60_pieces_max_mm_per_s': 13.8, 'depth_mm': 45.63}
+    I1 settle {'t': 1197.8, 'max_mm_per_s': 26.31, 'end_B_60_pieces_max_mm_per_s': 11.58, 'depth_mm': 45.62}
+    I1 settle {'t': 1198.8, 'max_mm_per_s': 15.1, 'end_B_60_pieces_max_mm_per_s': 6.92, 'depth_mm': 45.61}
+    I1 settle {'t': 1199.8, 'max_mm_per_s': 14.98, 'end_B_60_pieces_max_mm_per_s': 7.4, 'depth_mm': 45.61}
+    I1 settle {'t': 1200.8, 'max_mm_per_s': 22.44, 'end_B_60_pieces_max_mm_per_s': 10.68, 'depth_mm': 45.61}
+    I1 settle {'t': 1201.8, 'max_mm_per_s': 36.35, 'end_B_60_pieces_max_mm_per_s': 5.77, 'depth_mm': 45.62}
+    I1 settle {'t': 1202.8, 'max_mm_per_s': 36.48, 'end_B_60_pieces_max_mm_per_s': 12.3, 'depth_mm': 45.62}
+    I1 settle {'t': 1203.8, 'max_mm_per_s': 42.6, 'end_B_60_pieces_max_mm_per_s': 7.03, 'depth_mm': 45.63}
+    I1 settle {'t': 1204.8, 'max_mm_per_s': 23.92, 'end_B_60_pieces_max_mm_per_s': 4.82, 'depth_mm': 45.63}
+    I1 settle {'t': 1205.8, 'max_mm_per_s': 9.9, 'end_B_60_pieces_max_mm_per_s': 1.96, 'depth_mm': 45.62}
+    I1 settle {'t': 1206.8, 'max_mm_per_s': 33.49, 'end_B_60_pieces_max_mm_per_s': 0.79, 'depth_mm': 45.62}
+    I1 settle {'t': 1207.8, 'max_mm_per_s': 38.43, 'end_B_60_pieces_max_mm_per_s': 4.16, 'depth_mm': 45.61}
+    I1 settle {'t': 1208.8, 'max_mm_per_s': 23.62, 'end_B_60_pieces_max_mm_per_s': 2.39, 'depth_mm': 45.61}
+    I1 settle {'t': 1209.8, 'max_mm_per_s': 18.23, 'end_B_60_pieces_max_mm_per_s': 10.76, 'depth_mm': 45.61}
+    I1 settle {'t': 1210.8, 'max_mm_per_s': 14.06, 'end_B_60_pieces_max_mm_per_s': 3.05, 'depth_mm': 45.61}
+    I1 settle {'t': 1211.8, 'max_mm_per_s': 12.11, 'end_B_60_pieces_max_mm_per_s': 1.02, 'depth_mm': 45.6}
+    I1 settle {'t': 1212.8, 'max_mm_per_s': 13.45, 'end_B_60_pieces_max_mm_per_s': 3.38, 'depth_mm': 45.59}
+    I1 settle {'t': 1213.8, 'max_mm_per_s': 24.31, 'end_B_60_pieces_max_mm_per_s': 4.36, 'depth_mm': 45.59}
+    I1 settle {'t': 1214.8, 'max_mm_per_s': 25.92, 'end_B_60_pieces_max_mm_per_s': 3.95, 'depth_mm': 45.59}
+    I1 settle {'t': 1215.8, 'max_mm_per_s': 24.67, 'end_B_60_pieces_max_mm_per_s': 7.6, 'depth_mm': 45.59}
+    I1 settle {'t': 1216.8, 'max_mm_per_s': 23.04, 'end_B_60_pieces_max_mm_per_s': 6.76, 'depth_mm': 45.59}
+    I1 settle {'t': 1217.8, 'max_mm_per_s': 7.65, 'end_B_60_pieces_max_mm_per_s': 2.15, 'depth_mm': 45.59}
+    I1 settle {'t': 1218.8, 'max_mm_per_s': 17.8, 'end_B_60_pieces_max_mm_per_s': 1.77, 'depth_mm': 45.58}
+    I1 settle {'t': 1219.8, 'max_mm_per_s': 26.43, 'end_B_60_pieces_max_mm_per_s': 0.28, 'depth_mm': 45.58}
+    I1 settle {'t': 1220.8, 'max_mm_per_s': 21.97, 'end_B_60_pieces_max_mm_per_s': 2.23, 'depth_mm': 45.58}
+    I1 settle {'t': 1221.8, 'max_mm_per_s': 14.53, 'end_B_60_pieces_max_mm_per_s': 7.32, 'depth_mm': 45.58}
+  ok   step I1: MANUAL end-B initialization: virtual hand draws end B from the floor into M09-head (experimental)
+    [I1] ok=True wall 1389.5 s, mem 634 MB, overlap 0.388 mm, monitor {"physics_steps": 152780, "max_finger_string_force_N": [0.0, null], "max_jaw_string_force_N": [7.2, 1168.411], "max_arm_joint_speed_rad_s": [0.0, 1153.758], "max_solver_iterations": 2}
+        {"step": "I1", "name": "MANUAL end-B initialization: virtual hand draws end B from the floor into M09-head (experimental)", "t_start": 1148.41, "before": {"end_B_xyz_mm": [526.6, -908.7, 0.6], "summary": {"clamp_joints": {"A_rail": 0.0835693484727031, "A_cross": -0.0034279836488336317, "A_lift": -2.000606043927313e-05, "B_rail": 0.13356999364579583, "B_cross": -0.0010096443925957542, "B_lift": -0.022020013387234305}, "clamp_A": {"closed": true, "squeeze_N": 27.7, "string_at_jaws_from_end_A_mm": 1541.55}, "clamp_B": {"closed": false, "squeeze_N": 0.0, "string_at_jaws_from_end_A_mm": 1592.36}, "division_M08_head_from_end_A_mm": 1635.13, "side_A": {"M06_head_from_end_A_mm": 394.55, "M06_throat_
+  FAIL step J1: clamp B moves to M09 and closes on end B (side-B tip holder)  -> clamp B: raise around M09: open clamp B presses on the string with 2.08 N (limit 2.0 N)
+    [J1] ok=False wall 132.9 s, mem 634 MB, overlap 0.148 mm, monitor {"physics_steps": 15241, "max_finger_string_force_N": [0.0, null], "max_jaw_string_force_N": [7.2, 1232.369], "max_arm_joint_speed_rad_s": [0.0, 1228.084], "max_solver_iterations": 2}
+        {"step": "J1", "name": "clamp B moves to M09 and closes on end B (side-B tip holder)", "t_start": 1224.8, "ok": false, "detail": "clamp B: raise around M09: open clamp B presses on the string with 2.08 N (limit 2.0 N)", "t_end": 1232.42, "robot_contacts_so_far": 0, "wall_seconds": 132.9, "before": {"depth_mm": 45.58, "summary": {"clamp_joints": {"A_rail": 0.08356938459706642, "A_cross": -0.0034281353431239586, "A_lift": -1.9777646706136468e-05, "B_rail": 0.13356999975121078, "B_cross": -0.0010096857533346327, "B_lift": -0.022020013387234305}, "clamp_A": {"closed": true, "squeeze_N": 27.7, "string_at_jaws_from_end_A_mm": 1541.55}, "clamp_B": {"closed": false, "squeeze_N": 0.0, "string_at_jaws
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 84,
+ "steps_total": 85,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "left_finger touches the string 120 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 246.535,
+   "piece": 24
+  },
+  {
+   "what": "hand touches the string 0 mm from end B (robot body)",
+   "part": "hand",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.225,
+   "piece": 0
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.37,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 2445 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: open the fingers wide",
+   "t": 433.58,
+   "piece": 489
+  },
+  {
+   "what": "left_finger touches the string 2455 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: lift the wide-open hand 50 mm straight up",
+   "t": 433.945,
+   "piece": 491
+  },
+  {
+   "what": "left_finger touches the string 2945 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "N5: open the fingers",
+   "t": 776.265,
+   "piece": 589
+  },
+  {
+   "what": "left_finger touches the string 2945 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "N5: lift",
+   "t": 776.435,
+   "piece": 589
+  },
+  {
+   "what": "right_finger touches the string 3065 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "T01: open the fingers wide",
+   "t": 809.48,
+   "piece": 613
+  },
+  {
+   "what": "right_finger touches the string 3050 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "T01: lift the open hand",
+   "t": 809.6,
+   "piece": 610
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.0005576407890641748,
+  "where": "T04: ease the pull off before letting go",
+  "t": 899.77,
+  "pos": [
+   -0.0276,
+   -0.1738,
+   1.0427
+  ],
+  "value_mm": 0.558
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.00044425435270644385,
+  "where": "T02: back the open hand out",
+  "t": 845.83,
+  "part": "tf7000_post_head_R",
+  "value_mm": 0.444
+ },
+ "number_of_grasps": 33,
+ "simulated_seconds": 1232.4,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 1527 s, peak memory 634 MB

@@ -1,0 +1,6 @@
+segment 1/4 done
+segment 2/4 done
+segment 3/4 done
+segment 4/4 done
+wrote C:\Users\farre\tennis-stringing-robot\research_videos\grip_chatter_diagnostic\contact_comparison.mp4
+exit 0

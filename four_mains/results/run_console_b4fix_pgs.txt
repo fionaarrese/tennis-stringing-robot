@@ -1,0 +1,20 @@
+continuing from the saved state after step A16 (t = 271.4 s)
+  ok   step B4: end B: regrasp inside, beyond clamp B (clamp B opens)
+        {"step": "B4", "name": "end B: regrasp inside, beyond clamp B (clamp B opens)", "t_start": 271.38, "touched_string_before_closing": false, "finger_force_N": {"left": 30.1, "right": 29.9}, "finger_opening_mm": 0.624, "tip_ahead_of_fingers_mm": 36.2, "clamp_B_open": true, "ok": true, "t_end": 277.68, "robot_contacts_so_far": 0, "wall_seconds": 40.8, "max_string_frame_overlap_mm_in_step": 1.456, "max_string_frame_overlap_mm_so_far": 1.456, "robot_string_touches_so_far": 1}
+  ok   step C: clamps change jobs: B onto M07, A to M10 (throat)
+        {"step": "C", "name": "clamps change jobs: B onto M07, A to M10 (throat)", "t_start": 277.68, "clamp_B_jaw_center_from_M07-throat_inner_end_mm": 60.0, "clamp_B_jaw_center_off_M07_axis_mm": 0.52, "clamp_B_touched_string_or_frame": ["string"], "clamp_B_shifted_onto_the_string_mm": 0.01, "clamp_B_squeeze_on_M07_N": 28.6, "clamp_A_jaw_center_from_M10-throat_inner_end_mm": 11.0, "clamp_A_jaw_center_off_M10_axis_mm": 0.52, "clamp_A_touched_string_or_frame": [], "ok": true, "t_end": 294.09, "robot_contacts_so_far": 0, "wall_seconds": 198.4, "max_string_frame_overlap_mm_in_step": 1.511, "max_string_frame_overlap_mm_so_far": 1.511, "robot_string_touches_so_far": 4}
+  FAIL step B5: end B: pull the string across the racket (M09)  -> pull across M09: the string is no longer in the fingers (tip 1623 mm ahead)
+        {"step": "B5", "name": "end B: pull the string across the racket (M09)", "t_start": 294.09, "ok": false, "detail": "pull across M09: the string is no longer in the fingers (tip 1623 mm ahead)", "t_end": 294.09, "robot_contacts_so_far": 0, "wall_seconds": 0.0, "max_string_frame_overlap_mm_in_step": -0.0, "max_string_frame_overlap_mm_so_far": 1.511, "robot_string_touches_so_far": 4}
+Traceback (most recent call last):
+  File "C:\Users\farre\tennis-stringing-robot\four_mains\fc_run.py", line 1124, in <module>
+    summary = run.run(a.start, a.stop, Path(a.start_state))
+  File "C:\Users\farre\tennis-stringing-robot\four_mains\fc_run.py", line 1075, in run
+    return self.finish()
+           ~~~~~~~~~~~^^
+  File "C:\Users\farre\tennis-stringing-robot\four_mains\fc_run.py", line 1100, in finish
+    q, t = S.recording(self.save_dir, self.load_dir)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\farre\tennis-stringing-robot\four_mains\fc_run.py", line 379, in recording
+    qs = [np.load(next(dd / c for dd in dirs if (dd / c).exists()))["qpos"] for c in self.chunks]
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

@@ -1,0 +1,173 @@
+{
+ "from": "_t3 after_F1",
+ "k0": 2,
+ "S0_mm": 215.9,
+ "mouth_local": [
+  -5.8,
+  1.0,
+  -3.5
+ ],
+ "cycles": [
+  {
+   "cycle": 2,
+   "grasp_arc_from_mouth_mm": 120.0,
+   "grasp_local": [
+    -19.2,
+    54.4,
+    8.0
+   ],
+   "approach_local": [
+    -0.45,
+    -0.45,
+    -0.77
+   ],
+   "waypoints": [
+    [
+     -3.0,
+     45,
+     25
+    ],
+    [
+     -3.0,
+     22,
+     16
+    ]
+   ],
+   "fed_mm": 55.6,
+   "S_after_mm": 160.3,
+   "bight_len_mm": 120.0,
+   "bight_sagitta_mm": 43.2,
+   "min_P1_P2_mm": 30.3,
+   "min_robot_solids_mm": 19.7,
+   "q2_grasp": [
+    2.0618979842677816,
+    -1.6560195815981245,
+    -1.4634832407012057,
+    -1.3719178679879387,
+    -0.5737987799784798,
+    1.5947286123938103,
+    -2.76687841880502
+   ],
+   "q2_end": [
+    2.028492391985723,
+    -1.6947621365863978,
+    -1.4894369661300435,
+    -1.3800735312996957,
+    -0.6034215198624406,
+    1.5870055191122436,
+    -2.806780264091634
+   ],
+   "q2_retreat": [
+    2.073176496091436,
+    -1.6236523870377741,
+    -1.399629528555624,
+    -1.2292224429899432,
+    -0.5617041159133027,
+    1.4505719424558179,
+    -2.777026121016257
+   ],
+   "q1_end": [
+    0.6830439265343777,
+    -0.8090880457826501,
+    -0.2885888076969448,
+    -2.710528203230696,
+    -2.3469602064557575,
+    2.547546580086822,
+    -0.13868690170501713
+   ],
+   "grip_end_local": [
+    -3.0,
+    22.0,
+    16.0
+   ],
+   "take_up_VW": [
+    0,
+    1
+   ]
+  }
+ ],
+ "rejected": {
+  "c1 sX 150.0": {
+   "grasp Panda 1 - Panda 2 (left_finger / p2_hand)": 3,
+   "grasp P2 p2_hand on racket_col_ring_0135": 5,
+   "grasp P2 p2_link5 on tf7000_lip_side_R": 2,
+   "grasp P2 p2_link5 on racket_col_ring_0035_top": 1,
+   "grasp P2 p2_link6 on tf7000_pad_side_L": 4,
+   "grasp P2 p2_link5 on tf7000_hub": 1,
+   "grasp Panda 1 - Panda 2 (hand / p2_link7)": 3,
+   "carry would tension the strand": 36,
+   "feed [-3.0, 35, 30] P2 p2_hand on racket_col_ring_0139_top": 2,
+   "feed [-3.0, 40, 40] P2 p2_hand on racket_col_ring_0139_top": 2
+  },
+  "c1 sX 135.0": {
+   "grasp P2 p2_hand on racket_col_ring_0135": 5,
+   "grasp P2 p2_link5 on racket_col_ring_0031_top": 1,
+   "grasp P2 p2_link5 on racket_col_ring_0039_top": 1,
+   "grasp P2 p2_link6 on tf7000_pad_side_L": 4,
+   "grasp P2 p2_link5 on tf7000_bar": 2,
+   "grasp Panda 1 - Panda 2 (hand / p2_link7)": 5,
+   "carry would tension the strand": 36,
+   "feed [-3.0, 35, 30] P2 p2_hand on racket_col_ring_0139_top": 2,
+   "feed [-3.0, 40, 40] P2 p2_hand on racket_col_ring_0139_top": 2
+  },
+  "c1 sX 165.0": {
+   "grasp P2 p2_link5 on racket_col_ring_0039_top": 6,
+   "grasp P2 p2_link5 on tf7000_pad_side_R": 3,
+   "grasp P2 p2_link5 on tf7000_bar": 3,
+   "grasp P2 p2_link5 on racket_col_ring_0029_top": 3,
+   "grasp P2 p2_link5 on racket_col_ring_0027_top": 2,
+   "grasp P2 p2_link5 on tf7000_hub": 1,
+   "grasp Panda 1 - Panda 2 (hand / p2_hand)": 2,
+   "carry would tension the strand": 38,
+   "feed [-3.0, 40, 40] P2 p2_hand on racket_col_ring_0136_top": 2
+  },
+  "c1 sX 120.0": {
+   "grasp P2 p2_hand on racket_col_ring_0135": 5,
+   "grasp P2 p2_link5 on racket_col_ring_0033": 3,
+   "grasp P2 p2_link6 on tf7000_lip_side_L": 3,
+   "grasp P2 p2_link5 on tf7000_bar": 1,
+   "grasp Panda 1 - Panda 2 (hand / p2_hand)": 3
+  },
+  "c2 back 60": {
+   "grasp P2 p2_hand on racket_col_ring_0125_top": 2,
+   "grasp P2 p2_link5 on racket_col_ring_0007": 1,
+   "grasp P2 p2_hand on racket_col_ring_0102_top": 4,
+   "grasp P2 p2_hand on tf7000_pad_head_R": 10,
+   "grasp P2 p2_link5 on tf7000_pad_side_R": 1,
+   "grasp P2 p2_hand on tf7000_post_head_R": 2,
+   "transfer joint path: Panda 1 - Panda 2 (hand / p2_link7)": 8
+  },
+  "c2 back 75": {
+   "grasp P2 p2_hand on tf7000_post_head_R": 6,
+   "grasp P2 p2_hand on tf7000_bar": 3,
+   "grasp P2 p2_link7 on tf7000_bar": 3,
+   "grasp P2 p2_link5 on tf7000_pad_side_R": 1,
+   "grasp P2 p2_link6 on tf7000_chassis": 2,
+   "carry would tension the strand": 16,
+   "approach no continuous IK at 5/14": 8
+  },
+  "c2 back 90": {
+   "grasp P2 p2_hand on tf7000_post_head_R": 3,
+   "grasp P2 p2_hand on tf7000_bar": 4,
+   "grasp P2 p2_link7 on tf7000_bar": 6,
+   "grasp P2 p2_link6 on tf7000_chassis": 4,
+   "grasp P2 p2_link5 on tf7000_pedestal": 4,
+   "grasp P2 p2_link5 on tf7000_chassis": 3,
+   "approach no continuous IK at 4/14": 8,
+   "carry would tension the strand": 16
+  },
+  "c2 back 50": {
+   "grasp P2 p2_link5 on racket_col_ring_0166": 2,
+   "grasp P2 p2_link5 on racket_col_ring_0011_top": 1,
+   "grasp P2 p2_hand on tf7000_pad_head_R": 7,
+   "grasp P2 p2_link5 on tf7000_bar": 1,
+   "grasp Panda 1 - Panda 2 (left_finger / p2_hand)": 3
+  }
+ },
+ "S_end_mm": 160.3,
+ "feasible": false,
+ "after": {
+  "snug_pull_and_wrap2": "place_5H_right.json pair 0: pull path ok (min 42 mm), release 50 mm, wrap 2 37 mm"
+ },
+ "runtime_s": 420.8
+}

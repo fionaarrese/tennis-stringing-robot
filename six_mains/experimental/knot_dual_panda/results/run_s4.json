@@ -1,0 +1,175 @@
+{
+ "placement": {
+  "base": [
+   0.35,
+   0.1
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": -176.9,
+  "depth_mm": 60,
+  "lead_mm": 90.0,
+  "behind_mm": 10,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   -0.24,
+   -0.34,
+   -0.91
+  ],
+  "P1_recv_approach_local": [
+   -0.83,
+   0.0,
+   -0.56
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    11.2,
+    [
+     "hand",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "robot_anchor": [
+    26.8,
+    [
+     "p2_L_pad_10",
+     "anchor_g20"
+    ]
+   ],
+   "panda1_panda2": [
+    4.5,
+    [
+     "link6",
+     "p2_link6"
+    ]
+   ]
+  }
+ },
+ "tail_pieces": 201,
+ "tail_out_of_mouth_mm": 287.0,
+ "stages": {},
+ "stop": "Panda 1 grip slip 1.03 mm during 'H5 Panda 2 follows the strand to unload the guide'",
+ "at_stop": {
+  "label": "at stop",
+  "t": 35.8185,
+  "signature": [
+   "A-"
+  ],
+  "topology_ok": false,
+  "tail_tail_gap_mm": 0.25,
+  "tail_anchor_gap_mm": -0.001,
+  "arc_inner_to_mouth_mm": 49.54,
+  "pieces_touching_anchor": 3,
+  "wrap_U_mm": -3.14,
+  "tip_local_mm": [
+   -0.5,
+   -142.1,
+   138.5
+  ],
+  "energy_pot_J": 1056.40072,
+  "energy_kin_J": 0.000122,
+  "speed_mm_s": 0.0,
+  "plastic_dissipated_J": 0.07144,
+  "max_elastic_moment_Nm": 0.0362,
+  "yield_events": 8705,
+  "max_new_plastic_rotation_deg": 16.1,
+  "max_permanent_curvature_per_mm": 0.543,
+  "monitor": {
+   "max_ss_overlap_mm": 0.22,
+   "max_ss_where": [
+    "tail_g67",
+    "anchor_g17",
+    "H5 settle",
+    34.963
+   ],
+   "max_racket_overlap_mm": 0.22,
+   "max_machine_overlap_mm": 0.0,
+   "max_ss_force_N": 14.947,
+   "max_racket_force_N": 7.252,
+   "max_speed_mm_s": 0.0,
+   "max_grommet_overlap_mm": 0.047,
+   "max_grommet_force_N": 2.026,
+   "max_racket_where": [
+    "racket_col_ring_0038_mid1",
+    "anchor_g14",
+    [
+     -5.6,
+     1.5,
+     -3.4
+    ],
+    "H5 Panda 2 follows the strand to unload the guide"
+   ],
+   "max_open_hand_on_tail_N": 0.0,
+   "max_robot_on_anchor_N": 0.0,
+   "max_grip_N": 0.0,
+   "max_finger_tail_overlap_mm": 0.173,
+   "panda_panda_contacts": 0,
+   "max_slip_mm": 1.031
+  },
+  "P1": {
+   "pad_local_mm": [
+    -0.5,
+    -135.4,
+    132.4
+   ],
+   "finger_N": {
+    "left": 39.74,
+    "right": 38.42
+   },
+   "string_on_hand_N": 11.258,
+   "holding": true
+  },
+  "P2": {
+   "pad_local_mm": [
+    -11.3,
+    29.0,
+    7.5
+   ],
+   "finger_N": {
+    "left": 14.47,
+    "right": 13.31
+   },
+   "string_on_hand_N": 13.228,
+   "holding": false
+  }
+ },
+ "runtime_s": 91.9,
+ "sim_time_s": 35.818,
+ "monitor": {
+  "max_ss_overlap_mm": 0.22,
+  "max_ss_where": [
+   "tail_g67",
+   "anchor_g17",
+   "H5 settle",
+   34.963
+  ],
+  "max_racket_overlap_mm": 0.22,
+  "max_machine_overlap_mm": 0.0,
+  "max_ss_force_N": 14.947,
+  "max_racket_force_N": 7.252,
+  "max_speed_mm_s": 0.0,
+  "max_grommet_overlap_mm": 0.047,
+  "max_grommet_force_N": 2.026,
+  "max_racket_where": [
+   "racket_col_ring_0038_mid1",
+   "anchor_g14",
+   [
+    -5.6,
+    1.5,
+    -3.4
+   ],
+   "H5 Panda 2 follows the strand to unload the guide"
+  ],
+  "max_open_hand_on_tail_N": 0.0,
+  "max_robot_on_anchor_N": 0.0,
+  "max_grip_N": 0.0,
+  "max_finger_tail_overlap_mm": 0.173,
+  "panda_panda_contacts": 0,
+  "max_slip_mm": 1.031
+ },
+ "plastic_dissipated_J": 0.07144
+}

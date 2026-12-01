@@ -1,0 +1,2768 @@
+continuing from the saved state after step A14 (t = 225.4 s)
+  ok   step A15: end A: take the slack out of the loop around the frame
+        {"step": "A15", "name": "end A: take the slack out of the loop around the frame", "t_start": 225.43, "loop_before": {"loop_length_mm": 160.5, "loop_reaches_out_mm": 64.5, "loop_highest_above_racket_plane_mm": 11.3}, "tip_out_of_M07_head_after_release_mm": 14.6, "grip_force_N": {"left": 39.3, "right": 38.9}, "stopped_because": "pull force reached 1.0 N", "grip_during_pull": {"n": 2406, "max_squeeze_N": 40.678, "min_squeeze_N": 36.964, "max_pull_N": 2.94, "max_finger_string_overlap_mm": 0.002, "pull_spikes_over_4N": 0, "ms_with_string_frame_overlap_over_0.625mm": 0}, "string_drawn_through_M08_throat_toward_the_head_mm": 106.1, "slip_in_grip_mm": 1.07, "loop_snug_held": {"loop_length_mm": 73.5,
+  ok   step A16: end A: release and check both mains
+        {"step": "A16", "name": "end A: release and check both mains", "t_start": 273.54, "tip_out_of_M07_head_mm": 14.9, "max_offset_from_hole_axis_mm": {"M07-head": 1.311, "M07-throat": 1.996, "M08-throat": 1.969, "M08-head": 1.654}, "hole_positions_along_string_from_end_A_mm": {"M07-head": 21.8, "M07-throat": 360.7, "M08-throat": 511.7, "M08-head": 853.2}, "loop": {"loop_length_mm": 139.4, "loop_reaches_out_mm": 57.5, "loop_highest_above_racket_plane_mm": 8.2}, "string_inside_frame_samples": 0, "max_bend_deg": 19.38, "clamp_closed": true, "clamp_squeeze_N": 27.1, "clamp": "TF7000 clamp A", "turntable_angle_deg": 270.0, "lift": "straight, 40 mm", "ok": true, "t_end": 278.14, "robot_contacts_so_far
+  ok   step B4: end B: regrasp inside, beyond clamp B (clamp B opens)
+        {"step": "B4", "name": "end B: regrasp inside, beyond clamp B (clamp B opens)", "t_start": 278.14, "touched_string_before_closing": false, "finger_force_N": {"left": 39.0, "right": 39.1}, "finger_opening_mm": 0.48, "tip_ahead_of_fingers_mm": 19.9, "clamp_B_open": true, "ok": true, "t_end": 284.23, "robot_contacts_so_far": 0, "wall_seconds": 41.8, "max_string_frame_overlap_mm_so_far": 0.625, "robot_string_touches_so_far": 1}
+  ok   step C: clamps change jobs: B onto M07, A to M10 (throat)
+        {"step": "C", "name": "clamps change jobs: B onto M07, A to M10 (throat)", "t_start": 284.23, "clamp_B_jaw_center_from_M07-throat_inner_end_mm": 60.0, "clamp_B_jaw_center_off_M07_axis_mm": 0.54, "clamp_B_touched_string_or_frame": ["string"], "clamp_B_shifted_onto_the_string_mm": -0.02, "clamp_B_squeeze_on_M07_N": 27.0, "clamp_A_jaw_center_from_M10-throat_inner_end_mm": 11.0, "clamp_A_jaw_center_off_M10_axis_mm": 0.52, "clamp_A_touched_string_or_frame": [], "ok": true, "t_end": 300.64, "robot_contacts_so_far": 0, "wall_seconds": 115.2, "max_string_frame_overlap_mm_so_far": 0.625, "robot_string_touches_so_far": 1}
+  ok   step B5: end B: pull the string across the racket (M09)
+        {"step": "B5", "name": "end B: pull the string across the racket (M09)", "t_start": 300.64, "pull_length_mm": 284.7, "regrasps": 0, "lead_start_mm": 19.89, "lead_end_mm": 19.87, "slip_per_100_mm_pulled_mm": 0.007, "regrips_farther_back": 0, "total_slip_in_grip_mm": 0.02, "string_slid_into_M08_head_mm": 27.1, "max_bend_deg": 13.83, "A_string_slid_through_M08_head_mm": 27.1, "head_link": {"length_mm": 1138.5, "reaches_out_mm": 472.4, "highest_above_string_plane_mm": 16.8}, "ok": true, "t_end": 316.09, "robot_contacts_so_far": 0, "wall_seconds": 95.5, "max_string_frame_overlap_mm_so_far": 0.625, "robot_string_touches_so_far": 1}
+  ok   step B6: end B: insert it through M09-throat
+        {"step": "B6", "name": "end B: insert it through M09-throat", "t_start": 316.09, "tip_out_of_second_hole_mm": 18.4, "ok": true, "t_end": 323.58, "robot_contacts_so_far": 0, "wall_seconds": 52.2, "max_string_frame_overlap_mm_so_far": 0.625, "robot_string_touches_so_far": 1}
+  ok   step B7: end B: release and check M09
+        {"step": "B7", "name": "end B: release and check M09", "t_start": 323.58, "tip_out_of_second_hole_mm": 17.5, "string_in_M09-head_max_offset_mm": 1.83, "string_in_M09-throat_max_offset_mm": 1.877, "head_link": {"length_mm": 1089.9, "reaches_out_mm": 451.7, "highest_above_string_plane_mm": 18.0}, "ok": true, "t_end": 330.18, "robot_contacts_so_far": 0, "wall_seconds": 45.8, "max_string_frame_overlap_mm_so_far": 0.625, "robot_string_touches_so_far": 1}
+  ok   step B8: end B: pull more string out of M09-throat (slack for the loop)
+        {"step": "B8", "name": "end B: pull more string out of M09-throat (slack for the loop)", "t_start": 330.18, "touched_string_before_closing": false, "finger_force_N": {"left": 30.0, "right": 30.0}, "finger_opening_mm": 0.625, "grip_point_from_tip_mm": 10.8, "pulled_mm": 152.9, "slip_in_grip_mm": 0.077, "string_slid_into_M09_head_mm": -154.8, "string_out_of_M09_throat_mm": 170.9, "max_bend_deg": 12.08, "head_link": {"length_mm": 916.4, "reaches_out_mm": 381.5, "highest_above_string_plane_mm": 9.5}, "regrip_point_from_tip_mm": 31.6, "regrip_force_N": {"left": 30.0, "right": 30.0}, "ok": true, "t_end": 352.59, "robot_contacts_so_far": 0, "wall_seconds": 144.5, "max_string_frame_overlap_mm_so_far
+  ok   step B9: end B: carry it around the frame to M10-throat
+        {"step": "B9", "name": "end B: carry it around the frame to M10-throat", "t_start": 352.59, "grip_point_from_tip_mm": 31.5, "aim_offsets_before_correction_mm": [1.5, 0.12], "tip_in_front_of_hole_mm": 6.0, "tip_off_hole_axis_mm": 0.12, "tip_direction_vs_hole_deg": 3.3, "loop": {"length_mm": 173.6, "reaches_out_mm": -196.2, "highest_above_string_plane_mm": -0.3, "note": "the string is not at both hole entries"}, "max_bend_deg": 17.48, "string_inside_frame_samples": 0, "ok": true, "t_end": 361.89, "robot_contacts_so_far": 0, "wall_seconds": 58.5, "max_string_frame_overlap_mm_so_far": 0.625, "robot_string_touches_so_far": 1}
+  FAIL step B10: end B: insert it through M10-throat, past the clamp  -> insert into M10-throat: regrasp: the fingers did not grip the string (finger forces {'left': np.float64(1.9300940972633596), 'right': 0.0})
+        {"step": "B10", "name": "end B: insert it through M10-throat, past the clamp", "t_start": 361.89, "ok": false, "detail": "insert into M10-throat: regrasp: the fingers did not grip the string (finger forces {'left': np.float64(1.9300940972633596), 'right': 0.0})", "t_end": 378.57, "robot_contacts_so_far": 0, "wall_seconds": 168.5, "max_string_frame_overlap_mm_so_far": 2.527, "robot_string_touches_so_far": 386}
+{
+ "four_central_mains_complete": false,
+ "steps_ok": 27,
+ "steps_total": 34,
+ "string_runs_through_the_eight_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "right_finger touches the string 2090 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "pull across M07",
+   "t": 149.69,
+   "piece": 418
+  },
+  {
+   "what": "right_finger touches the string 45 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 372.57,
+   "piece": 9
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.08,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 65 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.15,
+   "piece": 13
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.15,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.16,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.16,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.17,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.17,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.18,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.18,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.19,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.19,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.2,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.21,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.22,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.22,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.23,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.23,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.24,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.24,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.25,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.25,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.26,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.26,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.27,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.27,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.28,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.28,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.29,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.29,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.3,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.3,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.31,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.31,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.32,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.32,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.33,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.33,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.34,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.34,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.35,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.35,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.36,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.36,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.37,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.37,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.38,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.38,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.39,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.39,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.4,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.4,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.41,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.41,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.42,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.42,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.43,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.43,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.44,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.44,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.45,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.45,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.46,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.46,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.47,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.47,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.48,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.48,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.49,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.49,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.5,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.5,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.51,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.51,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.52,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.52,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.53,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.53,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.54,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.54,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.55,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.55,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.56,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.56,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.57,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 373.57,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.58,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.58,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.59,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.59,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.6,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.6,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.61,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.61,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.62,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.62,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.63,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.63,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.64,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.64,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.65,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.65,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.66,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.66,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.67,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.67,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.68,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.68,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.69,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.69,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.7,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.7,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.71,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.71,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.72,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.72,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.73,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.73,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.74,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.74,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.75,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.75,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.76,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.76,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.77,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.77,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.78,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.78,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.79,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.79,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.8,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.8,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.81,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.81,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.82,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.82,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.83,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.83,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.84,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.84,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.85,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.85,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.86,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.86,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.87,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.87,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.88,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.88,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.89,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.89,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.9,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.9,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.91,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.91,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.92,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.92,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.93,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.93,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.94,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.94,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.95,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.95,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.96,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.96,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.97,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.97,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.98,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.98,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 373.99,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 373.99,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 374.0,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 374.0,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 374.01,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 374.01,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 374.02,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 374.02,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 374.03,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 374.03,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 374.04,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 374.04,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 374.05,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 374.05,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 374.06,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 374.06,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "clamp opens",
+   "t": 374.07,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "clamp opens",
+   "t": 374.07,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.08,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.08,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.09,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.09,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.1,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.1,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.11,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.11,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.12,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.12,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.13,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.13,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.14,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.14,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.15,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.15,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.16,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.16,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.17,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.17,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.18,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.18,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.19,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.19,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.2,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.2,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.21,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.21,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.22,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.22,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.23,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.23,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.24,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.24,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.25,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.25,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.26,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.26,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.27,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.27,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.28,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.28,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.29,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.29,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.3,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.3,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.31,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.31,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.32,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.32,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.33,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.33,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.34,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.34,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.35,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.35,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.36,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.36,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.37,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.37,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.38,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.38,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.39,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.39,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.4,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.4,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.41,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.41,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.42,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.42,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.43,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.43,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.44,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.44,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.45,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.45,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.46,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.46,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.47,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.47,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.48,
+   "piece": 11
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.48,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.49,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.49,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.5,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.5,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.51,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.51,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.52,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.52,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.53,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.53,
+   "piece": 11
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.54,
+   "piece": 12
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.54,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 374.57,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.53,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.53,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.54,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.54,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.59,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.59,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.64,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.64,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.65,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.65,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.66,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.66,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.68,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.68,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.69,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.69,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.7,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.7,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.71,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.71,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.72,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.72,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.73,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.73,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.74,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.74,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.75,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.75,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.76,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.76,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.77,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.77,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.78,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.78,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.79,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.79,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.8,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.8,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.81,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.81,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.82,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.82,
+   "piece": 10
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: push 3",
+   "t": 375.83,
+   "piece": 19
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "clamp closes",
+   "t": 376.21,
+   "piece": 19
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: release",
+   "t": 376.71,
+   "piece": 19
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.11,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.31,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.32,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.32,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.33,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.33,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.34,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.34,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.36,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.36,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.37,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.37,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.38,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.38,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.39,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.39,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.4,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.4,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.41,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.41,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.42,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.42,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.43,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.43,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.44,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.44,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.45,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.45,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.46,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.46,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.47,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.47,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.49,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.49,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.5,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.5,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.51,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.51,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.52,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.52,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.53,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.53,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.54,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.54,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.55,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.55,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.56,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.56,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.57,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.57,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.59,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.59,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.6,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.6,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.61,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 55 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.61,
+   "piece": 11
+  },
+  {
+   "what": "hand touches the string 95 mm from end B (robot body)",
+   "part": "hand",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.64,
+   "piece": 19
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: slide back along the string (open)",
+   "t": 377.64,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M10-throat: regrasp",
+   "t": 378.08,
+   "piece": 12
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.0025266311318098305,
+  "where": "insert into M10-throat: push 2",
+  "t": 370.67,
+  "pos": [
+   0.0172,
+   0.1743,
+   1.049
+  ],
+  "value_mm": 2.527
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.0008101074033194116,
+  "where": "insert into M10-throat: push 2",
+  "t": 370.57,
+  "part": "tf7000_clampA_jaw0",
+  "value_mm": 0.81
+ },
+ "number_of_grasps": 23,
+ "simulated_seconds": 378.6,
+ "string": {
+  "pieces": 480,
+  "length_m": 2.4,
+  "piece_length_mm": 5.0
+ },
+ "setup": {
+  "machine": "TF7000 (stringing_machine/)",
+  "turntable_deg": 270.0,
+  "string_plane_height_m": 1.045,
+  "robot_base": [
+   -0.3,
+   0.1
+  ],
+  "clamps": "A on M07 11 mm inside the throat (end A), later on M10 11 mm inside the throat (end B); B on M09 11 mm inside the head (holds end B), later on M07 60 mm inside the throat (holds end A's side)"
+ }
+}
+wall time 1079 s

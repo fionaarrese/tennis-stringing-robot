@@ -1,0 +1,51 @@
+continuing from the saved state after step 14 (t = 197.3 s)
+  ok   step 15: take the slack out of the loop around the frame
+        {"step": "15", "name": "take the slack out of the loop around the frame", "t_start": 197.26, "loop_before": {"loop_length_mm": 161.7, "loop_reaches_out_mm": 67.5, "loop_highest_above_racket_plane_mm": 10.1}, "tip_out_of_M07_head_after_release_mm": 14.6, "grip_force_N": {"left": 29.9, "right": 30.1}, "grip_off_M08_axis_before_mm": 9.2, "stopped_because": "pull force reached 2.0 N", "pull_log": [{"pulled_mm": 0.0, "pull_force_N": 0.16, "loop_length_mm": 170.8, "loop_reaches_out_mm": 71.3}, {"pulled_mm": 10.0, "pull_force_N": 0.22, "loop_length_mm": 160.7, "loop_reaches_out_mm": 67.3}, {"pulled_m
+  ok   step 16: release and check both mains
+        {"step": "16", "name": "release and check both mains", "t_start": 252.4, "tip_out_of_M07_head_mm": 19.1, "max_offset_from_hole_axis_mm": {"M08-head": 1.937, "M08-throat": 2.357, "M07-throat": 1.968, "M07-head": 1.417}, "hole_positions_along_string_from_tail_mm": {"M08-head": 253.4, "M08-throat": 593.6, "M07-throat": 636.3, "M07-head": 974.2}, "loop": {"loop_length_mm": 30.0, "loop_reaches_out_mm": 11.7, "loop_highest_above_racket_plane_mm": 1.1}, "string_inside_frame_samples": 0, "max_bend_deg": 49.82, "clamp_closed": true, "clamp_squeeze_N": 27.9, "clamp": "TF7000 clamp A", "turntable_angle_d
+{
+ "milestone_complete": true,
+ "steps_ok": 16,
+ "steps_total": 16,
+ "string_runs_through_the_four_holes_in_order": 1.0,
+ "robot_contacts_with_racket_feeder_or_table": [],
+ "deepest_string_frame_overlap": {
+  "value": -0.0005743839545026874,
+  "where": "lift",
+  "t": 103.27,
+  "pos": [
+   -0.0184,
+   0.1742,
+   1.0464
+  ],
+  "value_mm": 0.574
+ },
+ "number_of_grasps": 12,
+ "simulated_seconds": 259.0,
+ "string": {
+  "pieces": 155,
+  "length_m": 1.0,
+  "piece_lengths_mm": [
+   5.0,
+   10.0
+  ]
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.0003552044620852142,
+  "where": "insert into M07-throat: slide back along the string (open)",
+  "t": 93.6,
+  "part": "tf7000_clampA_jaw1",
+  "value_mm": 0.355
+ },
+ "setup": {
+  "machine": "TF7000 (stringing_machine/)",
+  "turntable_deg": 270.0,
+  "string_plane_height_m": 1.045,
+  "robot_base": [
+   -0.3,
+   0.1
+  ],
+  "clamp": "TF7000 clamp A on M07, 11 mm inside the throat"
+ }
+}
+wall time 98 s

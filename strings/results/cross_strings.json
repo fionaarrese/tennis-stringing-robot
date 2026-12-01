@@ -1,0 +1,1036 @@
+{
+ "string_diameter_mm": 1.3,
+ "hole_diameter_mm": 4.0,
+ "hole_length_mm": 9.239570012630992,
+ "max_straight_tilt_string_deg": 16.3,
+ "max_straight_tilt_probe_deg": 12.2,
+ "spacing_mm": [
+  22.0,
+  15.5,
+  14.7,
+  13.8,
+  13.6,
+  11.9,
+  12.1,
+  12.4,
+  12.0,
+  10.2,
+  13.0,
+  11.1,
+  13.0,
+  11.8,
+  11.9,
+  15.2,
+  22.9,
+  15.3
+ ],
+ "strings": [
+  {
+   "name": "C01",
+   "holes": [
+    "C01+y",
+    "C01-y"
+   ],
+   "x_mm": 133.14,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 159.0,
+   "length_entry_to_entry_mm": 185.8,
+   "bend_deg": [
+    45.6,
+    45.6
+   ],
+   "straight_line_tilt_deg": 45.6,
+   "straight_through_string": false,
+   "straight_through_probe": false,
+   "ok": true,
+   "path_local": [
+    [
+     0.14507,
+     0.095881,
+     0.0
+    ],
+    [
+     0.137929,
+     0.08888,
+     0.0
+    ],
+    [
+     0.128343,
+     0.079481,
+     0.0
+    ],
+    [
+     0.128343,
+     -0.079481,
+     0.0
+    ],
+    [
+     0.137929,
+     -0.08888,
+     0.0
+    ],
+    [
+     0.14507,
+     -0.095881,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C02",
+   "holes": [
+    "C02+y",
+    "C02-y"
+   ],
+   "x_mm": 117.88,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 182.6,
+   "length_entry_to_entry_mm": 209.5,
+   "bend_deg": [
+    34.9,
+    34.9
+   ],
+   "straight_line_tilt_deg": 34.9,
+   "straight_through_string": false,
+   "straight_through_probe": false,
+   "ok": true,
+   "path_local": [
+    [
+     0.127439,
+     0.110523,
+     0.0
+    ],
+    [
+     0.121722,
+     0.102319,
+     0.0
+    ],
+    [
+     0.114046,
+     0.091305,
+     0.0
+    ],
+    [
+     0.114046,
+     -0.091305,
+     0.0
+    ],
+    [
+     0.121722,
+     -0.102319,
+     0.0
+    ],
+    [
+     0.127439,
+     -0.110523,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C03",
+   "holes": [
+    "C03+y",
+    "C03-y"
+   ],
+   "x_mm": 94.99,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 205.7,
+   "length_entry_to_entry_mm": 235.5,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     0.094987,
+     0.127773,
+     0.0
+    ],
+    [
+     0.094987,
+     0.117773,
+     0.0
+    ],
+    [
+     0.094987,
+     0.10283,
+     0.0
+    ],
+    [
+     0.094987,
+     -0.10283,
+     0.0
+    ],
+    [
+     0.094987,
+     -0.117773,
+     0.0
+    ],
+    [
+     0.094987,
+     -0.127773,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C04",
+   "holes": [
+    "C04+y",
+    "C04-y"
+   ],
+   "x_mm": 79.82,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 219.3,
+   "length_entry_to_entry_mm": 245.1,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     0.079815,
+     0.13256,
+     0.0
+    ],
+    [
+     0.079815,
+     0.12256,
+     0.0
+    ],
+    [
+     0.079815,
+     0.109641,
+     0.0
+    ],
+    [
+     0.079815,
+     -0.109641,
+     0.0
+    ],
+    [
+     0.079815,
+     -0.12256,
+     0.0
+    ],
+    [
+     0.079815,
+     -0.13256,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C05",
+   "holes": [
+    "C05+y",
+    "C05-y"
+   ],
+   "x_mm": 67.9,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 227.5,
+   "length_entry_to_entry_mm": 248.7,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     0.067901,
+     0.134327,
+     0.0
+    ],
+    [
+     0.067901,
+     0.124327,
+     0.0
+    ],
+    [
+     0.067901,
+     0.113752,
+     0.0
+    ],
+    [
+     0.067901,
+     -0.113752,
+     0.0
+    ],
+    [
+     0.067901,
+     -0.124327,
+     0.0
+    ],
+    [
+     0.067901,
+     -0.134327,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C06",
+   "holes": [
+    "C06+y",
+    "C06-y"
+   ],
+   "x_mm": 56.1,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 233.8,
+   "length_entry_to_entry_mm": 252.8,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     0.0561,
+     0.1364,
+     0.0
+    ],
+    [
+     0.0561,
+     0.1264,
+     0.0
+    ],
+    [
+     0.0561,
+     0.116912,
+     0.0
+    ],
+    [
+     0.0561,
+     -0.116912,
+     0.0
+    ],
+    [
+     0.0561,
+     -0.1264,
+     0.0
+    ],
+    [
+     0.0561,
+     -0.1364,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C07",
+   "holes": [
+    "C07+y",
+    "C07-y"
+   ],
+   "x_mm": 43.12,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 238.8,
+   "length_entry_to_entry_mm": 257.5,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     0.04312,
+     0.138769,
+     0.0
+    ],
+    [
+     0.04312,
+     0.128769,
+     0.0
+    ],
+    [
+     0.04312,
+     0.119413,
+     0.0
+    ],
+    [
+     0.04312,
+     -0.119413,
+     0.0
+    ],
+    [
+     0.04312,
+     -0.128769,
+     0.0
+    ],
+    [
+     0.04312,
+     -0.138769,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C08",
+   "holes": [
+    "C08+y",
+    "C08-y"
+   ],
+   "x_mm": 32.05,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 241.7,
+   "length_entry_to_entry_mm": 260.3,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     0.032049,
+     0.140152,
+     0.0
+    ],
+    [
+     0.032049,
+     0.130152,
+     0.0
+    ],
+    [
+     0.032049,
+     0.120852,
+     0.0
+    ],
+    [
+     0.032049,
+     -0.120852,
+     0.0
+    ],
+    [
+     0.032049,
+     -0.130152,
+     0.0
+    ],
+    [
+     0.032049,
+     -0.140152,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C09",
+   "holes": [
+    "C09+y",
+    "C09-y"
+   ],
+   "x_mm": 19.07,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 243.6,
+   "length_entry_to_entry_mm": 262.1,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     0.019068,
+     0.141063,
+     0.0
+    ],
+    [
+     0.019068,
+     0.131063,
+     0.0
+    ],
+    [
+     0.019068,
+     0.121801,
+     0.0
+    ],
+    [
+     0.019068,
+     -0.121801,
+     0.0
+    ],
+    [
+     0.019068,
+     -0.131063,
+     0.0
+    ],
+    [
+     0.019068,
+     -0.141063,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C10",
+   "holes": [
+    "C10+y",
+    "C10-y"
+   ],
+   "x_mm": 8.9,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 244.0,
+   "length_entry_to_entry_mm": 262.5,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     0.008897,
+     0.141231,
+     0.0
+    ],
+    [
+     0.008897,
+     0.131231,
+     0.0
+    ],
+    [
+     0.008897,
+     0.121988,
+     0.0
+    ],
+    [
+     0.008897,
+     -0.121988,
+     0.0
+    ],
+    [
+     0.008897,
+     -0.131231,
+     0.0
+    ],
+    [
+     0.008897,
+     -0.141231,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C11",
+   "holes": [
+    "C11+y",
+    "C11-y"
+   ],
+   "x_mm": -3.13,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 243.3,
+   "length_entry_to_entry_mm": 261.9,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     -0.003128,
+     0.14093,
+     0.0
+    ],
+    [
+     -0.003128,
+     0.13093,
+     0.0
+    ],
+    [
+     -0.003128,
+     0.121668,
+     0.0
+    ],
+    [
+     -0.003128,
+     -0.121668,
+     0.0
+    ],
+    [
+     -0.003128,
+     -0.13093,
+     0.0
+    ],
+    [
+     -0.003128,
+     -0.14093,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C12",
+   "holes": [
+    "C12+y",
+    "C12-y"
+   ],
+   "x_mm": -15.49,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 241.6,
+   "length_entry_to_entry_mm": 260.2,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     -0.015491,
+     0.140092,
+     0.0
+    ],
+    [
+     -0.015491,
+     0.130092,
+     0.0
+    ],
+    [
+     -0.015491,
+     0.120811,
+     0.0
+    ],
+    [
+     -0.015491,
+     -0.120811,
+     0.0
+    ],
+    [
+     -0.015491,
+     -0.130092,
+     0.0
+    ],
+    [
+     -0.015491,
+     -0.140092,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C13",
+   "holes": [
+    "C13+y",
+    "C13-y"
+   ],
+   "x_mm": -27.63,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 238.8,
+   "length_entry_to_entry_mm": 257.5,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     -0.027629,
+     0.138758,
+     0.0
+    ],
+    [
+     -0.027629,
+     0.128758,
+     0.0
+    ],
+    [
+     -0.027629,
+     0.119421,
+     0.0
+    ],
+    [
+     -0.027629,
+     -0.119421,
+     0.0
+    ],
+    [
+     -0.027629,
+     -0.128758,
+     0.0
+    ],
+    [
+     -0.027629,
+     -0.138758,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C14",
+   "holes": [
+    "C14+y",
+    "C14-y"
+   ],
+   "x_mm": -39.54,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 234.9,
+   "length_entry_to_entry_mm": 253.7,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     -0.039542,
+     0.136827,
+     0.0
+    ],
+    [
+     -0.039542,
+     0.126827,
+     0.0
+    ],
+    [
+     -0.039542,
+     0.117434,
+     0.0
+    ],
+    [
+     -0.039542,
+     -0.117434,
+     0.0
+    ],
+    [
+     -0.039542,
+     -0.126827,
+     0.0
+    ],
+    [
+     -0.039542,
+     -0.136827,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C15",
+   "holes": [
+    "C15+y",
+    "C15-y"
+   ],
+   "x_mm": -53.14,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 228.8,
+   "length_entry_to_entry_mm": 247.9,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     -0.053141,
+     0.13393,
+     0.0
+    ],
+    [
+     -0.053141,
+     0.12393,
+     0.0
+    ],
+    [
+     -0.053141,
+     0.114424,
+     0.0
+    ],
+    [
+     -0.053141,
+     -0.114424,
+     0.0
+    ],
+    [
+     -0.053141,
+     -0.12393,
+     0.0
+    ],
+    [
+     -0.053141,
+     -0.13393,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C16",
+   "holes": [
+    "C16+y",
+    "C16-y"
+   ],
+   "x_mm": -66.91,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 221.0,
+   "length_entry_to_entry_mm": 240.4,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     -0.066909,
+     0.130193,
+     0.0
+    ],
+    [
+     -0.066909,
+     0.120193,
+     0.0
+    ],
+    [
+     -0.066909,
+     0.11048,
+     0.0
+    ],
+    [
+     -0.066909,
+     -0.11048,
+     0.0
+    ],
+    [
+     -0.066909,
+     -0.120193,
+     0.0
+    ],
+    [
+     -0.066909,
+     -0.130193,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C17",
+   "holes": [
+    "C17+y",
+    "C17-y"
+   ],
+   "x_mm": -81.63,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 210.1,
+   "length_entry_to_entry_mm": 230.1,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     -0.081632,
+     0.125032,
+     0.0
+    ],
+    [
+     -0.081632,
+     0.115032,
+     0.0
+    ],
+    [
+     -0.081632,
+     0.105057,
+     0.0
+    ],
+    [
+     -0.081632,
+     -0.105057,
+     0.0
+    ],
+    [
+     -0.081632,
+     -0.115032,
+     0.0
+    ],
+    [
+     -0.081632,
+     -0.125032,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C18",
+   "holes": [
+    "C18+y",
+    "C18-y"
+   ],
+   "x_mm": -97.08,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 195.7,
+   "length_entry_to_entry_mm": 216.4,
+   "bend_deg": [
+    0.0,
+    0.0
+   ],
+   "straight_line_tilt_deg": 0.0,
+   "straight_through_string": true,
+   "straight_through_probe": true,
+   "ok": true,
+   "path_local": [
+    [
+     -0.097085,
+     0.118205,
+     0.0
+    ],
+    [
+     -0.097085,
+     0.108205,
+     0.0
+    ],
+    [
+     -0.097085,
+     0.097855,
+     0.0
+    ],
+    [
+     -0.097085,
+     -0.097855,
+     0.0
+    ],
+    [
+     -0.097085,
+     -0.108205,
+     0.0
+    ],
+    [
+     -0.097085,
+     -0.118205,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "C19",
+   "holes": [
+    "C19+y",
+    "C19-y"
+   ],
+   "x_mm": -119.08,
+   "pair_error_mm": 0.0,
+   "holes_point_toward_partner": true,
+   "crosses_open_area": true,
+   "free_length_mm": 171.3,
+   "length_entry_to_entry_mm": 189.9,
+   "bend_deg": [
+    30.0,
+    30.0
+   ],
+   "straight_line_tilt_deg": 30.0,
+   "straight_through_string": false,
+   "straight_through_probe": false,
+   "ok": true,
+   "path_local": [
+    [
+     -0.126403,
+     0.102342,
+     0.0
+    ],
+    [
+     -0.121403,
+     0.093682,
+     0.0
+    ],
+    [
+     -0.116753,
+     0.085628,
+     0.0
+    ],
+    [
+     -0.116753,
+     -0.085628,
+     0.0
+    ],
+    [
+     -0.121403,
+     -0.093682,
+     0.0
+    ],
+    [
+     -0.126403,
+     -0.102342,
+     0.0
+    ]
+   ]
+  }
+ ]
+}

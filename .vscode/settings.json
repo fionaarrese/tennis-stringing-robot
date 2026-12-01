@@ -1,0 +1,14 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}\.venv\Scripts\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "files.exclude": {
+        "**/__pycache__": true,
+        ".venv": true
+    },
+    "search.exclude": {
+        "**/*.pkl": true,
+        "**/*.npz": true,
+        "**/*.mp4": true,
+        "docs/audit/*.csv": true
+    }
+}

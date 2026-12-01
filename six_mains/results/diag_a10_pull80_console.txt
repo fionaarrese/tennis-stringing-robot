@@ -1,0 +1,2 @@
+diagnosis: stop after the 2nd regrasp
+rows 611

@@ -1,0 +1,129 @@
+{
+ "source": "tail_method checkpoint after A1 (B1-B3 and A1 done), tray and start guide removed",
+ "removed_geoms": [
+  "fc_tray_top",
+  "fc_tray_body",
+  "fc_tray_leg00",
+  "fc_tray_leg01",
+  "fc_tray_leg10",
+  "fc_tray_leg11",
+  "fc_guide_wall0",
+  "fc_guide_wall1",
+  "fc_guide_wall2",
+  "fc_guide_wall3"
+ ],
+ "t0": 32.357,
+ "natural": {
+  "seconds": 0.0,
+  "samples": [
+   {
+    "t": 32.36,
+    "max_move_mm": 0.0,
+    "max_speed_mm_s": 0.0,
+    "lowest_z_m": null
+   }
+  ],
+  "peak_speed_mm_s": 0.0,
+  "speed_halving_time_s": null
+ },
+ "setup_drag": {
+  "velocity_keep_per_ms": 0.9995,
+  "seconds": 28.0,
+  "at_rest": true,
+  "final_speed_mm_s": 0.8
+ },
+ "check": {
+  "seconds": 5.0,
+  "largest_move_mm": 3.74,
+  "samples": [
+   {
+    "t": 60.86,
+    "max_move_mm": 0.4,
+    "max_speed_mm_s": 0.8,
+    "lowest_z_m": 0.001
+   },
+   {
+    "t": 61.36,
+    "max_move_mm": 0.5,
+    "max_speed_mm_s": 1.1,
+    "lowest_z_m": 0.001
+   },
+   {
+    "t": 61.86,
+    "max_move_mm": 0.5,
+    "max_speed_mm_s": 1.0,
+    "lowest_z_m": 0.001
+   },
+   {
+    "t": 62.36,
+    "max_move_mm": 0.6,
+    "max_speed_mm_s": 1.2,
+    "lowest_z_m": 0.001
+   },
+   {
+    "t": 62.86,
+    "max_move_mm": 0.6,
+    "max_speed_mm_s": 1.2,
+    "lowest_z_m": 0.001
+   },
+   {
+    "t": 63.36,
+    "max_move_mm": 0.6,
+    "max_speed_mm_s": 1.1,
+    "lowest_z_m": 0.001
+   },
+   {
+    "t": 63.86,
+    "max_move_mm": 0.5,
+    "max_speed_mm_s": 1.0,
+    "lowest_z_m": 0.001
+   },
+   {
+    "t": 64.36,
+    "max_move_mm": 0.5,
+    "max_speed_mm_s": 0.9,
+    "lowest_z_m": 0.001
+   },
+   {
+    "t": 64.86,
+    "max_move_mm": 0.5,
+    "max_speed_mm_s": 1.1,
+    "lowest_z_m": 0.001
+   },
+   {
+    "t": 65.36,
+    "max_move_mm": 0.4,
+    "max_speed_mm_s": 0.9,
+    "lowest_z_m": 0.001
+   }
+  ],
+  "contacts": {
+   "support_near_frame": [],
+   "support_low": [],
+   "robot": [
+    "left_finger",
+    "right_finger"
+   ],
+   "machine": [
+    "tf7000_clampB_jaw0",
+    "tf7000_clampB_jaw1"
+   ],
+   "floor": 4,
+   "self_touch": 0,
+   "racket_away_from_holes": 0,
+   "support_contacts": [],
+   "max_turn_at_a_support_deg": 0.0,
+   "deepest_overlap_with_supports_or_frame_mm": 0.002,
+   "robot_contacts_away_from_grip": []
+  },
+  "end_A_slip_in_fingers_mm": 0.002,
+  "end_B_moved_in_fixed_clamp_mm": 0.0,
+  "lowest_string_point_z_m": 0.001
+ },
+ "problems": [],
+ "valid": true,
+ "string_physics": {
+  "mass_scale_note": "every piece has ~200x the real mass; gravity compensation keeps the real weight (~2 g/m), so free motion under gravity runs ~14x slower than real",
+  "joint_damping": 0.0
+ }
+}

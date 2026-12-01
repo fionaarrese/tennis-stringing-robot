@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {"name": "Demo: status (what is validated)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/demo.py", "args": ["status"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "Demo: replay validated main stringing (from L2)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/demo.py", "args": ["replay"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "Demo: replay M09 threaded (S9E)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/demo.py", "args": ["replay", "--step", "S9E"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "Demo: verification checks", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/demo.py", "args": ["check"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "Demo: play final mains video", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/demo.py", "args": ["video", "mains"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "Demo: play Parnell video", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/demo.py", "args": ["video", "parnell"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"}
+    ]
+}

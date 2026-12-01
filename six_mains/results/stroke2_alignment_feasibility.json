@@ -1,0 +1,109 @@
+{
+ "recording": "six_recording_stepL_L2opt1_fail.npz",
+ "rot_step_deg": 2.0,
+ "0_stroke1_recorded_finger_vs_string_deg": {
+  "first_5": [
+   14.4,
+   14.1,
+   14.0,
+   14.0,
+   13.7
+  ],
+  "max": 14.4,
+  "median": 0.9,
+  "samples": 56,
+  "slip_in_grip_mm": 0.19
+ },
+ "1_start": {
+  "t": 314.167,
+  "grasp_point_mm": [
+   -0.5,
+   186.6,
+   1047.8
+  ],
+  "string_at_grasp_heading_deg": 24.2,
+  "string_at_grasp_rise_deg": 13.4,
+  "pull_line": "heading 0 deg (hole axis), rise 20 deg",
+  "existing_rule_planner": "check: the stroke: left finger hits the racket frame"
+ },
+ "1_candidates": [
+  {
+   "variant": "V0 original: fingers fixed along the pull line",
+   "finger_vs_string_deg": {
+    "0mm": 24.0,
+    "2mm": 20.7,
+    "5mm": 17.1,
+    "10mm": 13.2,
+    "20mm": 9.1,
+    "30mm": 6.9,
+    "50mm": 4.7,
+    "100mm": 2.6,
+    "150mm": 1.8
+   },
+   "finger_vs_string_max_deg": 24.0,
+   "fingers_turn_during_stroke_deg": 0.0,
+   "bend_at_hole_exit_deg": 20.0,
+   "approach_gap_to_moving_loop_range_mm": 44.7,
+   "planner": "accepts approach and 150 mm",
+   "closest_hand_or_finger_to_frame_mm": 4.9,
+   "stroke_gap_to_moving_loop_range_mm": 15.1,
+   "nearest_moving_piece": [
+    "right_finger",
+    620
+   ],
+   "reach_rule_ok": true
+  },
+  {
+   "variant": "V1 string-tracking: fingers follow the hole->hand leg",
+   "finger_vs_string_deg": {
+    "0mm": 0.0,
+    "2mm": 0.0,
+    "5mm": 0.0,
+    "10mm": 0.0,
+    "20mm": 0.0,
+    "30mm": 0.0,
+    "50mm": 0.0,
+    "100mm": 0.0,
+    "150mm": 0.0
+   },
+   "finger_vs_string_max_deg": 0.0,
+   "fingers_turn_during_stroke_deg": 22.3,
+   "bend_at_hole_exit_deg": 20.0,
+   "approach_gap_to_moving_loop_range_mm": 45.0,
+   "planner": "accepts approach and 150 mm",
+   "closest_hand_or_finger_to_frame_mm": 4.8,
+   "stroke_gap_to_moving_loop_range_mm": 15.0,
+   "nearest_moving_piece": [
+    "right_finger",
+    620
+   ],
+   "reach_rule_ok": true
+  },
+  {
+   "variant": "V2 fixed in between: fingers along the leg after 20 mm",
+   "finger_vs_string_deg": {
+    "0mm": 15.0,
+    "2mm": 11.6,
+    "5mm": 8.0,
+    "10mm": 4.2,
+    "20mm": 0.0,
+    "30mm": 2.2,
+    "50mm": 4.4,
+    "100mm": 6.5,
+    "150mm": 7.3
+   },
+   "finger_vs_string_max_deg": 15.0,
+   "fingers_turn_during_stroke_deg": 0.0,
+   "bend_at_hole_exit_deg": 20.0,
+   "approach_gap_to_moving_loop_range_mm": 44.8,
+   "planner": "accepts approach and 150 mm",
+   "closest_hand_or_finger_to_frame_mm": 4.8,
+   "stroke_gap_to_moving_loop_range_mm": 14.9,
+   "nearest_moving_piece": [
+    "right_finger",
+    620
+   ],
+   "reach_rule_ok": true
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "S0_mm": 290.9,
+ "mouth_local": [
+  -5.8,
+  1.4,
+  -3.5
+ ],
+ "cycles": [
+  {
+   "cycle": 1,
+   "grasp_arc_from_mouth_mm": 200,
+   "grasp_local": [
+    57.6,
+    65.9,
+    -22.3
+   ],
+   "approach_local": [
+    0.54,
+    -0.46,
+    0.71
+   ],
+   "waypoints": [
+    [
+     35.0,
+     75.91272331894982,
+     30
+    ],
+    [
+     -3.0,
+     22,
+     16
+    ]
+   ],
+   "fed_mm": 50.6,
+   "S_after_mm": 240.3,
+   "bight_len_mm": 200,
+   "bight_sagitta_mm": 70.1,
+   "min_P1_P2_mm": 50.0,
+   "min_robot_solids_mm": 3.6,
+   "q2_grasp": [
+    0.33038267328840143,
+    0.31379690917913705,
+    -0.058798718952754445,
+    -1.9871266828277727,
+    -1.0796355423733601,
+    1.7628309961943216,
+    1.0346489235593772
+   ],
+   "q2_end": [
+    0.46703143459458196,
+    0.5855229905847389,
+    -0.24567028036373081,
+    -1.709333025210491,
+    -0.9868766453710178,
+    1.8280995466561365,
+    0.972715455435757
+   ],
+   "q2_retreat": [
+    0.4808010848653496,
+    0.5042419834855125,
+    -0.18469385815141473,
+    -1.653701514824612,
+    -0.9752634074602435,
+    1.6910437183542597,
+    0.8988249549500897
+   ],
+   "q1_end": [
+    0.9405962888853734,
+    -0.9265287166033485,
+    -0.928516102277131,
+    -2.6545905631280418,
+    -2.8439707552099818,
+    2.5813151565056467,
+    -0.17395307740730204
+   ],
+   "grip_end_local": [
+    -3.0,
+    22.0,
+    16.0
+   ],
+   "take_up_VW": [
+    -1,
+    0.35
+   ]
+  }
+ ],
+ "rejected": {
+  "c1 sX 200": {
+   "grasp P2 p2_link7 on fc_tray_body": 3,
+   "grasp P2 p2_link4 on tf7000_pad_side_R": 4,
+   "grasp P2 p2_link5 on fc_tray_body": 3,
+   "grasp P2 p2_link5 on tf7000_pad_side_R": 9,
+   "grasp P2 p2_hand on racket_col_ring_0092": 3,
+   "grasp P2 p2_hand on racket_col_ring_0089_bottom": 5,
+   "grasp P2 p2_link5 on tf7000_post_side_R": 4,
+   "grasp P2 p2_link6 on tf7000_hub": 1,
+   "feed [35.0, np.float64(75.91272331894982), 30] P2 p2_hand on tf7000_clampB_jaw0": 1,
+   "feed [35.0, np.float64(65.91272331894982), 30] P2 p2_hand on tf7000_clampB_jaw0": 1,
+   "feed [35.0, np.float64(75.91272331894982), 40] P2 p2_hand on tf7000_clampB_jaw0": 1,
+   "feed [35.0, np.float64(65.91272331894982), 40] P2 p2_hand on tf7000_clampB_jaw0": 1,
+   "feed [35.0, np.float64(75.91272331894982), 25] P2 p2_hand on tf7000_clampB_jaw0": 1,
+   "feed [35.0, np.float64(65.91272331894982), 25] P2 p2_hand on tf7000_clampB_head": 1,
+   "feed [35.0, np.float64(75.91272331894982), 45] P2 p2_hand on tf7000_clampB_jaw0": 1,
+   "feed [35.0, np.float64(65.91272331894982), 45] P2 p2_hand on tf7000_clampB_jaw0": 1
+  },
+  "c2 back 60": {
+   "grasp P2 p2_link5 on tf7000_pad_side_L": 3,
+   "grasp P2 p2_link6 on tf7000_arm_side_L": 1,
+   "grasp P2 p2_link5 on tf7000_bar": 2,
+   "grasp P2 p2_link6 on tf7000_pedestal": 3,
+   "grasp P2 p2_link7 on tf7000_post_head_R": 3,
+   "grasp P2 p2_hand on tf7000_pad_head_R": 5,
+   "grasp P2 p2_link6 on fc_tray_body": 4
+  },
+  "c2 back 75": {
+   "grasp P2 p2_link5 on tf7000_pad_side_L": 4,
+   "grasp P2 p2_hand on tf7000_pad_head_R": 14,
+   "grasp P2 p2_link5 on fc_tray_body": 3
+  },
+  "c2 back 90": {
+   "grasp P2 p2_link5 on racket_col_ring_0162_top": 5,
+   "grasp P2 p2_link7 on racket_col_ring_0139_top": 1,
+   "grasp P2 p2_hand on tf7000_pad_head_R": 11,
+   "grasp P2 p2_link5 on fc_tray_body": 3
+  },
+  "c2 back 50": {
+   "grasp P2 p2_hand on tf7000_post_head_R": 3,
+   "grasp P2 p2_hand on fc_tray_body": 4,
+   "grasp P2 p2_hand on fc_guide_wall0": 2,
+   "grasp Panda 1 - Panda 2 (hand / p2_link6)": 5,
+   "grasp P2 p2_link6 on tf7000_pedestal": 2,
+   "grasp P2 p2_link7 on tf7000_bar": 4,
+   "grasp P2 p2_link5 on tf7000_pad_side_R": 1
+  },
+  "c2 back 105": {
+   "grasp P2 p2_hand on racket_col_ring_0118": 4,
+   "grasp P2 p2_link5 on tf7000_pad_side_L": 1,
+   "grasp P2 p2_hand on tf7000_pad_head_R": 17,
+   "grasp P2 p2_link5 on fc_tray_body": 4,
+   "grasp Panda 1 - Panda 2 (hand / p2_hand)": 2
+  }
+ },
+ "S_end_mm": 240.3,
+ "feasible": false,
+ "after": {
+  "snug_pull_and_wrap2": "place_5H_right.json pair 0: pull path ok (min 42 mm), release 50 mm, wrap 2 37 mm"
+ },
+ "runtime_s": 65.9
+}

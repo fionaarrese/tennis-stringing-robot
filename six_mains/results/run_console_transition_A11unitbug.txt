@@ -1,0 +1,45 @@
+continuing from the saved state after step A10 (t = 218.8 s)
+  FAIL step A11: end A: clamp A closes on M07, release  -> A11: the string slides through clamp A (0.01 mm)
+    [A11] ok=False wall 432.4 s, mem 632 MB, overlap 0.091 mm, monitor {"physics_steps": 14002, "max_finger_string_force_N": [4.2, 218.922], "max_jaw_string_force_N": [5.6, 218.993], "max_arm_joint_speed_rad_s": [0.105, 222.147], "max_solver_iterations": 19}
+        {"step": "A11", "name": "end A: clamp A closes on M07, release", "t_start": 218.76, "ok": false, "detail": "A11: the string slides through clamp A (0.01 mm)", "t_end": 225.76, "robot_contacts_so_far": 0, "wall_seconds": 432.4, "time_step_ms": 0.5, "wall_seconds_step": 432.4, "peak_memory_MB": 632, "every_physics_step": {"physics_steps": 14002, "max_finger_string_force_N": [4.2, 218.922], "max_jaw_string_force_N": [5.6, 218.993], "max_arm_joint_speed_rad_s": [0.105, 222.147], "max_solver_iterations": 19}, "max_string_frame_overlap_mm_in_step": 0.091, "max_string_frame_overlap_mm_so_far": 0.526, "robot_string_touches_so_far": 0}
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 12,
+ "steps_total": 17,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [],
+ "deepest_string_frame_overlap": {
+  "value": -0.0005260256144895692,
+  "where": "carry the tip up and around the frame",
+  "t": 199.095,
+  "pos": [
+   -0.0,
+   0.3062,
+   1.055
+  ],
+  "value_mm": 0.526
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.00023429568607093116,
+  "where": "A2: release outside",
+  "t": 75.155,
+  "part": "tf7000_post_head_R",
+  "value_mm": 0.234
+ },
+ "number_of_grasps": 9,
+ "simulated_seconds": 225.8,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 447 s, peak memory 632 MB

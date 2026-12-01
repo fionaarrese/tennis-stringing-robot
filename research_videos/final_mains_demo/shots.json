@@ -1,0 +1,8 @@
+[["division", "LC", 0.85, "division_clamp_B_closed"],
+ ["sideA_M07", "T06", 0.6, "M07_reserve_transfer"],
+ ["sideA_M06", "G3", 0.85, "M06_threaded"],
+ ["exchange", "X2", 0.6, "clamp_role_exchange"],
+ ["init", "I1", 0.9, "assisted_end_B_init"],
+ ["M09", "S9E", 0.9, "M09_threaded"],
+ ["M10", "T10N", 0.95, "M10_tilted_insertion_diagnostic"],
+ ["M10", "T10A_up9", 0.95, "M10_rising_pull_routing"]]

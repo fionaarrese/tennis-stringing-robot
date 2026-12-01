@@ -1,0 +1,1019 @@
+{
+ "summary": {
+  "four_central_mains_complete": false,
+  "steps_ok": 20,
+  "steps_total": 34,
+  "string_runs_through_the_eight_holes_in_order": false,
+  "robot_contacts_with_racket_machine_tray_or_floor": [],
+  "robot_touches_of_the_string_away_from_its_grip": [
+   {
+    "what": "right_finger touches the string 2090 mm from end B (finger, away from its grip)",
+    "part": "right_finger",
+    "during": "pull across M07",
+    "t": 149.69,
+    "piece": 418
+   }
+  ],
+  "deepest_string_frame_overlap": {
+   "value": -0.001173613975798225,
+   "where": "regrasp inside, beyond clamp B: close",
+   "t": 277.09,
+   "pos": [
+    0.0028,
+    -0.1638,
+    1.0438
+   ],
+   "value_mm": 1.174
+  },
+  "deepest_string_machine_overlap": {
+   "value": -0.0026120557926617824,
+   "where": "regrasp inside, beyond clamp B: close",
+   "t": 276.95,
+   "part": "tf7000_clampB_jaw0",
+   "value_mm": 2.612
+  },
+  "number_of_grasps": 17,
+  "simulated_seconds": 277.2,
+  "string": {
+   "pieces": 480,
+   "length_m": 2.4,
+   "piece_length_mm": 5.0
+  },
+  "setup": {
+   "machine": "TF7000 (stringing_machine/)",
+   "turntable_deg": 270.0,
+   "string_plane_height_m": 1.045,
+   "robot_base": [
+    -0.3,
+    0.1
+   ],
+   "clamps": "A on M07 11 mm inside the throat (end A), later on M10 11 mm inside the throat (end B); B on M09 11 mm inside the head (holds end B), later on M07 60 mm inside the throat (holds end A's side)"
+  }
+ },
+ "steps": [
+  {
+   "step": "B1",
+   "name": "end B: grasp the string outside, 15 mm from end B",
+   "t_start": 1.5,
+   "touched_string_before_closing": false,
+   "finger_force_N": {
+    "left": 39.1,
+    "right": 39.1
+   },
+   "finger_opening_mm": 0.48,
+   "grip_point_from_tip_mm": 14.9,
+   "ok": true,
+   "t_end": 6.7,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 36.9,
+   "max_string_frame_overlap_mm_so_far": -0.0,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "B2",
+   "name": "end B: insert it through M09-head",
+   "t_start": 6.7,
+   "strokes": [
+    {
+     "pad_moved_mm": 31.24,
+     "tip_moved_mm": 31.23,
+     "slip_in_grip_mm": 0.002,
+     "max_bend_deg": 1.51,
+     "string_moved_while_not_held_mm": 0.08,
+     "regrasp_force_N": {
+      "left": 39.1,
+      "right": 39.1
+     }
+    },
+    {
+     "pad_moved_mm": 14.97,
+     "tip_moved_mm": 14.97,
+     "slip_in_grip_mm": 0.001,
+     "max_bend_deg": 1.57,
+     "string_moved_while_not_held_mm": 0.14,
+     "regrasp_force_N": {
+      "left": 39.1,
+      "right": 39.1
+     }
+    },
+    {
+     "pad_moved_mm": 14.97,
+     "tip_moved_mm": 14.97,
+     "slip_in_grip_mm": 0.002,
+     "max_bend_deg": 1.62,
+     "string_moved_while_not_held_mm": -0.09,
+     "regrasp_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     }
+    },
+    {
+     "pad_moved_mm": 14.97,
+     "tip_moved_mm": 14.97,
+     "slip_in_grip_mm": 0.002,
+     "max_bend_deg": 1.67
+    }
+   ],
+   "tip_inside_racket_mm": 42.5,
+   "ok": true,
+   "t_end": 22.59,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 190.2,
+   "max_string_frame_overlap_mm_so_far": 0.041,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "B3",
+   "name": "end B: clamp B closes in M09, release",
+   "t_start": 22.59,
+   "string_tip_moved_after_release_mm": 0.006,
+   "string_in_M09-head_max_offset_mm": 1.261,
+   "clamp_B_squeeze_N": 27.7,
+   "tip_inside_racket_mm": 42.5,
+   "ok": true,
+   "t_end": 27.19,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 31.8,
+   "max_string_frame_overlap_mm_so_far": 0.041,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A1",
+   "name": "end A: grasp the string outside the racket, 15 mm from the tip",
+   "t_start": 27.19,
+   "touched_string_before_closing": false,
+   "finger_force_N": {
+    "left": 39.1,
+    "right": 39.0
+   },
+   "finger_opening_mm": 0.48,
+   "grip_point_from_tip_mm": 14.9,
+   "ok": true,
+   "t_end": 32.39,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 38.4,
+   "max_string_frame_overlap_mm_so_far": 0.041,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A2",
+   "name": "end A: insert the tip through hole M08-head",
+   "t_start": 32.39,
+   "strokes": [
+    {
+     "pad_moved_mm": 32.28,
+     "tip_moved_mm": 32.28,
+     "slip_in_grip_mm": 0.002,
+     "max_bend_deg": 1.75,
+     "string_moved_while_not_held_mm": -0.14,
+     "regrasp_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     }
+    },
+    {
+     "pad_moved_mm": 14.97,
+     "tip_moved_mm": 14.97,
+     "slip_in_grip_mm": 0.002,
+     "max_bend_deg": 1.78,
+     "string_moved_while_not_held_mm": -0.1,
+     "regrasp_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     }
+    },
+    {
+     "pad_moved_mm": 14.97,
+     "tip_moved_mm": 14.97,
+     "slip_in_grip_mm": 0.003,
+     "max_bend_deg": 1.81,
+     "string_moved_while_not_held_mm": -0.11,
+     "regrasp_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     }
+    },
+    {
+     "pad_moved_mm": 14.97,
+     "tip_moved_mm": 14.97,
+     "slip_in_grip_mm": 0.002,
+     "max_bend_deg": 1.83
+    }
+   ],
+   "tip_inside_racket_mm": 42.1,
+   "ok": true,
+   "t_end": 48.41,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 157.9,
+   "max_string_frame_overlap_mm_so_far": 0.041,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A3",
+   "name": "end A: release the string",
+   "t_start": 48.41,
+   "string_tip_moved_after_release_mm": 0.026,
+   "string_in_M08-head_max_offset_mm": 1.662,
+   "ok": true,
+   "t_end": 52.51,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 30.9,
+   "max_string_frame_overlap_mm_so_far": 0.041,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "G",
+   "name": "start guide drops away (both ends are in the head)",
+   "t_start": 52.51,
+   "guide_height_mm": -6.01,
+   "head_link": {
+    "length_mm": 2285.6,
+    "reaches_out_mm": 1006.5,
+    "highest_above_string_plane_mm": 0.0
+   },
+   "ok": true,
+   "t_end": 54.31,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 12.6,
+   "max_string_frame_overlap_mm_so_far": 0.049,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A4",
+   "name": "end A: regrasp the exposed tip inside the racket",
+   "t_start": 54.31,
+   "touched_string_before_closing": false,
+   "finger_force_N": {
+    "left": 35.0,
+    "right": 43.2
+   },
+   "finger_opening_mm": 0.484,
+   "tip_ahead_of_fingers_mm": 40.0,
+   "ok": true,
+   "t_end": 59.52,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 45.2,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A5",
+   "name": "end A: pull the string across the racket (M08)",
+   "t_start": 59.52,
+   "pull_length_mm": 280.7,
+   "regrasps": 0,
+   "lead_start_mm": 39.97,
+   "lead_end_mm": 39.78,
+   "slip_per_100_mm_pulled_mm": 0.071,
+   "regrips_farther_back": 0,
+   "total_slip_in_grip_mm": 0.198,
+   "chunks": [
+    {
+     "slip_mm": 0.189,
+     "pad_moved_mm": 49.9,
+     "lead_after_mm": 39.78,
+     "tip_to_inner_wall_of_M08-throat_mm": 234.02,
+     "finger_force_N": {
+      "left": 39.1,
+      "right": 39.1
+     },
+     "stop_recomputed_lead_mm": 39.78
+    },
+    {
+     "slip_mm": 0.002,
+     "pad_moved_mm": 49.9,
+     "lead_after_mm": 39.78,
+     "tip_to_inner_wall_of_M08-throat_mm": 184.08,
+     "finger_force_N": {
+      "left": 39.1,
+      "right": 39.1
+     },
+     "stop_recomputed_lead_mm": 39.78
+    },
+    {
+     "slip_mm": 0.002,
+     "pad_moved_mm": 49.9,
+     "lead_after_mm": 39.78,
+     "tip_to_inner_wall_of_M08-throat_mm": 134.13,
+     "finger_force_N": {
+      "left": 39.1,
+      "right": 39.1
+     },
+     "stop_recomputed_lead_mm": 39.78
+    },
+    {
+     "slip_mm": 0.002,
+     "pad_moved_mm": 49.9,
+     "lead_after_mm": 39.78,
+     "tip_to_inner_wall_of_M08-throat_mm": 84.19,
+     "finger_force_N": {
+      "left": 39.1,
+      "right": 39.1
+     },
+     "stop_recomputed_lead_mm": 39.78
+    },
+    {
+     "slip_mm": 0.002,
+     "pad_moved_mm": 49.9,
+     "lead_after_mm": 39.78,
+     "tip_to_inner_wall_of_M08-throat_mm": 34.25,
+     "finger_force_N": {
+      "left": 39.1,
+      "right": 39.1
+     },
+     "stop_recomputed_lead_mm": 39.78
+    },
+    {
+     "slip_mm": 0.001,
+     "pad_moved_mm": 31.2,
+     "lead_after_mm": 39.78,
+     "tip_to_inner_wall_of_M08-throat_mm": 3.08,
+     "finger_force_N": {
+      "left": 39.1,
+      "right": 39.1
+     }
+    }
+   ],
+   "string_slid_into_M08_head_mm": -280.8,
+   "max_bend_deg": 1.81,
+   "ok": true,
+   "t_end": 74.76,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 118.2,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A6",
+   "name": "end A: insert the tip through hole M08-throat",
+   "t_start": 74.76,
+   "strokes": [
+    {
+     "pad_moved_mm": 38.85,
+     "tip_moved_mm": 38.84,
+     "slip_in_grip_mm": 0.005,
+     "max_bend_deg": 1.78
+    }
+   ],
+   "tip_out_of_second_hole_mm": 23.6,
+   "ok": true,
+   "t_end": 79.81,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 43.0,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A7",
+   "name": "end A: release and check M08",
+   "t_start": 79.81,
+   "tip_out_of_second_hole_mm": 22.5,
+   "string_in_M08-head_max_offset_mm": 1.746,
+   "string_in_M08-throat_max_offset_mm": 1.89,
+   "ok": true,
+   "t_end": 85.91,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 44.7,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A8",
+   "name": "end A: pull more string out of M08-throat (slack for the loop)",
+   "t_start": 85.91,
+   "touched_string_before_closing": false,
+   "finger_force_N": {
+    "left": 39.1,
+    "right": 39.1
+   },
+   "finger_opening_mm": 0.48,
+   "grip_point_from_tip_mm": 16.5,
+   "pulled_mm": 152.6,
+   "slip_in_grip_mm": 0.056,
+   "string_slid_into_M08_head_mm": -155.2,
+   "string_out_of_M08_throat_mm": 176.3,
+   "max_bend_deg": 3.97,
+   "regrip_point_from_tip_mm": 31.9,
+   "regrip_force_N": {
+    "left": 30.0,
+    "right": 30.0
+   },
+   "ok": true,
+   "t_end": 106.81,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 155.5,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A9",
+   "name": "end A: carry the tip around the frame to M07-throat",
+   "t_start": 106.81,
+   "grip_point_from_tip_mm": 31.8,
+   "aim_offsets_before_correction_mm": [
+    0.32,
+    0.23
+   ],
+   "tip_in_front_of_hole_mm": 6.0,
+   "tip_off_hole_axis_mm": 0.23,
+   "tip_direction_vs_hole_deg": 0.1,
+   "loop": {
+    "loop_length_mm": 177.4,
+    "loop_reaches_out_mm": 75.3,
+    "loop_highest_above_racket_plane_mm": -0.2
+   },
+   "max_bend_deg": 16.93,
+   "string_inside_frame_samples": 0,
+   "ok": true,
+   "t_end": 115.89,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 67.3,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A10",
+   "name": "end A: insert the tip through hole M07-throat",
+   "t_start": 115.89,
+   "strokes": [
+    {
+     "pad_moved_mm": 33.78,
+     "tip_moved_mm": 33.73,
+     "slip_in_grip_mm": 0.042,
+     "max_bend_deg": 18.88,
+     "string_moved_while_not_held_mm": -3.87,
+     "regrasp_force_N": {
+      "left": 39.6,
+      "right": 38.7
+     }
+    },
+    {
+     "pad_moved_mm": 14.94,
+     "tip_moved_mm": 14.73,
+     "slip_in_grip_mm": 0.202,
+     "max_bend_deg": 19.52,
+     "string_moved_while_not_held_mm": -2.1,
+     "regrasp_force_N": {
+      "left": 39.5,
+      "right": 38.6
+     }
+    },
+    {
+     "pad_moved_mm": 14.93,
+     "tip_moved_mm": 14.9,
+     "slip_in_grip_mm": 0.028,
+     "max_bend_deg": 20.28
+    }
+   ],
+   "tip_inside_racket_mm": 39.2,
+   "loop": {
+    "loop_length_mm": 146.9,
+    "loop_reaches_out_mm": 62.2,
+    "loop_highest_above_racket_plane_mm": 0.3
+   },
+   "ok": true,
+   "t_end": 130.16,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 145.2,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A11",
+   "name": "end A: release the string (does it stay?)",
+   "t_start": 130.16,
+   "tip_moved_back_while_released_mm": 0.03,
+   "clamp_squeeze_N": 27.8,
+   "clamp": "TF7000 clamp A",
+   "tip_inside_racket_mm": 39.3,
+   "string_in_M07_throat_max_offset_mm": 1.863,
+   "loop": {
+    "loop_length_mm": 161.1,
+    "loop_reaches_out_mm": 67.2,
+    "loop_highest_above_racket_plane_mm": 7.2
+   },
+   "release": "fingers opened wide before lifting",
+   "ok": true,
+   "t_end": 137.15,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 67.8,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A12",
+   "name": "end A: regrasp the tip inside the racket (beyond the clamp)",
+   "t_start": 137.15,
+   "touched_string_before_closing": false,
+   "finger_force_N": {
+    "left": 30.0,
+    "right": 30.0
+   },
+   "finger_opening_mm": 0.624,
+   "tip_ahead_of_fingers_mm": 20.0,
+   "ok": true,
+   "t_end": 142.85,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 49.7,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 0
+  },
+  {
+   "step": "A13",
+   "name": "end A: pull the string across the racket (M07)",
+   "t_start": 142.85,
+   "grip_force_N": 30.0,
+   "pull_speed_mm_s": 5.0,
+   "chunks": [
+    {
+     "slip_mm": 0.28,
+     "pad_moved_mm": 50.0,
+     "lead_after_mm": 19.75,
+     "tip_to_inner_wall_of_M07-head_mm": 236.03,
+     "finger_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     },
+     "stop_recomputed_lead_mm": 19.75
+    },
+    {
+     "slip_mm": 0.491,
+     "pad_moved_mm": 50.0,
+     "lead_after_mm": 19.26,
+     "tip_to_inner_wall_of_M07-head_mm": 186.51,
+     "finger_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     },
+     "stop_recomputed_lead_mm": 19.26
+    },
+    {
+     "slip_mm": 0.505,
+     "pad_moved_mm": 50.0,
+     "lead_after_mm": 18.75,
+     "tip_to_inner_wall_of_M07-head_mm": 137.0,
+     "finger_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     },
+     "stop_recomputed_lead_mm": 18.75
+    },
+    {
+     "slip_mm": 0.513,
+     "pad_moved_mm": 50.0,
+     "lead_after_mm": 18.24,
+     "tip_to_inner_wall_of_M07-head_mm": 87.51,
+     "finger_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     },
+     "stop_recomputed_lead_mm": 18.24
+    },
+    {
+     "slip_mm": 0.519,
+     "pad_moved_mm": 50.0,
+     "lead_after_mm": 17.72,
+     "tip_to_inner_wall_of_M07-head_mm": 38.02,
+     "finger_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     },
+     "stop_recomputed_lead_mm": 17.72
+    },
+    {
+     "slip_mm": 0.342,
+     "pad_moved_mm": 34.8,
+     "lead_after_mm": 17.38,
+     "tip_to_inner_wall_of_M07-head_mm": 3.55,
+     "finger_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     }
+    }
+   ],
+   "pull_length_mm": 282.2,
+   "regrasps": 0,
+   "lead_start_mm": 20.03,
+   "lead_end_mm": 17.38,
+   "slip_per_100_mm_pulled_mm": 0.93,
+   "regrips_farther_back": 0,
+   "total_slip_in_grip_mm": 2.65,
+   "string_slid_into_M08_head_mm": -239.9,
+   "max_bend_deg": 20.91,
+   "grip_during_pull": {
+    "n": 5817,
+    "max_squeeze_N": 488.25,
+    "min_squeeze_N": 0.0,
+    "max_pull_N": 1.915,
+    "max_finger_string_overlap_mm": 0.481,
+    "pull_spikes_over_4N": 0,
+    "ms_with_string_frame_overlap_over_0.625mm": 0
+   },
+   "loop": {
+    "loop_length_mm": 126.0,
+    "loop_reaches_out_mm": 50.1,
+    "loop_highest_above_racket_plane_mm": 5.3
+   },
+   "string_inside_frame_samples": 0,
+   "ok": true,
+   "t_end": 201.02,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 511.2,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 1
+  },
+  {
+   "step": "A14",
+   "name": "end A: insert the tip through hole M07-head",
+   "t_start": 201.02,
+   "aim_offsets_before_correction_mm": [
+    3.18,
+    0.0
+   ],
+   "tip_direction_vs_hole_deg": 4.5,
+   "pushes": [
+    {
+     "buckling_stopped": false,
+     "pad_moved_mm": 16.71,
+     "tip_moved_mm": 16.45,
+     "slip_in_grip_mm": 0.264,
+     "tip_out_of_hole_mm": -0.7,
+     "string_in_hole_max_offset_mm": 0.951,
+     "max_bend_deg": 19.24
+    },
+    {
+     "buckling_stopped": false,
+     "pad_moved_mm": 21.9,
+     "tip_moved_mm": 21.44,
+     "slip_in_grip_mm": 0.431,
+     "tip_out_of_hole_mm": 16.7,
+     "string_in_hole_max_offset_mm": 1.359,
+     "max_bend_deg": 17.64
+    }
+   ],
+   "regrasps": [
+    {
+     "string_moved_while_not_held_mm": -3.88,
+     "push_still_needed_mm": 22.3,
+     "grip_point_from_tip_mm": 34.8,
+     "finger_force_N": {
+      "left": 30.0,
+      "right": 30.0
+     },
+     "grip_off_hole_axis_before_mm": 4.11
+    }
+   ],
+   "tip_out_of_second_hole_mm": 16.7,
+   "number_of_pushes": 2,
+   "number_of_regrasps": 1,
+   "ok": true,
+   "t_end": 225.43,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 193.5,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 1
+  },
+  {
+   "step": "A15",
+   "name": "end A: take the slack out of the loop around the frame",
+   "t_start": 225.43,
+   "loop_before": {
+    "loop_length_mm": 154.0,
+    "loop_reaches_out_mm": 62.1,
+    "loop_highest_above_racket_plane_mm": 10.0
+   },
+   "tip_out_of_M07_head_after_release_mm": 16.0,
+   "grip_force_N": {
+    "left": 40.1,
+    "right": 38.5
+   },
+   "stopped_because": "pull force reached 1.0 N",
+   "pull_log": [
+    {
+     "pulled_mm": 0.0,
+     "pull_force_N": 0.03,
+     "loop_length_mm": 154.0,
+     "loop_reaches_out_mm": 62.1
+    },
+    {
+     "pulled_mm": 9.9,
+     "pull_force_N": 0.49,
+     "loop_length_mm": 145.4,
+     "loop_reaches_out_mm": 59.4
+    },
+    {
+     "pulled_mm": 19.9,
+     "pull_force_N": 0.45,
+     "loop_length_mm": 135.8,
+     "loop_reaches_out_mm": 56.2
+    },
+    {
+     "pulled_mm": 29.8,
+     "pull_force_N": 0.51,
+     "loop_length_mm": 125.8,
+     "loop_reaches_out_mm": 52.5
+    },
+    {
+     "pulled_mm": 39.7,
+     "pull_force_N": 0.5,
+     "loop_length_mm": 116.1,
+     "loop_reaches_out_mm": 48.6
+    },
+    {
+     "pulled_mm": 49.6,
+     "pull_force_N": 0.64,
+     "loop_length_mm": 106.4,
+     "loop_reaches_out_mm": 44.3
+    },
+    {
+     "pulled_mm": 59.5,
+     "pull_force_N": 0.89,
+     "loop_length_mm": 96.6,
+     "loop_reaches_out_mm": 39.9
+    },
+    {
+     "pulled_mm": 69.3,
+     "pull_force_N": 2.49,
+     "loop_length_mm": 87.1,
+     "loop_reaches_out_mm": 35.5
+    },
+    {
+     "pulled_mm": 49.6,
+     "pull_force_N": 0.64,
+     "loop_length_mm": 106.4,
+     "loop_reaches_out_mm": 44.3
+    },
+    {
+     "pulled_mm": 59.5,
+     "pull_force_N": 0.89,
+     "loop_length_mm": 96.6,
+     "loop_reaches_out_mm": 39.9
+    },
+    {
+     "pulled_mm": 69.3,
+     "pull_force_N": 2.49,
+     "loop_length_mm": 87.1,
+     "loop_reaches_out_mm": 35.5
+    }
+   ],
+   "grip_during_pull": {
+    "n": 1530,
+    "max_squeeze_N": 40.096,
+    "min_squeeze_N": 29.008,
+    "max_pull_N": 5.879,
+    "max_finger_string_overlap_mm": 0.169,
+    "pull_spikes_over_4N": 2,
+    "ms_with_string_frame_overlap_over_0.625mm": 0
+   },
+   "string_drawn_through_M08_throat_toward_the_head_mm": 66.9,
+   "slip_in_grip_mm": 0.13,
+   "loop_snug_held": {
+    "loop_length_mm": 87.1,
+    "loop_reaches_out_mm": 35.5,
+    "loop_highest_above_racket_plane_mm": 5.0
+   },
+   "after_release": {
+    "loop": {
+     "loop_length_mm": 87.1,
+     "loop_reaches_out_mm": 35.5,
+     "loop_highest_above_racket_plane_mm": 5.0
+    },
+    "loop_grew_back_mm": 0.0
+   },
+   "tip_out_of_M07_head_mm": 16.3,
+   "ok": true,
+   "t_end": 264.78,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 372.7,
+   "max_string_frame_overlap_mm_in_step": 0.478,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 1
+  },
+  {
+   "step": "A16",
+   "name": "end A: release and check both mains",
+   "t_start": 264.78,
+   "tip_out_of_M07_head_mm": 16.3,
+   "max_offset_from_hole_axis_mm": {
+    "M07-head": 1.409,
+    "M07-throat": 2.028,
+    "M08-throat": 1.836,
+    "M08-head": 1.506
+   },
+   "hole_positions_along_string_from_end_A_mm": {
+    "M07-head": 23.1,
+    "M07-throat": 361.8,
+    "M08-throat": 460.5,
+    "M08-head": 801.2
+   },
+   "loop": {
+    "loop_length_mm": 87.1,
+    "loop_reaches_out_mm": 35.5,
+    "loop_highest_above_racket_plane_mm": 5.0
+   },
+   "string_inside_frame_samples": 0,
+   "max_bend_deg": 29.14,
+   "clamp_closed": true,
+   "clamp_squeeze_N": 27.0,
+   "clamp": "TF7000 clamp A",
+   "turntable_angle_deg": 270.0,
+   "lift": "straight, 80 mm",
+   "ok": true,
+   "t_end": 271.38,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 66.1,
+   "max_string_frame_overlap_mm_in_step": 0.175,
+   "max_string_frame_overlap_mm_so_far": 0.501,
+   "robot_string_touches_so_far": 1
+  },
+  {
+   "step": "B4",
+   "name": "end B: regrasp inside, beyond clamp B (clamp B opens)",
+   "t_start": 271.38,
+   "ok": false,
+   "detail": "regrasp inside, beyond clamp B: close: the fingers did not grip the string (finger forces {'left': 0.0, 'right': np.float64(227429.93490128103)})",
+   "t_end": 277.16,
+   "robot_contacts_so_far": 0,
+   "wall_seconds": 57.4,
+   "max_string_frame_overlap_mm_in_step": 1.174,
+   "max_string_frame_overlap_mm_so_far": 1.174,
+   "robot_string_touches_so_far": 1
+  }
+ ],
+ "events": [
+  {
+   "t": 1.5,
+   "event": "STEP B1: end B: grasp the string outside, 15 mm from end B"
+  },
+  {
+   "t": 6.7,
+   "event": "STEP B2: end B: insert it through M09-head"
+  },
+  {
+   "t": 6.7,
+   "event": "insert into M09-head: push 1"
+  },
+  {
+   "t": 12.66,
+   "event": "insert into M09-head: push 2"
+  },
+  {
+   "t": 16.59,
+   "event": "insert into M09-head: push 3"
+  },
+  {
+   "t": 20.51,
+   "event": "insert into M09-head: push 4"
+  },
+  {
+   "t": 22.59,
+   "event": "STEP B3: end B: clamp B closes in M09, release"
+  },
+  {
+   "t": 27.19,
+   "event": "STEP A1: end A: grasp the string outside the racket, 15 mm from the tip"
+  },
+  {
+   "t": 32.39,
+   "event": "STEP A2: end A: insert the tip through hole M08-head"
+  },
+  {
+   "t": 32.39,
+   "event": "insert into M08-head: push 1"
+  },
+  {
+   "t": 38.48,
+   "event": "insert into M08-head: push 2"
+  },
+  {
+   "t": 42.41,
+   "event": "insert into M08-head: push 3"
+  },
+  {
+   "t": 46.33,
+   "event": "insert into M08-head: push 4"
+  },
+  {
+   "t": 48.41,
+   "event": "STEP A3: end A: release the string"
+  },
+  {
+   "t": 52.51,
+   "event": "STEP G: start guide drops away (both ends are in the head)"
+  },
+  {
+   "t": 52.51,
+   "event": "start guide drops into the tray"
+  },
+  {
+   "t": 54.31,
+   "event": "STEP A4: end A: regrasp the exposed tip inside the racket"
+  },
+  {
+   "t": 59.52,
+   "event": "STEP A5: end A: pull the string across the racket (M08)"
+  },
+  {
+   "t": 74.76,
+   "event": "STEP A6: end A: insert the tip through hole M08-throat"
+  },
+  {
+   "t": 74.76,
+   "event": "insert into M08-throat: push 1"
+  },
+  {
+   "t": 79.81,
+   "event": "STEP A7: end A: release and check M08"
+  },
+  {
+   "t": 85.91,
+   "event": "STEP A8: end A: pull more string out of M08-throat (slack for the loop)"
+  },
+  {
+   "t": 91.11,
+   "event": "pull string out of M08-throat"
+  },
+  {
+   "t": 106.81,
+   "event": "STEP A9: end A: carry the tip around the frame to M07-throat"
+  },
+  {
+   "t": 106.81,
+   "event": "carry the tip around the frame"
+  },
+  {
+   "t": 115.89,
+   "event": "STEP A10: end A: insert the tip through hole M07-throat"
+  },
+  {
+   "t": 115.89,
+   "event": "insert into M07-throat: push 1"
+  },
+  {
+   "t": 123.17,
+   "event": "insert into M07-throat: push 2"
+  },
+  {
+   "t": 128.09,
+   "event": "insert into M07-throat: push 3"
+  },
+  {
+   "t": 130.16,
+   "event": "STEP A11: end A: release the string (does it stay?)"
+  },
+  {
+   "t": 137.15,
+   "event": "STEP A12: end A: regrasp the tip inside the racket (beyond the clamp)"
+  },
+  {
+   "t": 142.85,
+   "event": "STEP A13: end A: pull the string across the racket (M07)"
+  },
+  {
+   "t": 201.02,
+   "event": "STEP A14: end A: insert the tip through hole M07-head"
+  },
+  {
+   "t": 201.82,
+   "event": "insert into M07-head: push 1"
+  },
+  {
+   "t": 217.12,
+   "event": "insert into M07-head: push 2"
+  },
+  {
+   "t": 225.43,
+   "event": "STEP A15: end A: take the slack out of the loop around the frame"
+  },
+  {
+   "t": 264.78,
+   "event": "STEP A16: end A: release and check both mains"
+  },
+  {
+   "t": 271.38,
+   "event": "STEP B4: end B: regrasp inside, beyond clamp B (clamp B opens)"
+  }
+ ],
+ "notes": {
+  "start_state": {
+   "ends_free_for_s": 5.0,
+   "end_A_moved_mm": 0.987,
+   "end_B_moved_mm": 1.141,
+   "largest_string_point_motion_mm": 1.141,
+   "loop_extent_m": {
+    "x": [
+     -0.246,
+     0.245
+    ],
+    "y": [
+     -1.205,
+     -0.197
+    ],
+    "z": [
+     1.0444,
+     1.0449
+    ]
+   }
+  }
+ }
+}

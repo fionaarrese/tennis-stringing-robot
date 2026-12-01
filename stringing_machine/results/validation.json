@@ -1,0 +1,247 @@
+{
+ "robot_base": [
+  0.3,
+  -0.1
+ ],
+ "rel_height": 0.55,
+ "string_plane_height_m": 1.045,
+ "robot_base_height_m": 0.495,
+ "mount": {
+  "racket_parent_body": "tf7000_cradle",
+  "racket_joints": 0,
+  "racket_mass_kg": 0.305,
+  "holes_in_racket": 70,
+  "string_plane_height_m": 1.045,
+  "support_gap_to_frame_mm": {
+   "tf7000_pad_head_R": 0.11,
+   "tf7000_lip_head_R": 0.1,
+   "tf7000_pad_head_L": 0.11,
+   "tf7000_lip_head_L": 0.1,
+   "tf7000_pad_side_R": 0.1,
+   "tf7000_lip_side_R": 0.1,
+   "tf7000_pad_side_L": 0.1,
+   "tf7000_lip_side_L": 0.1,
+   "tf7000_pad_throat_R": -0.0,
+   "tf7000_lip_throat_R": 0.1,
+   "tf7000_pad_throat_L": -0.0,
+   "tf7000_lip_throat_L": 0.1
+  },
+  "max_pad_overlap_mm": 0.0,
+  "contacts_at_rest": [],
+  "ok": true
+ },
+ "paths": {
+  "corridor_radius_note": "string radius 0.625 mm + margin (1 mm outside approach, 0.5 mm across the bed, 0 in the bores and outside loops); clamps in their default spots (M07 throat, M08 head)",
+  "categories": {
+   "hole bore": {
+    "n": 70,
+    "blocked": 0,
+    "min_clearance_mm": 3.7
+   },
+   "approach outside the hole (60 mm)": {
+    "n": 70,
+    "blocked": 0,
+    "min_clearance_mm": 2.87
+   },
+   "main across the bed": {
+    "n": 16,
+    "blocked": 0,
+    "min_clearance_mm": 1.0
+   },
+   "cross across the bed": {
+    "n": 19,
+    "blocked": 0,
+    "min_clearance_mm": 9.39
+   },
+   "loop outside the frame (neighbour holes)": {
+    "n": 70,
+    "blocked": 0,
+    "min_clearance_mm": 3.87
+   }
+  },
+  "blocked": [],
+  "closest": [
+   {
+    "clearance_mm": 1.0,
+    "category": "main across the bed",
+    "path": "M07",
+    "machine_part": "tf7000_clampA_jaw0"
+   },
+   {
+    "clearance_mm": 1.0,
+    "category": "main across the bed",
+    "path": "M08",
+    "machine_part": "tf7000_clampB_jaw1"
+   },
+   {
+    "clearance_mm": 2.84,
+    "category": "main across the bed",
+    "path": "M06",
+    "machine_part": "tf7000_clampA_jaw0"
+   },
+   {
+    "clearance_mm": 2.87,
+    "category": "approach outside the hole (60 mm)",
+    "path": "M09-head",
+    "machine_part": "tf7000_post_head_L"
+   },
+   {
+    "clearance_mm": 2.87,
+    "category": "approach outside the hole (60 mm)",
+    "path": "M10-head",
+    "machine_part": "tf7000_post_head_L"
+   },
+   {
+    "clearance_mm": 2.87,
+    "category": "approach outside the hole (60 mm)",
+    "path": "C11-y",
+    "machine_part": "tf7000_post_side_R"
+   },
+   {
+    "clearance_mm": 2.87,
+    "category": "approach outside the hole (60 mm)",
+    "path": "C10-y",
+    "machine_part": "tf7000_post_side_R"
+   },
+   {
+    "clearance_mm": 2.87,
+    "category": "approach outside the hole (60 mm)",
+    "path": "M07-head",
+    "machine_part": "tf7000_post_head_R"
+   }
+  ],
+  "ok": true
+ },
+ "turntable": {
+  "phases": [
+   {
+    "phase": "hold, locked at 90 deg",
+    "end_angle_deg": 90.0,
+    "t_end": 0.5
+   },
+   {
+    "phase": "unlock",
+    "end_angle_deg": 90.0,
+    "t_end": 0.5
+   },
+   {
+    "phase": "turn 90 -> 270 deg",
+    "end_angle_deg": 270.001,
+    "t_end": 4.5
+   },
+   {
+    "phase": "settle",
+    "end_angle_deg": 270.0,
+    "t_end": 5.0
+   },
+   {
+    "phase": "lock at 270 deg",
+    "end_angle_deg": 270.0,
+    "t_end": 5.0
+   },
+   {
+    "phase": "push 5 N m on the locked cradle",
+    "end_angle_deg": 270.004,
+    "t_end": 6.0
+   },
+   {
+    "phase": "release push",
+    "end_angle_deg": 270.0,
+    "t_end": 6.5
+   },
+   {
+    "phase": "unlock",
+    "end_angle_deg": 270.0,
+    "t_end": 6.5
+   },
+   {
+    "phase": "turn 270 -> 450 deg (full turn done)",
+    "end_angle_deg": 450.001,
+    "t_end": 10.5
+   },
+   {
+    "phase": "turn 450 -> 495 deg (= 135 deg)",
+    "end_angle_deg": 495.003,
+    "t_end": 12.0
+   },
+   {
+    "phase": "settle",
+    "end_angle_deg": 495.0,
+    "t_end": 12.5
+   },
+   {
+    "phase": "lock at 135 deg",
+    "end_angle_deg": 495.0,
+    "t_end": 12.5
+   },
+   {
+    "phase": "hold locked",
+    "end_angle_deg": 495.0,
+    "t_end": 13.0
+   }
+  ],
+  "turned_total_deg": 405.0,
+  "peak_speed_deg_s": 84.4,
+  "max_tracking_error_deg": 0.084,
+  "max_angular_acceleration_deg_s2": 115.7,
+  "lock_angle_error_at_135_deg": 0.0,
+  "locked_deflection_under_5Nm_deg": 0.0041,
+  "racket_and_clamps_moved_on_cradle_mm": 0.0009,
+  "stationary_parts_moved_mm": 0.0,
+  "contacts_turning_vs_other_parts": [],
+  "ok": true
+ },
+ "robot_during_rotation": {
+  "park_pose_rad": [
+   0.0,
+   -1.491,
+   0.0,
+   -1.982,
+   0.0,
+   1.15,
+   0.785
+  ],
+  "exact_sweep_every_1_deg": {
+   "min_clearance_mm": 30.7,
+   "at_angle_deg": 153.0,
+   "closest_pair": [
+    "tf7000_bar",
+    "link2"
+   ]
+  },
+  "robot_contacts_in_physics_run": [],
+  "ok": true
+ },
+ "clamps_tensioner": {
+  "clampA": {
+   "moved_to": "C10-y cross spot (swivel 90 deg) and back to the M07-throat spot",
+   "frame_contacts_while_moving": [],
+   "jaw_center_off_cross_line_mm": 0.0,
+   "jaw_center_off_M07_line_mm": 0.0,
+   "jaw_gap_open_closed_mm": [
+    8.25,
+    2.58
+   ]
+  },
+  "clampB_locked_30N_displacement_mm": 0.1003,
+  "tensioner": {
+   "stroke_reached_mm": 80.0,
+   "stroke_design_mm": 80.0,
+   "gripper_center_world_m": [
+    0.0,
+    0.538,
+    1.045
+   ],
+   "gripper_height_minus_string_plane_mm": 0.0,
+   "gripper_distance_from_turntable_axis_mm": 538.0,
+   "handle_end_sweep_radius_mm": 509.3,
+   "largest_string_angle_to_gripper_deg": {
+    "90_deg": 14.1,
+    "270_deg": 13.1
+   },
+   "note": "angle between the machine axis and a straight line from a main's outer hole end to the gripper"
+  },
+  "ok": true
+ },
+ "all_ok": true
+}

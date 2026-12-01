@@ -1,0 +1,453 @@
+[
+ {
+  "base": [
+   0.35,
+   0.3
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": -154.3,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 10,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   -0.24,
+   -0.34,
+   -0.91
+  ],
+  "P1_recv_approach_local": [
+   -0.83,
+   0.0,
+   -0.56
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   -0.2879,
+   0.6886,
+   -0.0998,
+   -1.5086,
+   0.9808,
+   0.8588,
+   1.477
+  ],
+  "q2_push_end": [
+   -0.284,
+   0.8141,
+   -0.0947,
+   -1.4835,
+   0.9333,
+   0.9235,
+   1.379
+  ],
+  "q2_retreat": [
+   -0.3907,
+   0.9283,
+   -0.0413,
+   -1.2305,
+   0.9398,
+   0.8196,
+   1.4958
+  ],
+  "q1_grasp": [
+   0.7207,
+   -1.2662,
+   0.6043,
+   -2.9302,
+   -0.9586,
+   1.3153,
+   -0.6522
+  ],
+  "q1_approach": [
+   0.7416,
+   -0.9689,
+   0.8014,
+   -2.6823,
+   -0.7767,
+   1.0948,
+   -0.4964
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    11.2,
+    [
+     "hand",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g20"
+    ]
+   ],
+   "panda1_panda2": [
+    4.0,
+    [
+     "link6",
+     "p2_link6"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.3,
+   0.45
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": -138.2,
+  "pedestal_clear_mm": 30.0,
+  "ok": false,
+  "fail": [
+   [
+    "S end P2 p2_link6 on tf7000_pad_throat_R",
+    10
+   ],
+   [
+    "S end Panda 1 - Panda 2 (link6 / p2_link6)",
+    10
+   ],
+   [
+    "S end P2 p2_link6 on racket_col_ring_0170_top",
+    5
+   ],
+   [
+    "S end P2 p2_link6 on racket_col_ring_0185_top",
+    5
+   ],
+   [
+    "S end P2 p2_link6 on racket_col_ring_0199_top",
+    5
+   ]
+  ]
+ },
+ {
+  "base": [
+   0.35,
+   0.1
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": -176.9,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 10,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   -0.24,
+   -0.34,
+   -0.91
+  ],
+  "P1_recv_approach_local": [
+   -0.83,
+   0.0,
+   -0.56
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   -0.068,
+   0.7635,
+   -0.277,
+   -1.3715,
+   0.7178,
+   0.5919,
+   1.2077
+  ],
+  "q2_push_end": [
+   -0.0788,
+   0.8781,
+   -0.2489,
+   -1.363,
+   0.6712,
+   0.6879,
+   1.1279
+  ],
+  "q2_retreat": [
+   -0.2275,
+   1.0515,
+   -0.1396,
+   -0.9879,
+   0.7365,
+   0.5419,
+   1.3168
+  ],
+  "q1_grasp": [
+   0.7207,
+   -1.2662,
+   0.6043,
+   -2.9302,
+   -0.9586,
+   1.3153,
+   -0.6522
+  ],
+  "q1_approach": [
+   0.7416,
+   -0.9689,
+   0.8014,
+   -2.6823,
+   -0.7767,
+   1.0948,
+   -0.4964
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    11.2,
+    [
+     "hand",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "robot_anchor": [
+    26.9,
+    [
+     "p2_L_pad_10",
+     "anchor_g20"
+    ]
+   ],
+   "panda1_panda2": [
+    5.2,
+    [
+     "link6",
+     "p2_link6"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.45,
+   0.2
+  ],
+  "base_z_m": 0.85,
+  "yaw_deg": -167.6,
+  "pedestal_clear_mm": 30.0,
+  "ok": false,
+  "fail": [
+   [
+    "S end Panda 1 - Panda 2 (link6 / p2_link6)",
+    15
+   ],
+   [
+    "S end P2 p2_link6 on racket_col_ring_0170_top",
+    5
+   ],
+   [
+    "S end P2 p2_link6 on tf7000_pad_throat_R",
+    5
+   ],
+   [
+    "S end P2 p2_link4 on tf7000_pad_side_L",
+    5
+   ],
+   [
+    "S end P2 p2_link7 on racket_col_throat_0281",
+    5
+   ]
+  ]
+ },
+ {
+  "base": [
+   0.35,
+   0.3
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": -154.3,
+  "pedestal_clear_mm": 30.0,
+  "ok": false,
+  "fail": [
+   [
+    "S end Panda 1 - Panda 2 (link6 / p2_link6)",
+    15
+   ],
+   [
+    "S end P2 p2_link6 on racket_col_ring_0170_top",
+    5
+   ],
+   [
+    "S end P2 p2_link6 on racket_col_ring_0185_top",
+    5
+   ],
+   [
+    "S end P2 p2_link6 on tf7000_post_throat_L",
+    5
+   ],
+   [
+    "S end P2 p2_link4 on tf7000_housing",
+    5
+   ]
+  ]
+ },
+ {
+  "base": [
+   0.3,
+   0.45
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": -138.2,
+  "pedestal_clear_mm": 30.0,
+  "ok": false,
+  "fail": [
+   [
+    "S end Panda 1 - Panda 2 (link6 / p2_link6)",
+    20
+   ],
+   [
+    "S end P2 p2_link6 on racket_col_ring_0170_top",
+    5
+   ],
+   [
+    "S end P2 p2_link6 on racket_col_ring_0185_top",
+    5
+   ],
+   [
+    "S end P2 p2_link6 on racket_col_ring_0199_top",
+    5
+   ],
+   [
+    "S end P2 p2_link3 on tf7000_housing",
+    5
+   ]
+  ]
+ },
+ {
+  "base": [
+   0.35,
+   0.1
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": -176.9,
+  "pedestal_clear_mm": 30.0,
+  "ok": true,
+  "depth_mm": 60,
+  "lead_mm": 90,
+  "behind_mm": 10,
+  "pusher": 2,
+  "receiver": 1,
+  "P2_push_approach_local": [
+   -0.24,
+   -0.34,
+   -0.91
+  ],
+  "P1_recv_approach_local": [
+   -0.83,
+   0.0,
+   -0.56
+  ],
+  "pull_to_VW": [
+   -141,
+   141
+  ],
+  "q2_start": [
+   -0.1452,
+   0.6053,
+   -0.2201,
+   -1.2732,
+   0.9276,
+   0.409,
+   1.5398
+  ],
+  "q2_push_end": [
+   -0.082,
+   0.6731,
+   -0.2793,
+   -1.3386,
+   0.7978,
+   0.4929,
+   1.3361
+  ],
+  "q2_retreat": [
+   -0.3026,
+   0.8769,
+   -0.0517,
+   -0.9531,
+   0.9343,
+   0.3989,
+   1.6383
+  ],
+  "q1_grasp": [
+   0.7207,
+   -1.2662,
+   0.6043,
+   -2.9302,
+   -0.9586,
+   1.3153,
+   -0.6522
+  ],
+  "q1_approach": [
+   0.7416,
+   -0.9689,
+   0.8014,
+   -2.6823,
+   -0.7767,
+   1.0948,
+   -0.4964
+  ],
+  "handoff_clearance_mm": {
+   "robot_frame_machine": [
+    11.2,
+    [
+     "hand",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "robot_anchor": [
+    26.8,
+    [
+     "p2_L_pad_10",
+     "anchor_g20"
+    ]
+   ],
+   "panda1_panda2": [
+    4.5,
+    [
+     "link6",
+     "p2_link6"
+    ]
+   ]
+  }
+ },
+ {
+  "base": [
+   0.45,
+   0.2
+  ],
+  "base_z_m": 0.7,
+  "yaw_deg": -167.6,
+  "pedestal_clear_mm": 30.0,
+  "ok": false,
+  "fail": [
+   [
+    "S end Panda 1 - Panda 2 (link6 / p2_link6)",
+    15
+   ],
+   [
+    "S end P2 p2_link6 on racket_col_ring_0170_top",
+    5
+   ],
+   [
+    "S end P2 p2_link5 on tf7000_bar",
+    5
+   ],
+   [
+    "S end P2 p2_link5 on tf7000_post_throat_L",
+    5
+   ],
+   [
+    "S end P2 p2_link7 on racket_col_throat_0281",
+    5
+   ]
+  ]
+ }
+]

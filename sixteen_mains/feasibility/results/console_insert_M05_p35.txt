@@ -1,0 +1,564 @@
+  ok   step T1: hold the end in front of the hole (angled)
+        {"step": "T1", "name": "hold the end in front of the hole (angled)", "t_start": 0.0, "touched_string_before_closing": false, "finger_force_N": {"left": 30.0, "right": 30.0}, "finger_opening_mm": 0.624, "start_finger_opening_mm": 0.82, "tip_in_front_of_hole_mm": -0.2, "tip_off_hole_axis_mm": 16.28, "ok": true, "t_end": 2.3, "robot_contacts_so_far": 0, "wall_seconds": 22.8, "max_string_frame_overlap_mm_in_step": -0.0}
+  FAIL step T2: push it into the hole (short strokes)  -> insert into M05-throat: push 1: string-frame overlap 1.05 mm
+        {"step": "T2", "name": "push it into the hole (short strokes)", "t_start": 2.3, "ok": false, "detail": "insert into M05-throat: push 1: string-frame overlap 1.05 mm", "t_end": 4.38, "robot_contacts_so_far": 40, "wall_seconds": 1.9, "max_string_frame_overlap_mm_in_step": 1.049}
+{
+ "test": "insert at M05-throat, angled",
+ "all_steps_ok": false,
+ "simulated_s": 4.4,
+ "wall_s": 24.8,
+ "wall_s_per_simulated_s": 5.7,
+ "string_m": 0.325,
+ "deepest_string_frame_overlap_mm": 1.049,
+ "deepest_overlap_where": {
+  "value": -0.0010491726449567273,
+  "where": "insert into M05-throat: push 1",
+  "t": 3.83,
+  "pos": [
+   -0.0456,
+   0.1572,
+   1.0548
+  ]
+ },
+ "robot_contacts_with_racket_machine_tray_or_floor": [
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.109
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.11
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.11
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.111
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.111
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.112
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.112
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.113
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.113
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.114
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.114
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.115
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.115
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.116
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.116
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.117
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.117
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.118
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.118
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.119
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.119
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.12
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.12
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.121
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.121
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.122
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.122
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.123
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.123
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.124
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.124
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.125
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.125
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.126
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.126
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.127
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.127
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.128
+  },
+  {
+   "what": "right_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.128
+  },
+  {
+   "what": "left_finger touches the racket",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.129
+  }
+ ],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.14,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.14,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.15,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.15,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.16,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.16,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.17,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.17,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.18,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.18,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.19,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.19,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.2,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.2,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.21,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.21,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.22,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.22,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.23,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.23,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.24,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.24,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.25,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.25,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.26,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.26,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.27,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.27,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.28,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.28,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.29,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.29,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.3,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.3,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.31,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.31,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.32,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.32,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.33,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.33,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.34,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.34,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.35,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.35,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.36,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.36,
+   "piece": 63
+  },
+  {
+   "what": "left_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.37,
+   "piece": 63
+  },
+  {
+   "what": "right_finger touches the string 315 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "insert into M05-throat: push 1",
+   "t": 4.37,
+   "piece": 63
+  }
+ ],
+ "unstable": false
+}

@@ -1,0 +1,120 @@
+{
+ "hole": "M08-head",
+ "hole_length_mm": 13.4,
+ "finger_pad_half_width_mm": 2.5,
+ "frame_clearance_WALL_CLEAR_mm": 4.0,
+ "1_tip_vs_exit": {
+  "hanging_start": {
+   "tip_past_exit_mm": -34.2,
+   "grip_from_tip_mm": 14.9
+  },
+  "recorded_A2_end_of_push": {
+   "t": 70.467,
+   "tip_past_exit_mm": -1.94,
+   "tip_past_entry_mm": 11.49
+  },
+  "recorded_A2_last_frame_string_free": {
+   "t": 71.367,
+   "tip_past_exit_mm": -1.98,
+   "tip_past_entry_mm": 11.44
+  }
+ },
+ "2_inside_grasp": [
+  {
+   "pad_centre_past_exit_mm": 4.0,
+   "pad_edge_to_inner_frame_wall_mm": 1.5,
+   "string_needed_past_exit_mm": 9.5,
+   "reachable": true
+  },
+  {
+   "pad_centre_past_exit_mm": 5.0,
+   "pad_edge_to_inner_frame_wall_mm": 2.5,
+   "string_needed_past_exit_mm": 10.5,
+   "reachable": true
+  },
+  {
+   "pad_centre_past_exit_mm": 6.0,
+   "pad_edge_to_inner_frame_wall_mm": 3.5,
+   "string_needed_past_exit_mm": 11.5,
+   "reachable": true
+  },
+  {
+   "pad_centre_past_exit_mm": 8.0,
+   "pad_edge_to_inner_frame_wall_mm": 5.5,
+   "string_needed_past_exit_mm": 13.5,
+   "reachable": true
+  },
+  {
+   "pad_centre_past_exit_mm": 10.0,
+   "pad_edge_to_inner_frame_wall_mm": 7.5,
+   "string_needed_past_exit_mm": 15.5,
+   "reachable": true
+  },
+  {
+   "pad_centre_past_exit_mm": 12.0,
+   "pad_edge_to_inner_frame_wall_mm": 9.5,
+   "string_needed_past_exit_mm": 17.5,
+   "reachable": true
+  },
+  {
+   "pad_centre_past_exit_mm": 15.0,
+   "pad_edge_to_inner_frame_wall_mm": 12.5,
+   "string_needed_past_exit_mm": 20.5,
+   "reachable": true
+  },
+  {
+   "pad_centre_past_exit_mm": 20.0,
+   "pad_edge_to_inner_frame_wall_mm": 17.5,
+   "string_needed_past_exit_mm": 25.5,
+   "reachable": true
+  }
+ ],
+ "3_needed": {
+  "closest_reachable_pad_centre_past_exit_mm": 4.0,
+  "string_needed_past_exit_mm": 9.5,
+  "tip_past_entry_needed_mm": 22.9,
+  "one_stroke_needs_grip_from_tip_mm": 26.9,
+  "with_1mm_slip_margin_mm": 27.9,
+  "current_grip_mm": 14.9,
+  "current_one_stroke_tip_past_exit_mm": -1.94,
+  "tray_edge_behind_tip_in_old_setup_mm": 37.0,
+  "single_push_method_grip_mm": 50.0,
+  "single_push_target_tip_past_entry_mm": 43.4
+ },
+ "4_posts": {
+  "head_support_parts": [
+   "tf7000_pad_head_R",
+   "tf7000_post_head_R",
+   "tf7000_pad_head_L",
+   "tf7000_post_head_L"
+  ],
+  "their_y_m": [
+   -0.1808,
+   -0.1897,
+   -0.1808,
+   -0.1897
+  ],
+  "M08_head_entry_y_m": -0.177,
+  "M08_head_exit_y_m": -0.1636,
+  "note": "the posts are OUTSIDE the frame (y < entry); the pull-through grasp is INSIDE (y > exit)"
+ },
+ "4_buckling": {
+  "joint_stiffness_Nm_per_rad": 0.19174759848570513,
+  "EI_Nm2_from_2.5mm_pieces": 0.00047936899621426287,
+  "spans": {
+   "grip_15mm": {
+    "free_span_when_tip_enters_mm": 15.0,
+    "euler_load_fixed_guided_N": 43.0222
+   },
+   "grip_30mm": {
+    "free_span_when_tip_enters_mm": 30.0,
+    "euler_load_fixed_guided_N": 10.7556
+   },
+   "grip_50mm_single_push": {
+    "free_span_when_tip_enters_mm": 50.0,
+    "euler_load_fixed_guided_N": 3.872
+   }
+  },
+  "note": "fixed in the fingers, pinned/guided by the hole: P = 2.05 pi^2 EI / L^2"
+ }
+}

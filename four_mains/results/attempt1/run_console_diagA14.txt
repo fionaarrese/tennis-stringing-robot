@@ -1,0 +1,19 @@
+continuing from the saved state after step A13 (t = 207.6 s)
+  FAIL step A14: end A: insert the tip through hole M07-head  -> insert into M07-head: push 1: string-frame overlap 0.64 mm (more than the string radius)
+        {"step": "A14", "name": "end A: insert the tip through hole M07-head", "t_start": 207.58, "ok": false, "detail": "insert into M07-head: push 1: string-frame overlap 0.64 mm (more than the string radius)", "t_end": 210.24, "robot_contacts_so_far": 0, "wall_seconds": 11.3, "aim_offsets_before_correction_mm": [2.98, 0.0], "tip_direction_vs_hole_deg": 3.3, "max_string_frame_overlap_mm_so_far": 0.641, "robot_string_touches_so_far": 0}
+Traceback (most recent call last):
+  File "C:\Users\farre\tennis-stringing-robot\four_mains\fc_run.py", line 795, in <module>
+    summary = run.run(a.start, a.stop, Path(a.start_state))
+  File "C:\Users\farre\tennis-stringing-robot\four_mains\fc_run.py", line 752, in run
+    return self.finish()
+           ~~~~~~~~~~~^^
+  File "C:\Users\farre\tennis-stringing-robot\four_mains\fc_run.py", line 777, in finish
+    q, t = S.recording(self.save_dir)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\farre\tennis-stringing-robot\four_mains\fc_run.py", line 299, in recording
+    qs = [np.load(ckpt_dir / c)["qpos"] for c in self.chunks]
+          ~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\farre\tennis-stringing-robot\.venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'four_mains\\checkpoints\\diag\\frames_after_B1.npz'

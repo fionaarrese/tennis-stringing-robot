@@ -1,0 +1,115 @@
+continuing from the saved state after step L3 (t = 370.3 s)
+    finger-string contact: Setting A from L4 applied at L4 (t 370.310): [0.002, 1.0] -> [0.002, 2.0], priority 1, 34 finger geoms
+    WARNING t=371.150: string-solid overlap 0.392 mm > half the limit (0.3125 mm) at piece 584 (racket_col_grip_027, [-9, 481, 1061] mm)
+    L4 before regrasp 4 settle t=371.31: near grasp 8.76 mm/s (27 pts), moving elsewhere 366 pts (range up to 22.0 mm), gap approach 22.0 / stroke 13.6 mm, KE ratio None  NOT OK: string near the grasp point moving 8.76 mm/s
+    L4 before regrasp 4 settle t=372.311: near grasp 5.22 mm/s (27 pts), moving elsewhere 389 pts (range up to 41.1 mm), gap approach 21.8 / stroke 13.4 mm, KE ratio None  NOT OK: string near the grasp point moving 5.22 mm/s
+    L4 before regrasp 4 settle t=373.311: near grasp 3.63 mm/s (27 pts), moving elsewhere 389 pts (range up to 67.3 mm), gap approach 21.0 / stroke 13.1 mm, KE ratio 0.12
+    L4 before regrasp 4 settle t=374.312: near grasp 2.72 mm/s (27 pts), moving elsewhere 334 pts (range up to 66.8 mm), gap approach 20.8 / stroke 13.1 mm, KE ratio 0.49
+    L4 before grasp 4: {"grip": 4, "t": 370.31, "released_loop": null, "legs": {"loop_mm": 738.6, "M08_leg_to_other_loop_string_mm": {"12mm": 18.2, "20mm": 20.5, "30mm": 25.7, "40mm": 31.3, "60mm": 44.3, "80mm": 55.0}}}
+    WARNING t=402.350: string-solid overlap 0.325 mm > half the limit (0.3125 mm) at piece 551 (racket_col_grip_029, [9, 498, 1065] mm)
+    L grip 1 after release: {"tail_out_mm": 931.3, "tip_mm": [-16.1, 134.8, 1044.3], "tail_lowest_z_below_hole_mm": 1.3, "tail_x_range_mm": [-64.1, 128.8], "max_tail_frame_overlap_mm": 0.01, "tail_frame_contacts": 4, "on_the_throat": false, "tip_moved_in_last_1s_mm": 0.0, "on_the_throat_logged": true}
+    L4 stroke: {"stroke": 4, "fed_through_M08_mm": 152.9, "hand_travel_mm": 154.5, "max_pull_force_N": 0.149, "slip_in_grip_mm": 0.01, "grip_force_N": {"left": 32.8, "right": 32.5}, "pull_line": "heading +11 deg from the hole axis, rise 20 deg", "fingers_at_grasp": {"fingers_rise_deg_at_grasp": 13.9, "fingers_heading_off_hole_axis_deg_at_grasp": 22.8}, "alignment_and_frame_gap": {"moves": 32, "finger_vs_string_deg_first": [4.9, 5.1, 4.2, 3.2], "finger_vs_string_deg_max": 5.1, "finger_vs_string_deg_median": 0.95, "closest_hand_or_finger_to_frame_mm": 10.09, "fed_through_M08_mm": 148.2}, "tip_moved_in_clamp_A_since_L2_start_mm": -0.02, "end_A_to_M08_head_after_mm": 1285.2, "to_go_mm": 349.8, "division_point_reached": false, "still_holding": false}
+  ok   step L4: step L, stroke 4 (string-tracking; the last one stops at the division point, still holding)
+    [L4] ok=True wall 1130.7 s, mem 637 MB, overlap 0.396 mm, monitor {"physics_steps": 72072, "max_finger_string_force_N": [49.3, 379.5215], "max_jaw_string_force_N": [5.3, 403.1455], "max_arm_joint_speed_rad_s": [0.344, 374.911], "max_solver_iterations": 22}
+        {"step": "L4", "name": "step L, stroke 4 (string-tracking; the last one stops at the division point, still holding)", "t_start": 370.31, "end_A_to_M08_head_before_mm": 1132.3, "division_target_from_end_A_mm": 1635.0, "grips": [{"grip": 1, "grip_force_N": {"left": 32.8, "right": 32.5}, "loose_string_to_pull_path_mm": 17.5, "tail_out_at_grasp_mm": 778.5, "stroke_mm": 150, "slip_in_grip_mm": 0.01, "pulled_mm": 154.5, "max_pull_force_N": 0.149, "laid_aside_at": "skipped (Option 1: released in place)", "after_release": {"tail_out_mm": 931.3, "tip_mm": [-16.1, 134.8, 1044.3], "tail_lowest_z_below_hole_mm": 1.3, "tail_x_range_mm": [-64.1, 128.8], "max_tail_frame_overlap_mm": 0.01, "tail_frame_conta
+    L5 before regrasp 5 settle t=407.346: near grasp 6.29 mm/s (28 pts), moving elsewhere 363 pts (range up to 36.2 mm), gap approach 24.5 / stroke 10.7 mm, KE ratio None  NOT OK: string near the grasp point moving 6.29 mm/s
+    L5 before regrasp 5 settle t=408.347: near grasp 2.71 mm/s (28 pts), moving elsewhere 363 pts (range up to 36.3 mm), gap approach 24.5 / stroke 10.6 mm, KE ratio None
+    L5 before regrasp 5 settle t=409.347: near grasp 1.39 mm/s (28 pts), moving elsewhere 366 pts (range up to 36.3 mm), gap approach 24.4 / stroke 10.6 mm, KE ratio 1.73
+    L5 before grasp 5: {"grip": 5, "t": 406.346, "released_loop": null, "legs": {"loop_mm": 891.3, "M08_leg_to_other_loop_string_mm": {"12mm": 16.2, "20mm": 20.2, "30mm": 24.8, "40mm": 29.7, "60mm": 41.2, "80mm": 50.0}}}
+    L grip 1 after release: {"tail_out_mm": 1081.0, "tip_mm": [-16.1, 134.8, 1044.3], "tail_lowest_z_below_hole_mm": 54.7, "tail_x_range_mm": [-37.5, -5.9], "max_tail_frame_overlap_mm": 0.004, "tail_frame_contacts": 9, "on_the_throat": false, "tip_moved_in_last_1s_mm": 0.0, "on_the_throat_logged": true}
+    L5 stroke: {"stroke": 5, "fed_through_M08_mm": 151.0, "hand_travel_mm": 154.3, "max_pull_force_N": 0.172, "slip_in_grip_mm": 0.06, "grip_force_N": {"left": 44.1, "right": 35.3}, "pull_line": "heading +0 deg from the hole axis, rise 20 deg", "fingers_at_grasp": {"fingers_rise_deg_at_grasp": 14.1, "fingers_heading_off_hole_axis_deg_at_grasp": 21.8}, "alignment_and_frame_gap": {"moves": 32, "finger_vs_string_deg_first": [4.8, 4.3, 4.6, 3.8], "finger_vs_string_deg_max": 4.8, "finger_vs_string_deg_median": 1.25, "closest_hand_or_finger_to_frame_mm": 10.21, "fed_through_M08_mm": 148.5}, "tip_moved_in_clamp_A_since_L2_start_mm": -0.02, "end_A_to_M08_head_after_mm": 1436.2, "to_go_mm": 198.8, "division_point_reached": false, "still_holding": false}
+  ok   step L5: step L, stroke 5 (string-tracking; the last one stops at the division point, still holding)
+    [L5] ok=True wall 787.2 s, mem 637 MB, overlap 0.264 mm, monitor {"physics_steps": 65066, "max_finger_string_force_N": [50.6, 414.3315], "max_jaw_string_force_N": [5.1, 406.546], "max_arm_joint_speed_rad_s": [0.341, 409.9465], "max_solver_iterations": 27}
+        {"step": "L5", "name": "step L, stroke 5 (string-tracking; the last one stops at the division point, still holding)", "t_start": 406.35, "end_A_to_M08_head_before_mm": 1285.2, "division_target_from_end_A_mm": 1635.0, "grips": [{"grip": 1, "grip_force_N": {"left": 44.1, "right": 35.3}, "loose_string_to_pull_path_mm": 16.5, "tail_out_at_grasp_mm": 931.1, "stroke_mm": 150, "slip_in_grip_mm": 0.06, "pulled_mm": 154.3, "max_pull_force_N": 0.172, "laid_aside_at": "skipped (Option 1: released in place)", "after_release": {"tail_out_mm": 1081.0, "tip_mm": [-16.1, 134.8, 1044.3], "tail_lowest_z_below_hole_mm": 54.7, "tail_x_range_mm": [-37.5, -5.9], "max_tail_frame_overlap_mm": 0.004, "tail_frame_con
+    L6 before regrasp 6 settle t=439.879: near grasp 34.7 mm/s (22 pts), moving elsewhere 348 pts (range up to 34.7 mm), gap approach -12.7 / stroke -27.4 mm, KE ratio None  NOT OK: string near the grasp point moving 34.70 mm/s
+    L6 before regrasp 6 settle t=440.88: near grasp 18.22 mm/s (25 pts), moving elsewhere 361 pts (range up to 35.8 mm), gap approach -13.9 / stroke -20.1 mm, KE ratio None  NOT OK: string near the grasp point moving 18.22 mm/s
+    L6 before regrasp 6 settle t=441.88: near grasp 28.69 mm/s (27 pts), moving elsewhere 361 pts (range up to 36.5 mm), gap approach -15.4 / stroke -19.7 mm, KE ratio 0.72  NOT OK: string near the grasp point moving 28.69 mm/s
+    L6 before regrasp 6 settle t=442.881: near grasp 28.69 mm/s (27 pts), moving elsewhere 263 pts (range up to 35.5 mm), gap approach -17.0 / stroke -17.9 mm, KE ratio 0.28  NOT OK: string near the grasp point moving 28.69 mm/s
+    L6 before regrasp 6 settle t=443.881: near grasp 11.32 mm/s (27 pts), moving elsewhere 249 pts (range up to 29.1 mm), gap approach -14.9 / stroke -16.4 mm, KE ratio 0.25  NOT OK: string near the grasp point moving 11.32 mm/s
+    L6 before regrasp 6 settle t=444.882: near grasp 7.39 mm/s (27 pts), moving elsewhere 300 pts (range up to 10.9 mm), gap approach -4.8 / stroke -8.1 mm, KE ratio 0.42  NOT OK: string near the grasp point moving 7.39 mm/s
+    L6 before regrasp 6 settle t=445.882: near grasp 5.61 mm/s (27 pts), moving elsewhere 267 pts (range up to 10.2 mm), gap approach -2.6 / stroke -7.5 mm, KE ratio 0.29  NOT OK: string near the grasp point moving 5.61 mm/s
+    L6 before regrasp 6 settle t=446.883: near grasp 4.12 mm/s (27 pts), moving elsewhere 165 pts (range up to 7.7 mm), gap approach -2.4 / stroke -7.1 mm, KE ratio 0.49  NOT OK: moving string's range within -7.1 mm of the planned hand path (needs 10 mm)
+    L6 before regrasp 6 settle t=447.883: near grasp 3.32 mm/s (27 pts), moving elsewhere 95 pts (range up to 4.0 mm), gap approach -2.0 / stroke -6.8 mm, KE ratio 1.0  NOT OK: moving string's range within -6.8 mm of the planned hand path (needs 10 mm)
+    L6 before regrasp 6 settle t=448.884: near grasp 3.09 mm/s (27 pts), moving elsewhere 101 pts (range up to 5.7 mm), gap approach -1.7 / stroke -6.7 mm, KE ratio 0.82  NOT OK: moving string's range within -6.7 mm of the planned hand path (needs 10 mm)
+    L6 before grasp 6: {"grip": 6, "t": 438.879, "released_loop": null, "legs": {"loop_mm": 1041.1, "M08_leg_to_other_loop_string_mm": {"12mm": 12.2, "20mm": 12.9, "30mm": 13.9, "40mm": 15.6, "60mm": 21.4, "80mm": 30.4}}}
+    L6 stroke: {"stroke": 6, "fed_through_M08_mm": -0.1, "hand_travel_mm": null, "max_pull_force_N": null, "slip_in_grip_mm": null, "grip_force_N": null, "pull_line": null, "fingers_at_grasp": {}, "alignment_and_frame_gap": null, "tip_moved_in_clamp_A_since_L2_start_mm": -0.02, "end_A_to_M08_head_after_mm": 1436.1, "to_go_mm": 198.9, "division_point_reached": false, "still_holding": false}
+  FAIL step L6: step L, stroke 6 (string-tracking; the last one stops at the division point, still holding)  -> L6 before regrasp 6: not ready for the next grasp after 10 s (moving string's range within -6.7 mm of the planned hand path (needs 10 mm))
+    [L6] ok=False wall 862.6 s, mem 637 MB, overlap 0.03 mm, monitor {"physics_steps": 20010, "max_finger_string_force_N": [0.5, 441.813], "max_jaw_string_force_N": [5.0, 443.6945], "max_arm_joint_speed_rad_s": [0.0, 441.8145], "max_solver_iterations": 14}
+        {"step": "L6", "name": "step L, stroke 6 (string-tracking; the last one stops at the division point, still holding)", "t_start": 438.88, "ok": false, "detail": "L6 before regrasp 6: not ready for the next grasp after 10 s (moving string's range within -6.7 mm of the planned hand path (needs 10 mm))", "t_end": 448.88, "robot_contacts_so_far": 0, "wall_seconds": 862.6, "end_A_to_M08_head_before_mm": 1436.2, "division_target_from_end_A_mm": 1635.0, "grips": [], "grip_during_pull": {"n": 2001, "max_squeeze_N": 0.163, "min_squeeze_N": 0.0, "max_pull_N": 0.011, "max_finger_string_overlap_mm": 0.049, "pull_spikes_over_4N": 0, "ms_with_string_frame_overlap_over_0.625mm": 0}, "sim_seconds": 10.0, "va
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 21,
+ "steps_total": 25,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "left_finger touches the string 120 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 246.535,
+   "piece": 24
+  },
+  {
+   "what": "hand touches the string 0 mm from end B (robot body)",
+   "part": "hand",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.225,
+   "piece": 0
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.37,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 2445 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: open the fingers wide",
+   "t": 433.58,
+   "piece": 489
+  },
+  {
+   "what": "left_finger touches the string 2455 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: lift the wide-open hand 50 mm straight up",
+   "t": 433.945,
+   "piece": 491
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.000533785914902034,
+  "where": "end B: draw it back out of M09-head (slow, end B leaving)",
+  "t": 241.395,
+  "pos": [
+   0.0038,
+   -0.1768,
+   1.0472
+  ],
+  "value_mm": 0.534
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.0002706941324465075,
+  "where": "end B settles (robot still)",
+  "t": 262.74,
+  "part": "tf7000_chassis",
+  "value_mm": 0.271
+ },
+ "number_of_grasps": 15,
+ "simulated_seconds": 448.9,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 2787 s, peak memory 638 MB

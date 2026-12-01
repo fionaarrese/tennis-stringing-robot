@@ -1,0 +1,91 @@
+{
+ "start": "checkpoints/transition/after_A8.pkl (real A8 end)",
+ "loop_mm": 235.9,
+ "free_end_in_hand_deg": [
+  3.56,
+  0.0
+ ],
+ "OLD ending (failed run)": {
+  "waypoints": 71,
+  "loop_mm": 235.9,
+  "pad_to_M08_throat_mm": {
+   "start": 233.5,
+   "max": 233.5,
+   "end": 52.4
+  },
+  "never_longer_than_loop": true,
+  "distance_never_grows": true,
+  "IK_and_collisions": "ok",
+  "clearance": {
+   "clamp A (tip holder, M07-throat)": {
+    "min_mm": 63.1,
+    "at_waypoint": 61
+   },
+   "clamp B (fixed, M09-head)": null,
+   "racket frame": {
+    "min_mm": 4.8,
+    "at_waypoint": 61
+   }
+  },
+  "hand_x_axis_mid_turn_points": "+x (away from M07)"
+ },
+ "NEW B: turn high above the outside, then down in front of M07": {
+  "waypoints": 79,
+  "loop_mm": 235.9,
+  "pad_to_M08_throat_mm": {
+   "start": 233.5,
+   "max": 233.5,
+   "end": 52.4
+  },
+  "never_longer_than_loop": true,
+  "distance_never_grows": true,
+  "IK_and_collisions": "ok",
+  "clearance": {
+   "clamp A (tip holder, M07-throat)": {
+    "min_mm": 63.1,
+    "at_waypoint": 65
+   },
+   "clamp B (fixed, M09-head)": null,
+   "racket frame": {
+    "min_mm": 4.8,
+    "at_waypoint": 65
+   }
+  },
+  "hand_x_axis_mid_turn_points": "+x (away from M07)",
+  "turn_point_mm_from_M08_throat": {
+   "out": 110.0,
+   "up": 150.0
+  }
+ },
+ "NEW C: turn high above the outside, down OUTSIDE first, then in low to M07": {
+  "waypoints": 84,
+  "loop_mm": 235.9,
+  "pad_to_M08_throat_mm": {
+   "start": 233.5,
+   "max": 233.5,
+   "end": 52.4
+  },
+  "never_longer_than_loop": true,
+  "distance_never_grows": true,
+  "IK_and_collisions": "ok",
+  "clearance": {
+   "clamp A (tip holder, M07-throat)": {
+    "min_mm": 63.9,
+    "at_waypoint": 49
+   },
+   "clamp B (fixed, M09-head)": null,
+   "racket frame": {
+    "min_mm": 4.8,
+    "at_waypoint": 49
+   }
+  },
+  "hand_x_axis_mid_turn_points": "+x (away from M07)",
+  "turn_point_mm_from_M08_throat": {
+   "out": 110.0,
+   "up": 150.0
+  }
+ },
+ "NEW B, other turning side": {
+  "IK_and_collisions": "B-other waypoint 61: IK cannot follow the straight line (0.0 mm, 0.6 deg)"
+ }
+}

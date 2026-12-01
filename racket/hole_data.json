@@ -1,0 +1,3980 @@
+{
+  "units": "meters",
+  "version": 3,
+  "model": "Wilson Blade 98 16x19 v9 reconstruction",
+  "string_pattern": "16 mains x 19 crosses",
+  "hole_diameter": 0.004,
+  "hole_diameter_source": "ESTIMATE",
+  "frame_wall": 0.009239570012630993,
+  "frame_depth": 0.0206,
+  "stringing_rules_2019_diagram": {
+    "mains_skip": [
+      "8T",
+      "8H"
+    ],
+    "mains_tie_off": [
+      "5H"
+    ],
+    "crosses_start": "8H (top)",
+    "crosses_tie_off_one_piece": [
+      "6T"
+    ],
+    "crosses_tie_off_two_piece": [
+      "9H",
+      "6T"
+    ],
+    "string_length": "one piece 11.0 m, or 6.1 m mains + 5.2 m crosses; start mains at head"
+  },
+  "racket_pose_in_world": {
+    "pos": [
+      0.45,
+      0.0,
+      0.25
+    ],
+    "quat": [
+      0.0,
+      0.0,
+      0.707107,
+      0.707107
+    ]
+  },
+  "notes": "direction points from entry (outside) to exit (string bed). Wilson labels: holes numbered from the center outward at the head (H) and throat (T), per side; 8H/8T are cross holes (mains skip them).",
+  "holes": [
+    {
+      "name": "M08-throat",
+      "kind": "main",
+      "wilson_label": "1T left",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.01215,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.16969,
+          -0.005394,
+          0.0
+        ],
+        "entry": [
+          -0.175765,
+          -0.005394,
+          0.0
+        ],
+        "exit": [
+          -0.163615,
+          -0.005394,
+          0.0
+        ],
+        "direction": [
+          1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.61969,
+          0.0,
+          0.244606
+        ],
+        "entry": [
+          0.625765,
+          0.0,
+          0.244606
+        ],
+        "exit": [
+          0.613615,
+          0.0,
+          0.244606
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.004538,
+      "id": 1
+    },
+    {
+      "name": "M07-throat",
+      "kind": "main",
+      "wilson_label": "2T left",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.012263,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.168571,
+          -0.016071,
+          0.0
+        ],
+        "entry": [
+          -0.174702,
+          -0.016071,
+          0.0
+        ],
+        "exit": [
+          -0.16244,
+          -0.016071,
+          0.0
+        ],
+        "direction": [
+          1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.618571,
+          0.0,
+          0.233929
+        ],
+        "entry": [
+          0.624702,
+          0.0,
+          0.233929
+        ],
+        "exit": [
+          0.61244,
+          0.0,
+          0.233929
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.01543,
+      "id": 2
+    },
+    {
+      "name": "M06-throat",
+      "kind": "main",
+      "wilson_label": "3T left",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.012412,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.16639,
+          -0.026159,
+          0.0
+        ],
+        "entry": [
+          -0.172596,
+          -0.026159,
+          0.0
+        ],
+        "exit": [
+          -0.160183,
+          -0.026159,
+          0.0
+        ],
+        "direction": [
+          1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.61639,
+          0.0,
+          0.223841
+        ],
+        "entry": [
+          0.622596,
+          0.0,
+          0.223841
+        ],
+        "exit": [
+          0.610183,
+          0.0,
+          0.223841
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.025868,
+      "id": 3
+    },
+    {
+      "name": "M05-throat",
+      "kind": "main",
+      "wilson_label": "4T left",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.012694,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.162037,
+          -0.038774,
+          0.0
+        ],
+        "entry": [
+          -0.168384,
+          -0.038774,
+          0.0
+        ],
+        "exit": [
+          -0.15569,
+          -0.038774,
+          0.0
+        ],
+        "direction": [
+          1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.612037,
+          0.0,
+          0.211226
+        ],
+        "entry": [
+          0.618384,
+          0.0,
+          0.211226
+        ],
+        "exit": [
+          0.60569,
+          0.0,
+          0.211226
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.039029,
+      "id": 4
+    },
+    {
+      "name": "M04-throat",
+      "kind": "main",
+      "wilson_label": "5T left",
+      "free": true,
+      "direction_source": "ESTIMATE: a hole parallel to the string would run 14 mm through the throat arm; turned 6 deg toward the throat opening (the diagram shows an angled grommet here)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.014738,
+      "drill_angle_from_string_deg": 6.0,
+      "local": {
+        "center": [
+          -0.15753,
+          -0.048765,
+          0.0
+        ],
+        "entry": [
+          -0.164858,
+          -0.047995,
+          0.0
+        ],
+        "exit": [
+          -0.150201,
+          -0.049535,
+          0.0
+        ],
+        "direction": [
+          0.994522,
+          -0.104528,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.60753,
+          0.0,
+          0.201235
+        ],
+        "entry": [
+          0.614858,
+          0.0,
+          0.202005
+        ],
+        "exit": [
+          0.600201,
+          0.0,
+          0.200465
+        ],
+        "direction": [
+          -0.994522,
+          0.0,
+          -0.104528
+        ]
+      },
+      "arc_position_from_tip": 0.051282,
+      "id": 5
+    },
+    {
+      "name": "M03-throat",
+      "kind": "main",
+      "wilson_label": "6T left",
+      "free": true,
+      "direction_source": "ESTIMATE: 30 deg less steep than the string (limited to 9 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.015187,
+      "drill_angle_from_string_deg": 30.0,
+      "local": {
+        "center": [
+          -0.147689,
+          -0.066819,
+          0.0
+        ],
+        "entry": [
+          -0.154265,
+          -0.070616,
+          0.0
+        ],
+        "exit": [
+          -0.141112,
+          -0.063022,
+          0.0
+        ],
+        "direction": [
+          0.866025,
+          0.5,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.597689,
+          0.0,
+          0.183181
+        ],
+        "entry": [
+          0.604265,
+          0.0,
+          0.179384
+        ],
+        "exit": [
+          0.591112,
+          0.0,
+          0.186978
+        ],
+        "direction": [
+          -0.866025,
+          0.0,
+          0.5
+        ]
+      },
+      "arc_position_from_tip": 0.06762,
+      "wilson_role": "crosses tie-off (one piece and two piece)",
+      "id": 6
+    },
+    {
+      "name": "M02-throat",
+      "kind": "main",
+      "wilson_label": "7T left",
+      "free": true,
+      "direction_source": "ESTIMATE: a hole parallel to the string would run 3 mm through the throat arm; turned 8 deg toward the frame normal (the diagram shows an angled grommet here)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.013875,
+      "drill_angle_from_string_deg": 8.0,
+      "local": {
+        "center": [
+          -0.133952,
+          -0.078261,
+          0.0
+        ],
+        "entry": [
+          -0.140822,
+          -0.079226,
+          0.0
+        ],
+        "exit": [
+          -0.127082,
+          -0.077295,
+          0.0
+        ],
+        "direction": [
+          0.990268,
+          0.139173,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.583952,
+          0.0,
+          0.171739
+        ],
+        "entry": [
+          0.590822,
+          0.0,
+          0.170774
+        ],
+        "exit": [
+          0.577082,
+          0.0,
+          0.172705
+        ],
+        "direction": [
+          -0.990268,
+          0.0,
+          0.139173
+        ]
+      },
+      "arc_position_from_tip": 0.087588,
+      "id": 7
+    },
+    {
+      "name": "C19-y",
+      "kind": "cross",
+      "wilson_label": "8T left",
+      "free": true,
+      "direction_source": "ESTIMATE: 30 deg less steep than the string (limited to 7 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.0093,
+      "drill_angle_from_string_deg": 30.0,
+      "local": {
+        "center": [
+          -0.119078,
+          -0.089655,
+          0.0
+        ],
+        "entry": [
+          -0.121403,
+          -0.093682,
+          0.0
+        ],
+        "exit": [
+          -0.116753,
+          -0.085628,
+          0.0
+        ],
+        "direction": [
+          0.5,
+          0.866025,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.569078,
+          0.0,
+          0.160345
+        ],
+        "entry": [
+          0.571403,
+          0.0,
+          0.156318
+        ],
+        "exit": [
+          0.566753,
+          0.0,
+          0.164372
+        ],
+        "direction": [
+          -0.5,
+          0.0,
+          0.866025
+        ]
+      },
+      "arc_position_from_tip": 0.100749,
+      "id": 8
+    },
+    {
+      "name": "M01-throat",
+      "kind": "main",
+      "wilson_label": "9T left",
+      "free": true,
+      "direction_source": "ESTIMATE: 30 deg less steep than the string (limited to 29 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.010463,
+      "drill_angle_from_string_deg": 30.0,
+      "local": {
+        "center": [
+          -0.110348,
+          -0.095533,
+          0.0
+        ],
+        "entry": [
+          -0.114878,
+          -0.098148,
+          0.0
+        ],
+        "exit": [
+          -0.105817,
+          -0.092917,
+          0.0
+        ],
+        "direction": [
+          0.866025,
+          0.5,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.560348,
+          0.0,
+          0.154467
+        ],
+        "entry": [
+          0.564878,
+          0.0,
+          0.151852
+        ],
+        "exit": [
+          0.555817,
+          0.0,
+          0.157083
+        ],
+        "direction": [
+          -0.866025,
+          0.0,
+          0.5
+        ]
+      },
+      "arc_position_from_tip": 0.11391,
+      "id": 9
+    },
+    {
+      "name": "C18-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.01035,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.097085,
+          -0.10303,
+          0.0
+        ],
+        "entry": [
+          -0.097085,
+          -0.108205,
+          0.0
+        ],
+        "exit": [
+          -0.097085,
+          -0.097855,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.547085,
+          0.0,
+          0.14697
+        ],
+        "entry": [
+          0.547085,
+          0.0,
+          0.141795
+        ],
+        "exit": [
+          0.547085,
+          0.0,
+          0.152145
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.123894,
+      "id": 10
+    },
+    {
+      "name": "C17-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009975,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.081632,
+          -0.110044,
+          0.0
+        ],
+        "entry": [
+          -0.081632,
+          -0.115032,
+          0.0
+        ],
+        "exit": [
+          -0.081632,
+          -0.105057,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.531632,
+          0.0,
+          0.139956
+        ],
+        "entry": [
+          0.531632,
+          0.0,
+          0.134968
+        ],
+        "exit": [
+          0.531632,
+          0.0,
+          0.144943
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.141139,
+      "id": 11
+    },
+    {
+      "name": "C16-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009712,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.066909,
+          -0.115337,
+          0.0
+        ],
+        "entry": [
+          -0.066909,
+          -0.120193,
+          0.0
+        ],
+        "exit": [
+          -0.066909,
+          -0.11048,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.516909,
+          0.0,
+          0.134663
+        ],
+        "entry": [
+          0.516909,
+          0.0,
+          0.129807
+        ],
+        "exit": [
+          0.516909,
+          0.0,
+          0.13952
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.156569,
+      "id": 12
+    },
+    {
+      "name": "C15-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009506,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.053141,
+          -0.119177,
+          0.0
+        ],
+        "entry": [
+          -0.053141,
+          -0.12393,
+          0.0
+        ],
+        "exit": [
+          -0.053141,
+          -0.114424,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.503141,
+          0.0,
+          0.130823
+        ],
+        "entry": [
+          0.503141,
+          0.0,
+          0.12607
+        ],
+        "exit": [
+          0.503141,
+          0.0,
+          0.135576
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.171091,
+      "id": 13
+    },
+    {
+      "name": "C14-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009394,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.039542,
+          -0.12213,
+          0.0
+        ],
+        "entry": [
+          -0.039542,
+          -0.126827,
+          0.0
+        ],
+        "exit": [
+          -0.039542,
+          -0.117434,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.489542,
+          0.0,
+          0.12787
+        ],
+        "entry": [
+          0.489542,
+          0.0,
+          0.123173
+        ],
+        "exit": [
+          0.489542,
+          0.0,
+          0.132566
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.18516,
+      "id": 14
+    },
+    {
+      "name": "C13-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009337,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.027629,
+          -0.12409,
+          0.0
+        ],
+        "entry": [
+          -0.027629,
+          -0.128758,
+          0.0
+        ],
+        "exit": [
+          -0.027629,
+          -0.119421,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.477629,
+          0.0,
+          0.12591
+        ],
+        "entry": [
+          0.477629,
+          0.0,
+          0.121242
+        ],
+        "exit": [
+          0.477629,
+          0.0,
+          0.130579
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.196959,
+      "id": 15
+    },
+    {
+      "name": "C12-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009281,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.015491,
+          -0.125451,
+          0.0
+        ],
+        "entry": [
+          -0.015491,
+          -0.130092,
+          0.0
+        ],
+        "exit": [
+          -0.015491,
+          -0.120811,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.465491,
+          0.0,
+          0.124549
+        ],
+        "entry": [
+          0.465491,
+          0.0,
+          0.119908
+        ],
+        "exit": [
+          0.465491,
+          0.0,
+          0.129189
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.209212,
+      "id": 16
+    },
+    {
+      "name": "C11-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009262,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.003128,
+          -0.126299,
+          0.0
+        ],
+        "entry": [
+          -0.003128,
+          -0.13093,
+          0.0
+        ],
+        "exit": [
+          -0.003128,
+          -0.121668,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.453128,
+          0.0,
+          0.123701
+        ],
+        "entry": [
+          0.453128,
+          0.0,
+          0.11907
+        ],
+        "exit": [
+          0.453128,
+          0.0,
+          0.128332
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.221919,
+      "id": 17
+    },
+    {
+      "name": "C10-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009244,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.008897,
+          -0.12661,
+          0.0
+        ],
+        "entry": [
+          0.008897,
+          -0.131231,
+          0.0
+        ],
+        "exit": [
+          0.008897,
+          -0.121988,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.441103,
+          0.0,
+          0.12339
+        ],
+        "entry": [
+          0.441103,
+          0.0,
+          0.118769
+        ],
+        "exit": [
+          0.441103,
+          0.0,
+          0.128012
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.233719,
+      "id": 18
+    },
+    {
+      "name": "C09-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009262,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.019068,
+          -0.126432,
+          0.0
+        ],
+        "entry": [
+          0.019068,
+          -0.131063,
+          0.0
+        ],
+        "exit": [
+          0.019068,
+          -0.121801,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.430932,
+          0.0,
+          0.123568
+        ],
+        "entry": [
+          0.430932,
+          0.0,
+          0.118937
+        ],
+        "exit": [
+          0.430932,
+          0.0,
+          0.128199
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.243703,
+      "id": 19
+    },
+    {
+      "name": "C08-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.0093,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.032049,
+          -0.125502,
+          0.0
+        ],
+        "entry": [
+          0.032049,
+          -0.130152,
+          0.0
+        ],
+        "exit": [
+          0.032049,
+          -0.120852,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.417951,
+          0.0,
+          0.124498
+        ],
+        "entry": [
+          0.417951,
+          0.0,
+          0.119848
+        ],
+        "exit": [
+          0.417951,
+          0.0,
+          0.129148
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.256864,
+      "id": 20
+    },
+    {
+      "name": "C07-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009356,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.04312,
+          -0.124091,
+          0.0
+        ],
+        "entry": [
+          0.04312,
+          -0.128769,
+          0.0
+        ],
+        "exit": [
+          0.04312,
+          -0.119413,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.40688,
+          0.0,
+          0.125909
+        ],
+        "entry": [
+          0.40688,
+          0.0,
+          0.121231
+        ],
+        "exit": [
+          0.40688,
+          0.0,
+          0.130587
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.268209,
+      "id": 21
+    },
+    {
+      "name": "C06-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009488,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.0561,
+          -0.121656,
+          0.0
+        ],
+        "entry": [
+          0.0561,
+          -0.1264,
+          0.0
+        ],
+        "exit": [
+          0.0561,
+          -0.116912,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.3939,
+          0.0,
+          0.128344
+        ],
+        "entry": [
+          0.3939,
+          0.0,
+          0.1236
+        ],
+        "exit": [
+          0.3939,
+          0.0,
+          0.133088
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.28137,
+      "id": 22
+    },
+    {
+      "name": "C05-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.010575,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.067901,
+          -0.11904,
+          0.0
+        ],
+        "entry": [
+          0.067901,
+          -0.124327,
+          0.0
+        ],
+        "exit": [
+          0.067901,
+          -0.113752,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.382099,
+          0.0,
+          0.13096
+        ],
+        "entry": [
+          0.382099,
+          0.0,
+          0.125673
+        ],
+        "exit": [
+          0.382099,
+          0.0,
+          0.136248
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.293623,
+      "id": 23
+    },
+    {
+      "name": "C04-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.012919,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.079815,
+          -0.116101,
+          0.0
+        ],
+        "entry": [
+          0.079815,
+          -0.12256,
+          0.0
+        ],
+        "exit": [
+          0.079815,
+          -0.109641,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.370185,
+          0.0,
+          0.133899
+        ],
+        "entry": [
+          0.370185,
+          0.0,
+          0.12744
+        ],
+        "exit": [
+          0.370185,
+          0.0,
+          0.140359
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.306331,
+      "id": 24
+    },
+    {
+      "name": "C03-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.014944,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.094987,
+          -0.110301,
+          0.0
+        ],
+        "entry": [
+          0.094987,
+          -0.117773,
+          0.0
+        ],
+        "exit": [
+          0.094987,
+          -0.10283,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.355013,
+          0.0,
+          0.139699
+        ],
+        "entry": [
+          0.355013,
+          0.0,
+          0.132227
+        ],
+        "exit": [
+          0.355013,
+          0.0,
+          0.14717
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "arc_position_from_tip": 0.322668,
+      "id": 25
+    },
+    {
+      "name": "M01-head",
+      "kind": "main",
+      "wilson_label": "9H left",
+      "free": true,
+      "direction_source": "ESTIMATE: 56 deg less steep than the string (limited to 0 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "ESTIMATE: diagram position moved 1.25 mm along the frame so it does not overlap its neighbor (the diagram puts the two ~2 mm apart)",
+      "moved_mm": 1.25,
+      "length": 0.013425,
+      "drill_angle_from_string_deg": 55.58,
+      "local": {
+        "center": [
+          0.113703,
+          -0.099715,
+          0.0
+        ],
+        "entry": [
+          0.117497,
+          -0.105252,
+          0.0
+        ],
+        "exit": [
+          0.109908,
+          -0.094178,
+          0.0
+        ],
+        "direction": [
+          -0.565274,
+          0.824903,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.336297,
+          0.0,
+          0.150285
+        ],
+        "entry": [
+          0.332503,
+          0.0,
+          0.144748
+        ],
+        "exit": [
+          0.340092,
+          0.0,
+          0.155822
+        ],
+        "direction": [
+          0.565274,
+          0.0,
+          0.824903
+        ]
+      },
+      "arc_position_from_tip": 0.339913,
+      "wilson_role": "crosses tie-off (two piece)",
+      "id": 26
+    },
+    {
+      "name": "C02-y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "ESTIMATE: 35 deg less steep than the string (limited to 0 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "ESTIMATE: diagram position moved 1.25 mm along the frame so it does not overlap its neighbor (the diagram puts the two ~2 mm apart)",
+      "moved_mm": 1.25,
+      "length": 0.013425,
+      "drill_angle_from_string_deg": 34.87,
+      "local": {
+        "center": [
+          0.117884,
+          -0.096812,
+          0.0
+        ],
+        "entry": [
+          0.121722,
+          -0.102319,
+          0.0
+        ],
+        "exit": [
+          0.114046,
+          -0.091305,
+          0.0
+        ],
+        "direction": [
+          -0.571731,
+          0.820441,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.332116,
+          0.0,
+          0.153188
+        ],
+        "entry": [
+          0.328278,
+          0.0,
+          0.147681
+        ],
+        "exit": [
+          0.335954,
+          0.0,
+          0.158695
+        ],
+        "direction": [
+          0.571731,
+          0.0,
+          0.820441
+        ]
+      },
+      "arc_position_from_tip": 0.344905,
+      "id": 27
+    },
+    {
+      "name": "C01-y",
+      "kind": "cross",
+      "wilson_label": "8H left",
+      "free": true,
+      "direction_source": "ESTIMATE: 46 deg less steep than the string (limited to 0 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "ESTIMATE: diagram position moved 1.50 mm along the frame so it does not overlap its neighbor (the diagram puts the two ~2 mm apart)",
+      "moved_mm": 1.5,
+      "length": 0.013425,
+      "drill_angle_from_string_deg": 45.57,
+      "local": {
+        "center": [
+          0.133136,
+          -0.08418,
+          0.0
+        ],
+        "entry": [
+          0.137929,
+          -0.08888,
+          0.0
+        ],
+        "exit": [
+          0.128343,
+          -0.079481,
+          0.0
+        ],
+        "direction": [
+          -0.714064,
+          0.70008,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.316864,
+          0.0,
+          0.16582
+        ],
+        "entry": [
+          0.312071,
+          0.0,
+          0.16112
+        ],
+        "exit": [
+          0.321657,
+          0.0,
+          0.170519
+        ],
+        "direction": [
+          0.714064,
+          0.0,
+          0.70008
+        ]
+      },
+      "arc_position_from_tip": 0.363512,
+      "wilson_role": "crosses start (top)",
+      "id": 28
+    },
+    {
+      "name": "M02-head",
+      "kind": "main",
+      "wilson_label": "7H left",
+      "free": true,
+      "direction_source": "ESTIMATE: 44 deg less steep than the string (limited to 0 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "ESTIMATE: diagram position moved 1.50 mm along the frame so it does not overlap its neighbor (the diagram puts the two ~2 mm apart)",
+      "moved_mm": 1.5,
+      "length": 0.013425,
+      "drill_angle_from_string_deg": 44.03,
+      "local": {
+        "center": [
+          0.136999,
+          -0.080211,
+          0.0
+        ],
+        "entry": [
+          0.141825,
+          -0.084877,
+          0.0
+        ],
+        "exit": [
+          0.132173,
+          -0.075546,
+          0.0
+        ],
+        "direction": [
+          -0.718957,
+          0.695055,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.313001,
+          0.0,
+          0.169789
+        ],
+        "entry": [
+          0.308175,
+          0.0,
+          0.165123
+        ],
+        "exit": [
+          0.317827,
+          0.0,
+          0.174454
+        ],
+        "direction": [
+          0.718957,
+          0.0,
+          0.695055
+        ]
+      },
+      "arc_position_from_tip": 0.368958,
+      "id": 29
+    },
+    {
+      "name": "M03-head",
+      "kind": "main",
+      "wilson_label": "6H left",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.016275,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.150682,
+          -0.063022,
+          0.0
+        ],
+        "entry": [
+          0.15882,
+          -0.063022,
+          0.0
+        ],
+        "exit": [
+          0.142545,
+          -0.063022,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.299318,
+          0.0,
+          0.186978
+        ],
+        "entry": [
+          0.29118,
+          0.0,
+          0.186978
+        ],
+        "exit": [
+          0.307455,
+          0.0,
+          0.186978
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.385296,
+      "id": 30
+    },
+    {
+      "name": "M04-head",
+      "kind": "main",
+      "wilson_label": "5H left",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.014719,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.158849,
+          -0.049535,
+          0.0
+        ],
+        "entry": [
+          0.166209,
+          -0.049535,
+          0.0
+        ],
+        "exit": [
+          0.15149,
+          -0.049535,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.291151,
+          0.0,
+          0.200465
+        ],
+        "entry": [
+          0.283791,
+          0.0,
+          0.200465
+        ],
+        "exit": [
+          0.29851,
+          0.0,
+          0.200465
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.401633,
+      "wilson_role": "mains tie-off",
+      "id": 31
+    },
+    {
+      "name": "M05-head",
+      "kind": "main",
+      "wilson_label": "4H left",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.014344,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.163343,
+          -0.038774,
+          0.0
+        ],
+        "entry": [
+          0.170515,
+          -0.038774,
+          0.0
+        ],
+        "exit": [
+          0.156171,
+          -0.038774,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.286657,
+          0.0,
+          0.211226
+        ],
+        "entry": [
+          0.279485,
+          0.0,
+          0.211226
+        ],
+        "exit": [
+          0.293829,
+          0.0,
+          0.211226
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.413433,
+      "id": 32
+    },
+    {
+      "name": "M06-head",
+      "kind": "main",
+      "wilson_label": "3H left",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.013819,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.167291,
+          -0.026159,
+          0.0
+        ],
+        "entry": [
+          0.1742,
+          -0.026159,
+          0.0
+        ],
+        "exit": [
+          0.160382,
+          -0.026159,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.282709,
+          0.0,
+          0.223841
+        ],
+        "entry": [
+          0.2758,
+          0.0,
+          0.223841
+        ],
+        "exit": [
+          0.289618,
+          0.0,
+          0.223841
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.426594,
+      "id": 33
+    },
+    {
+      "name": "M07-head",
+      "kind": "main",
+      "wilson_label": "2H left",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.013575,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.169296,
+          -0.016071,
+          0.0
+        ],
+        "entry": [
+          0.176084,
+          -0.016071,
+          0.0
+        ],
+        "exit": [
+          0.162509,
+          -0.016071,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.280704,
+          0.0,
+          0.233929
+        ],
+        "entry": [
+          0.273916,
+          0.0,
+          0.233929
+        ],
+        "exit": [
+          0.287491,
+          0.0,
+          0.233929
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.437032,
+      "id": 34
+    },
+    {
+      "name": "M08-head",
+      "kind": "main",
+      "wilson_label": "1H left",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.013425,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.170283,
+          -0.005394,
+          0.0
+        ],
+        "entry": [
+          0.176995,
+          -0.005394,
+          0.0
+        ],
+        "exit": [
+          0.16357,
+          -0.005394,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.279717,
+          0.0,
+          0.244606
+        ],
+        "entry": [
+          0.273005,
+          0.0,
+          0.244606
+        ],
+        "exit": [
+          0.28643,
+          0.0,
+          0.244606
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.447923,
+      "id": 35
+    },
+    {
+      "name": "M09-head",
+      "kind": "main",
+      "wilson_label": "1H right",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.013425,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.170283,
+          0.005394,
+          0.0
+        ],
+        "entry": [
+          0.176995,
+          0.005394,
+          0.0
+        ],
+        "exit": [
+          0.16357,
+          0.005394,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.279717,
+          0.0,
+          0.255394
+        ],
+        "entry": [
+          0.273005,
+          0.0,
+          0.255394
+        ],
+        "exit": [
+          0.28643,
+          0.0,
+          0.255394
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.458361,
+      "id": 36
+    },
+    {
+      "name": "M10-head",
+      "kind": "main",
+      "wilson_label": "2H right",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.013575,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.169296,
+          0.016071,
+          0.0
+        ],
+        "entry": [
+          0.176084,
+          0.016071,
+          0.0
+        ],
+        "exit": [
+          0.162509,
+          0.016071,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.280704,
+          0.0,
+          0.266071
+        ],
+        "entry": [
+          0.273916,
+          0.0,
+          0.266071
+        ],
+        "exit": [
+          0.287491,
+          0.0,
+          0.266071
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.469253,
+      "id": 37
+    },
+    {
+      "name": "M11-head",
+      "kind": "main",
+      "wilson_label": "3H right",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.013819,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.167291,
+          0.026159,
+          0.0
+        ],
+        "entry": [
+          0.1742,
+          0.026159,
+          0.0
+        ],
+        "exit": [
+          0.160382,
+          0.026159,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.282709,
+          0.0,
+          0.276159
+        ],
+        "entry": [
+          0.2758,
+          0.0,
+          0.276159
+        ],
+        "exit": [
+          0.289618,
+          0.0,
+          0.276159
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.479691,
+      "id": 38
+    },
+    {
+      "name": "M12-head",
+      "kind": "main",
+      "wilson_label": "4H right",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.014344,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.163343,
+          0.038774,
+          0.0
+        ],
+        "entry": [
+          0.170515,
+          0.038774,
+          0.0
+        ],
+        "exit": [
+          0.156171,
+          0.038774,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.286657,
+          0.0,
+          0.288774
+        ],
+        "entry": [
+          0.279485,
+          0.0,
+          0.288774
+        ],
+        "exit": [
+          0.293829,
+          0.0,
+          0.288774
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.492852,
+      "id": 39
+    },
+    {
+      "name": "M13-head",
+      "kind": "main",
+      "wilson_label": "5H right",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.014719,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.158849,
+          0.049535,
+          0.0
+        ],
+        "entry": [
+          0.166209,
+          0.049535,
+          0.0
+        ],
+        "exit": [
+          0.15149,
+          0.049535,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.291151,
+          0.0,
+          0.299535
+        ],
+        "entry": [
+          0.283791,
+          0.0,
+          0.299535
+        ],
+        "exit": [
+          0.29851,
+          0.0,
+          0.299535
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.504651,
+      "wilson_role": "mains tie-off",
+      "id": 40
+    },
+    {
+      "name": "M14-head",
+      "kind": "main",
+      "wilson_label": "6H right",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.016275,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.150682,
+          0.063022,
+          0.0
+        ],
+        "entry": [
+          0.15882,
+          0.063022,
+          0.0
+        ],
+        "exit": [
+          0.142545,
+          0.063022,
+          0.0
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.299318,
+          0.0,
+          0.313022
+        ],
+        "entry": [
+          0.29118,
+          0.0,
+          0.313022
+        ],
+        "exit": [
+          0.307455,
+          0.0,
+          0.313022
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.520989,
+      "id": 41
+    },
+    {
+      "name": "M15-head",
+      "kind": "main",
+      "wilson_label": "7H right",
+      "free": true,
+      "direction_source": "ESTIMATE: 44 deg less steep than the string (limited to 0 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "ESTIMATE: diagram position moved 1.50 mm along the frame so it does not overlap its neighbor (the diagram puts the two ~2 mm apart)",
+      "moved_mm": 1.5,
+      "length": 0.013425,
+      "drill_angle_from_string_deg": 44.03,
+      "local": {
+        "center": [
+          0.136999,
+          0.080211,
+          0.0
+        ],
+        "entry": [
+          0.141825,
+          0.084877,
+          0.0
+        ],
+        "exit": [
+          0.132173,
+          0.075546,
+          0.0
+        ],
+        "direction": [
+          -0.718957,
+          -0.695055,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.313001,
+          0.0,
+          0.330211
+        ],
+        "entry": [
+          0.308175,
+          0.0,
+          0.334877
+        ],
+        "exit": [
+          0.317827,
+          0.0,
+          0.325546
+        ],
+        "direction": [
+          0.718957,
+          0.0,
+          -0.695055
+        ]
+      },
+      "arc_position_from_tip": 0.536873,
+      "id": 42
+    },
+    {
+      "name": "C01+y",
+      "kind": "cross",
+      "wilson_label": "8H right",
+      "free": true,
+      "direction_source": "ESTIMATE: 46 deg less steep than the string (limited to 0 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "ESTIMATE: diagram position moved 1.50 mm along the frame so it does not overlap its neighbor (the diagram puts the two ~2 mm apart)",
+      "moved_mm": 1.5,
+      "length": 0.013425,
+      "drill_angle_from_string_deg": 45.57,
+      "local": {
+        "center": [
+          0.133136,
+          0.08418,
+          0.0
+        ],
+        "entry": [
+          0.137929,
+          0.08888,
+          0.0
+        ],
+        "exit": [
+          0.128343,
+          0.079481,
+          0.0
+        ],
+        "direction": [
+          -0.714064,
+          -0.70008,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.316864,
+          0.0,
+          0.33418
+        ],
+        "entry": [
+          0.312071,
+          0.0,
+          0.33888
+        ],
+        "exit": [
+          0.321657,
+          0.0,
+          0.329481
+        ],
+        "direction": [
+          0.714064,
+          0.0,
+          -0.70008
+        ]
+      },
+      "arc_position_from_tip": 0.542772,
+      "wilson_role": "crosses start (top)",
+      "id": 43
+    },
+    {
+      "name": "C02+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "ESTIMATE: 35 deg less steep than the string (limited to 0 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "ESTIMATE: diagram position moved 1.25 mm along the frame so it does not overlap its neighbor (the diagram puts the two ~2 mm apart)",
+      "moved_mm": 1.25,
+      "length": 0.013425,
+      "drill_angle_from_string_deg": 34.87,
+      "local": {
+        "center": [
+          0.117884,
+          0.096812,
+          0.0
+        ],
+        "entry": [
+          0.121722,
+          0.102319,
+          0.0
+        ],
+        "exit": [
+          0.114046,
+          0.091305,
+          0.0
+        ],
+        "direction": [
+          -0.571731,
+          -0.820441,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.332116,
+          0.0,
+          0.346812
+        ],
+        "entry": [
+          0.328278,
+          0.0,
+          0.352319
+        ],
+        "exit": [
+          0.335954,
+          0.0,
+          0.341305
+        ],
+        "direction": [
+          0.571731,
+          0.0,
+          -0.820441
+        ]
+      },
+      "arc_position_from_tip": 0.560925,
+      "id": 44
+    },
+    {
+      "name": "M16-head",
+      "kind": "main",
+      "wilson_label": "9H right",
+      "free": true,
+      "direction_source": "ESTIMATE: 56 deg less steep than the string (limited to 0 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "ESTIMATE: diagram position moved 1.25 mm along the frame so it does not overlap its neighbor (the diagram puts the two ~2 mm apart)",
+      "moved_mm": 1.25,
+      "length": 0.013425,
+      "drill_angle_from_string_deg": 55.58,
+      "local": {
+        "center": [
+          0.113703,
+          0.099715,
+          0.0
+        ],
+        "entry": [
+          0.117497,
+          0.105252,
+          0.0
+        ],
+        "exit": [
+          0.109908,
+          0.094178,
+          0.0
+        ],
+        "direction": [
+          -0.565274,
+          -0.824903,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.336297,
+          0.0,
+          0.349715
+        ],
+        "entry": [
+          0.332503,
+          0.0,
+          0.355252
+        ],
+        "exit": [
+          0.340092,
+          0.0,
+          0.344178
+        ],
+        "direction": [
+          0.565274,
+          0.0,
+          -0.824903
+        ]
+      },
+      "arc_position_from_tip": 0.566371,
+      "wilson_role": "crosses tie-off (two piece)",
+      "id": 45
+    },
+    {
+      "name": "C03+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.014944,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.094987,
+          0.110301,
+          0.0
+        ],
+        "entry": [
+          0.094987,
+          0.117773,
+          0.0
+        ],
+        "exit": [
+          0.094987,
+          0.10283,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.355013,
+          0.0,
+          0.360301
+        ],
+        "entry": [
+          0.355013,
+          0.0,
+          0.367773
+        ],
+        "exit": [
+          0.355013,
+          0.0,
+          0.35283
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.583616,
+      "id": 46
+    },
+    {
+      "name": "C04+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.012919,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.079815,
+          0.116101,
+          0.0
+        ],
+        "entry": [
+          0.079815,
+          0.12256,
+          0.0
+        ],
+        "exit": [
+          0.079815,
+          0.109641,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.370185,
+          0.0,
+          0.366101
+        ],
+        "entry": [
+          0.370185,
+          0.0,
+          0.37256
+        ],
+        "exit": [
+          0.370185,
+          0.0,
+          0.359641
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.599954,
+      "id": 47
+    },
+    {
+      "name": "C05+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.010575,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.067901,
+          0.11904,
+          0.0
+        ],
+        "entry": [
+          0.067901,
+          0.124327,
+          0.0
+        ],
+        "exit": [
+          0.067901,
+          0.113752,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.382099,
+          0.0,
+          0.36904
+        ],
+        "entry": [
+          0.382099,
+          0.0,
+          0.374327
+        ],
+        "exit": [
+          0.382099,
+          0.0,
+          0.363752
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.612661,
+      "id": 48
+    },
+    {
+      "name": "C06+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009488,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.0561,
+          0.121656,
+          0.0
+        ],
+        "entry": [
+          0.0561,
+          0.1264,
+          0.0
+        ],
+        "exit": [
+          0.0561,
+          0.116912,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.3939,
+          0.0,
+          0.371656
+        ],
+        "entry": [
+          0.3939,
+          0.0,
+          0.3764
+        ],
+        "exit": [
+          0.3939,
+          0.0,
+          0.366912
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.624914,
+      "id": 49
+    },
+    {
+      "name": "C07+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009356,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.04312,
+          0.124091,
+          0.0
+        ],
+        "entry": [
+          0.04312,
+          0.128769,
+          0.0
+        ],
+        "exit": [
+          0.04312,
+          0.119413,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.40688,
+          0.0,
+          0.374091
+        ],
+        "entry": [
+          0.40688,
+          0.0,
+          0.378769
+        ],
+        "exit": [
+          0.40688,
+          0.0,
+          0.369413
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.638075,
+      "id": 50
+    },
+    {
+      "name": "C08+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.0093,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.032049,
+          0.125502,
+          0.0
+        ],
+        "entry": [
+          0.032049,
+          0.130152,
+          0.0
+        ],
+        "exit": [
+          0.032049,
+          0.120852,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.417951,
+          0.0,
+          0.375502
+        ],
+        "entry": [
+          0.417951,
+          0.0,
+          0.380152
+        ],
+        "exit": [
+          0.417951,
+          0.0,
+          0.370852
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.649421,
+      "id": 51
+    },
+    {
+      "name": "C09+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009262,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.019068,
+          0.126432,
+          0.0
+        ],
+        "entry": [
+          0.019068,
+          0.131063,
+          0.0
+        ],
+        "exit": [
+          0.019068,
+          0.121801,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.430932,
+          0.0,
+          0.376432
+        ],
+        "entry": [
+          0.430932,
+          0.0,
+          0.381063
+        ],
+        "exit": [
+          0.430932,
+          0.0,
+          0.371801
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.662128,
+      "id": 52
+    },
+    {
+      "name": "C10+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009244,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          0.008897,
+          0.12661,
+          0.0
+        ],
+        "entry": [
+          0.008897,
+          0.131231,
+          0.0
+        ],
+        "exit": [
+          0.008897,
+          0.121988,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.441103,
+          0.0,
+          0.37661
+        ],
+        "entry": [
+          0.441103,
+          0.0,
+          0.381231
+        ],
+        "exit": [
+          0.441103,
+          0.0,
+          0.371988
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.672566,
+      "id": 53
+    },
+    {
+      "name": "C11+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009262,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.003128,
+          0.126299,
+          0.0
+        ],
+        "entry": [
+          -0.003128,
+          0.13093,
+          0.0
+        ],
+        "exit": [
+          -0.003128,
+          0.121668,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.453128,
+          0.0,
+          0.376299
+        ],
+        "entry": [
+          0.453128,
+          0.0,
+          0.38093
+        ],
+        "exit": [
+          0.453128,
+          0.0,
+          0.371668
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.684365,
+      "id": 54
+    },
+    {
+      "name": "C12+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009281,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.015491,
+          0.125451,
+          0.0
+        ],
+        "entry": [
+          -0.015491,
+          0.130092,
+          0.0
+        ],
+        "exit": [
+          -0.015491,
+          0.120811,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.465491,
+          0.0,
+          0.375451
+        ],
+        "entry": [
+          0.465491,
+          0.0,
+          0.380092
+        ],
+        "exit": [
+          0.465491,
+          0.0,
+          0.370811
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.697072,
+      "id": 55
+    },
+    {
+      "name": "C13+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009337,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.027629,
+          0.12409,
+          0.0
+        ],
+        "entry": [
+          -0.027629,
+          0.128758,
+          0.0
+        ],
+        "exit": [
+          -0.027629,
+          0.119421,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.477629,
+          0.0,
+          0.37409
+        ],
+        "entry": [
+          0.477629,
+          0.0,
+          0.378758
+        ],
+        "exit": [
+          0.477629,
+          0.0,
+          0.369421
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.709325,
+      "id": 56
+    },
+    {
+      "name": "C14+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009394,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.039542,
+          0.12213,
+          0.0
+        ],
+        "entry": [
+          -0.039542,
+          0.126827,
+          0.0
+        ],
+        "exit": [
+          -0.039542,
+          0.117434,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.489542,
+          0.0,
+          0.37213
+        ],
+        "entry": [
+          0.489542,
+          0.0,
+          0.376827
+        ],
+        "exit": [
+          0.489542,
+          0.0,
+          0.367434
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.721125,
+      "id": 57
+    },
+    {
+      "name": "C15+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009506,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.053141,
+          0.119177,
+          0.0
+        ],
+        "entry": [
+          -0.053141,
+          0.12393,
+          0.0
+        ],
+        "exit": [
+          -0.053141,
+          0.114424,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.503141,
+          0.0,
+          0.369177
+        ],
+        "entry": [
+          0.503141,
+          0.0,
+          0.37393
+        ],
+        "exit": [
+          0.503141,
+          0.0,
+          0.364424
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.735193,
+      "id": 58
+    },
+    {
+      "name": "C16+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009712,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.066909,
+          0.115337,
+          0.0
+        ],
+        "entry": [
+          -0.066909,
+          0.120193,
+          0.0
+        ],
+        "exit": [
+          -0.066909,
+          0.11048,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.516909,
+          0.0,
+          0.365337
+        ],
+        "entry": [
+          0.516909,
+          0.0,
+          0.370193
+        ],
+        "exit": [
+          0.516909,
+          0.0,
+          0.36048
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.749262,
+      "id": 59
+    },
+    {
+      "name": "C17+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.009975,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.081632,
+          0.110044,
+          0.0
+        ],
+        "entry": [
+          -0.081632,
+          0.115032,
+          0.0
+        ],
+        "exit": [
+          -0.081632,
+          0.105057,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.531632,
+          0.0,
+          0.360044
+        ],
+        "entry": [
+          0.531632,
+          0.0,
+          0.365032
+        ],
+        "exit": [
+          0.531632,
+          0.0,
+          0.355057
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.765146,
+      "id": 60
+    },
+    {
+      "name": "C18+y",
+      "kind": "cross",
+      "wilson_label": "side",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.01035,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.097085,
+          0.10303,
+          0.0
+        ],
+        "entry": [
+          -0.097085,
+          0.108205,
+          0.0
+        ],
+        "exit": [
+          -0.097085,
+          0.097855,
+          0.0
+        ],
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.547085,
+          0.0,
+          0.35303
+        ],
+        "entry": [
+          0.547085,
+          0.0,
+          0.358205
+        ],
+        "exit": [
+          0.547085,
+          0.0,
+          0.347855
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "arc_position_from_tip": 0.782391,
+      "id": 61
+    },
+    {
+      "name": "M16-throat",
+      "kind": "main",
+      "wilson_label": "9T right",
+      "free": true,
+      "direction_source": "ESTIMATE: 30 deg less steep than the string (limited to 29 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.010463,
+      "drill_angle_from_string_deg": 30.0,
+      "local": {
+        "center": [
+          -0.110348,
+          0.095533,
+          0.0
+        ],
+        "entry": [
+          -0.114878,
+          0.098148,
+          0.0
+        ],
+        "exit": [
+          -0.105817,
+          0.092917,
+          0.0
+        ],
+        "direction": [
+          0.866025,
+          -0.5,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.560348,
+          0.0,
+          0.345533
+        ],
+        "entry": [
+          0.564878,
+          0.0,
+          0.348148
+        ],
+        "exit": [
+          0.555817,
+          0.0,
+          0.342917
+        ],
+        "direction": [
+          -0.866025,
+          0.0,
+          -0.5
+        ]
+      },
+      "arc_position_from_tip": 0.792375,
+      "id": 62
+    },
+    {
+      "name": "C19+y",
+      "kind": "cross",
+      "wilson_label": "8T right",
+      "free": true,
+      "direction_source": "ESTIMATE: 30 deg less steep than the string (limited to 7 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.0093,
+      "drill_angle_from_string_deg": 30.0,
+      "local": {
+        "center": [
+          -0.119078,
+          0.089655,
+          0.0
+        ],
+        "entry": [
+          -0.121403,
+          0.093682,
+          0.0
+        ],
+        "exit": [
+          -0.116753,
+          0.085628,
+          0.0
+        ],
+        "direction": [
+          0.5,
+          -0.866025,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.569078,
+          0.0,
+          0.339655
+        ],
+        "entry": [
+          0.571403,
+          0.0,
+          0.343682
+        ],
+        "exit": [
+          0.566753,
+          0.0,
+          0.335628
+        ],
+        "direction": [
+          -0.5,
+          0.0,
+          -0.866025
+        ]
+      },
+      "arc_position_from_tip": 0.805536,
+      "id": 63
+    },
+    {
+      "name": "M15-throat",
+      "kind": "main",
+      "wilson_label": "7T right",
+      "free": true,
+      "direction_source": "ESTIMATE: a hole parallel to the string would run 3 mm through the throat arm; turned 8 deg toward the frame normal (the diagram shows an angled grommet here)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.013875,
+      "drill_angle_from_string_deg": 8.0,
+      "local": {
+        "center": [
+          -0.133952,
+          0.078261,
+          0.0
+        ],
+        "entry": [
+          -0.140822,
+          0.079226,
+          0.0
+        ],
+        "exit": [
+          -0.127082,
+          0.077295,
+          0.0
+        ],
+        "direction": [
+          0.990268,
+          -0.139173,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.583952,
+          0.0,
+          0.328261
+        ],
+        "entry": [
+          0.590822,
+          0.0,
+          0.329226
+        ],
+        "exit": [
+          0.577082,
+          0.0,
+          0.327295
+        ],
+        "direction": [
+          -0.990268,
+          0.0,
+          -0.139173
+        ]
+      },
+      "arc_position_from_tip": 0.818697,
+      "id": 64
+    },
+    {
+      "name": "M14-throat",
+      "kind": "main",
+      "wilson_label": "6T right",
+      "free": true,
+      "direction_source": "ESTIMATE: 30 deg less steep than the string (limited to 9 deg from the frame normal so neighboring holes do not cross)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.015187,
+      "drill_angle_from_string_deg": 30.0,
+      "local": {
+        "center": [
+          -0.147689,
+          0.066819,
+          0.0
+        ],
+        "entry": [
+          -0.154265,
+          0.070616,
+          0.0
+        ],
+        "exit": [
+          -0.141112,
+          0.063022,
+          0.0
+        ],
+        "direction": [
+          0.866025,
+          -0.5,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.597689,
+          0.0,
+          0.316819
+        ],
+        "entry": [
+          0.604265,
+          0.0,
+          0.320616
+        ],
+        "exit": [
+          0.591112,
+          0.0,
+          0.313022
+        ],
+        "direction": [
+          -0.866025,
+          0.0,
+          -0.5
+        ]
+      },
+      "arc_position_from_tip": 0.838665,
+      "wilson_role": "crosses tie-off (one piece and two piece)",
+      "id": 65
+    },
+    {
+      "name": "M13-throat",
+      "kind": "main",
+      "wilson_label": "5T right",
+      "free": true,
+      "direction_source": "ESTIMATE: a hole parallel to the string would run 14 mm through the throat arm; turned 6 deg toward the throat opening (the diagram shows an angled grommet here)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.014738,
+      "drill_angle_from_string_deg": 6.0,
+      "local": {
+        "center": [
+          -0.15753,
+          0.048765,
+          0.0
+        ],
+        "entry": [
+          -0.164858,
+          0.047995,
+          0.0
+        ],
+        "exit": [
+          -0.150201,
+          0.049535,
+          0.0
+        ],
+        "direction": [
+          0.994522,
+          0.104528,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.60753,
+          0.0,
+          0.298765
+        ],
+        "entry": [
+          0.614858,
+          0.0,
+          0.297995
+        ],
+        "exit": [
+          0.600201,
+          0.0,
+          0.299535
+        ],
+        "direction": [
+          -0.994522,
+          0.0,
+          0.104528
+        ]
+      },
+      "arc_position_from_tip": 0.855003,
+      "id": 66
+    },
+    {
+      "name": "M12-throat",
+      "kind": "main",
+      "wilson_label": "4T right",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.012694,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.162037,
+          0.038774,
+          0.0
+        ],
+        "entry": [
+          -0.168384,
+          0.038774,
+          0.0
+        ],
+        "exit": [
+          -0.15569,
+          0.038774,
+          0.0
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.612037,
+          0.0,
+          0.288774
+        ],
+        "entry": [
+          0.618384,
+          0.0,
+          0.288774
+        ],
+        "exit": [
+          0.60569,
+          0.0,
+          0.288774
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.867256,
+      "id": 67
+    },
+    {
+      "name": "M11-throat",
+      "kind": "main",
+      "wilson_label": "3T right",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.012412,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.16639,
+          0.026159,
+          0.0
+        ],
+        "entry": [
+          -0.172596,
+          0.026159,
+          0.0
+        ],
+        "exit": [
+          -0.160183,
+          0.026159,
+          0.0
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.61639,
+          0.0,
+          0.276159
+        ],
+        "entry": [
+          0.622596,
+          0.0,
+          0.276159
+        ],
+        "exit": [
+          0.610183,
+          0.0,
+          0.276159
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.880417,
+      "id": 68
+    },
+    {
+      "name": "M10-throat",
+      "kind": "main",
+      "wilson_label": "2T right",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.012263,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.168571,
+          0.016071,
+          0.0
+        ],
+        "entry": [
+          -0.174702,
+          0.016071,
+          0.0
+        ],
+        "exit": [
+          -0.16244,
+          0.016071,
+          0.0
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.618571,
+          0.0,
+          0.266071
+        ],
+        "entry": [
+          0.624702,
+          0.0,
+          0.266071
+        ],
+        "exit": [
+          0.61244,
+          0.0,
+          0.266071
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.890855,
+      "id": 69
+    },
+    {
+      "name": "M09-throat",
+      "kind": "main",
+      "wilson_label": "1T right",
+      "free": true,
+      "direction_source": "parallel to the string (Wilson Parallel Drilling, v9 spec)",
+      "position_source": "Wilson 2019 diagram string line (symmetrized), scaled to 98 sq in",
+      "length": 0.01215,
+      "drill_angle_from_string_deg": 0.0,
+      "local": {
+        "center": [
+          -0.16969,
+          0.005394,
+          0.0
+        ],
+        "entry": [
+          -0.175765,
+          0.005394,
+          0.0
+        ],
+        "exit": [
+          -0.163615,
+          0.005394,
+          0.0
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world": {
+        "center": [
+          0.61969,
+          0.0,
+          0.255394
+        ],
+        "entry": [
+          0.625765,
+          0.0,
+          0.255394
+        ],
+        "exit": [
+          0.613615,
+          0.0,
+          0.255394
+        ],
+        "direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "arc_position_from_tip": 0.901746,
+      "id": 70
+    }
+  ]
+}

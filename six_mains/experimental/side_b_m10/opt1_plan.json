@@ -1,0 +1,174 @@
+{
+ "lead_mm": 74.8,
+ "rows": [
+  {
+   "draw_deg": 16.0,
+   "draw_d_mm": 160,
+   "over_z_mm": 60,
+   "samples": 250,
+   "ok": false,
+   "why": "held 75 mm -1.9 mm from racket_col_throat_0232 in F1 flip to up (129/250)",
+   "held_min_mm": -1.9,
+   "held_min_where": [
+    "racket_col_throat_0232",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.9
+  },
+  {
+   "draw_deg": 16.0,
+   "draw_d_mm": 160,
+   "over_z_mm": 90,
+   "samples": 273,
+   "ok": false,
+   "why": "IK in F2 flip to M10 (144/273)",
+   "held_min_mm": 23.2,
+   "held_min_where": [
+    "racket_col_throat_0238",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.9
+  },
+  {
+   "draw_deg": 16.0,
+   "draw_d_mm": 150,
+   "over_z_mm": 60,
+   "samples": 243,
+   "ok": false,
+   "why": "held 75 mm 0.9 mm from racket_col_throat_0230 in F1 flip to up (120/243)",
+   "held_min_mm": 0.9,
+   "held_min_where": [
+    "racket_col_throat_0230",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.8
+  },
+  {
+   "draw_deg": 16.0,
+   "draw_d_mm": 150,
+   "over_z_mm": 90,
+   "samples": 267,
+   "ok": false,
+   "why": "IK in F2 flip to M10 (138/267)",
+   "held_min_mm": 23.2,
+   "held_min_where": [
+    "racket_col_throat_0238",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.8
+  },
+  {
+   "draw_deg": 14.0,
+   "draw_d_mm": 160,
+   "over_z_mm": 60,
+   "samples": 254,
+   "ok": false,
+   "why": "held 75 mm -0.6 mm from racket_col_throat_0230 in F1 flip to up (132/254)",
+   "held_min_mm": -0.6,
+   "held_min_where": [
+    "racket_col_throat_0230",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.9
+  },
+  {
+   "draw_deg": 14.0,
+   "draw_d_mm": 160,
+   "over_z_mm": 90,
+   "samples": 277,
+   "ok": false,
+   "why": "IK in F2 flip to M10 (148/277)",
+   "held_min_mm": 21.3,
+   "held_min_where": [
+    "racket_col_throat_0242",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.9
+  },
+  {
+   "draw_deg": 14.0,
+   "draw_d_mm": 150,
+   "over_z_mm": 60,
+   "samples": 248,
+   "ok": false,
+   "why": "held 75 mm -0.6 mm from racket_col_throat_0230 in F1 flip to up (126/248)",
+   "held_min_mm": -0.6,
+   "held_min_where": [
+    "racket_col_throat_0230",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.9
+  },
+  {
+   "draw_deg": 14.0,
+   "draw_d_mm": 150,
+   "over_z_mm": 90,
+   "samples": 272,
+   "ok": false,
+   "why": "IK in F2 flip to M10 (143/272)",
+   "held_min_mm": 22.2,
+   "held_min_where": [
+    "racket_col_throat_0240",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.9
+  },
+  {
+   "draw_deg": 18.0,
+   "draw_d_mm": 160,
+   "over_z_mm": 60,
+   "samples": 245,
+   "ok": false,
+   "why": "held 75 mm -0.6 mm from racket_col_throat_0230 in F1 flip to up (123/245)",
+   "held_min_mm": -0.6,
+   "held_min_where": [
+    "racket_col_throat_0230",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.9
+  },
+  {
+   "draw_deg": 18.0,
+   "draw_d_mm": 160,
+   "over_z_mm": 90,
+   "samples": 267,
+   "ok": false,
+   "why": "IK in F2 flip to M10 (138/267)",
+   "held_min_mm": 23.2,
+   "held_min_where": [
+    "racket_col_throat_0238",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.9
+  },
+  {
+   "draw_deg": 18.0,
+   "draw_d_mm": 150,
+   "over_z_mm": 60,
+   "samples": 239,
+   "ok": false,
+   "why": "held 75 mm -0.6 mm from racket_col_throat_0230 in F1 flip to up (117/239)",
+   "held_min_mm": -0.6,
+   "held_min_where": [
+    "racket_col_throat_0230",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.8
+  },
+  {
+   "draw_deg": 18.0,
+   "draw_d_mm": 150,
+   "over_z_mm": 90,
+   "samples": 263,
+   "ok": false,
+   "why": "IK in F2 flip to M10 (134/263)",
+   "held_min_mm": 22.2,
+   "held_min_where": [
+    "racket_col_throat_0240",
+    "F1 flip to up"
+   ],
+   "tail_angle_at_M09_in_draw_max_deg": 35.8
+  }
+ ],
+ "ok": null
+}

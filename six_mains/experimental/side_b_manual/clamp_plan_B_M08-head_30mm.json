@@ -1,0 +1,2488 @@
+{
+ "summary": {
+  "checkpoint": "after_S9E.pkl",
+  "spot": [
+   0.1336,
+   -0.0054
+  ],
+  "from_wall_mm": 30.0,
+  "clamp_A": {
+   "rail": 0.0836,
+   "cross": -0.0034,
+   "lift": -0.0
+  },
+  "min": {
+   "B_clampA": [
+    14.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    5.9,
+    [
+     "tf7000_clampB_tower",
+     "racket_col_ring_0112_bottom"
+    ]
+   ],
+   "B_string": [
+    -1.45,
+    [
+     "tf7000_clampB_jaw0",
+     "string_g490"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  "where": {
+   "B_clampA": [
+    "along the rail",
+    0.1336,
+    -0.0054,
+    -0.022
+   ],
+   "B_racket": [
+    "open+lower",
+    0.1526,
+    0.0068,
+    -0.0
+   ],
+   "B_string": [
+    "raise at target",
+    0.1336,
+    -0.0054,
+    -0.0
+   ],
+   "B_robot": [
+    "open+lower",
+    0.1526,
+    0.0068,
+    -0.0
+   ]
+  }
+ },
+ "rows": [
+  {
+   "phase": "open+lower",
+   "rail": 0.1526,
+   "cross": 0.0068,
+   "lift": -0.0,
+   "B_clampA": [
+    33.09,
+    [
+     "tf7000_clampB_base",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "B_racket": [
+    5.9,
+    [
+     "tf7000_clampB_tower",
+     "racket_col_ring_0112_bottom"
+    ]
+   ],
+   "B_string": [
+    1.37,
+    [
+     "tf7000_clampB_jaw0",
+     "string_g89"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "open+lower",
+   "rail": 0.1526,
+   "cross": 0.0068,
+   "lift": -0.0055,
+   "B_clampA": [
+    33.09,
+    [
+     "tf7000_clampB_base",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "B_racket": [
+    6.41,
+    [
+     "tf7000_clampB_head",
+     "racket_col_ring_0114_bottom"
+    ]
+   ],
+   "B_string": [
+    2.08,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g90"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "open+lower",
+   "rail": 0.1526,
+   "cross": 0.0068,
+   "lift": -0.011,
+   "B_clampA": [
+    33.09,
+    [
+     "tf7000_clampB_base",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "B_racket": [
+    7.3,
+    [
+     "tf7000_clampB_jaw1",
+     "racket_col_ring_0114_bottom"
+    ]
+   ],
+   "B_string": [
+    6.86,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g90"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "open+lower",
+   "rail": 0.1526,
+   "cross": 0.0068,
+   "lift": -0.0165,
+   "B_clampA": [
+    33.09,
+    [
+     "tf7000_clampB_base",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "B_racket": [
+    7.3,
+    [
+     "tf7000_clampB_jaw1",
+     "racket_col_ring_0114_bottom"
+    ]
+   ],
+   "B_string": [
+    12.21,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g90"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "open+lower",
+   "rail": 0.1526,
+   "cross": 0.0068,
+   "lift": -0.022,
+   "B_clampA": [
+    33.09,
+    [
+     "tf7000_clampB_base",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "B_racket": [
+    9.26,
+    [
+     "tf7000_clampB_jaw1",
+     "racket_col_ring_0114_bottom"
+    ]
+   ],
+   "B_string": [
+    17.63,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g91"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "across",
+   "rail": 0.1526,
+   "cross": 0.0068,
+   "lift": -0.022,
+   "B_clampA": [
+    33.09,
+    [
+     "tf7000_clampB_base",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "B_racket": [
+    9.26,
+    [
+     "tf7000_clampB_jaw1",
+     "racket_col_ring_0114_bottom"
+    ]
+   ],
+   "B_string": [
+    17.63,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g91"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "across",
+   "rail": 0.1526,
+   "cross": 0.0038,
+   "lift": -0.022,
+   "B_clampA": [
+    33.09,
+    [
+     "tf7000_clampB_base",
+     "tf7000_clampA_carriage"
+    ]
+   ],
+   "B_racket": [
+    9.55,
+    [
+     "tf7000_clampB_jaw1",
+     "racket_col_ring_0113_bottom"
+    ]
+   ],
+   "B_string": [
+    17.27,
+    [
+     "tf7000_clampB_jaw0",
+     "string_g347"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "across",
+   "rail": 0.1526,
+   "cross": 0.0007,
+   "lift": -0.022,
+   "B_clampA": [
+    33.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    9.75,
+    [
+     "tf7000_clampB_jaw1",
+     "racket_col_ring_0112_bottom"
+    ]
+   ],
+   "B_string": [
+    17.19,
+    [
+     "tf7000_clampB_jaw0",
+     "string_g347"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "across",
+   "rail": 0.1526,
+   "cross": -0.0023,
+   "lift": -0.022,
+   "B_clampA": [
+    33.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    9.66,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0108"
+    ]
+   ],
+   "B_string": [
+    17.2,
+    [
+     "tf7000_clampB_jaw0",
+     "string_g347"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "across",
+   "rail": 0.1526,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    33.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    9.42,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.21,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g347"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1526,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    33.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    9.42,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.21,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g347"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1523,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    32.68,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    9.67,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.24,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g347"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1519,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    32.37,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    9.92,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.28,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1516,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    32.05,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    10.18,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.31,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1513,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    31.73,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    10.44,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.33,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.151,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    31.42,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    10.71,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.36,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1507,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    31.1,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    10.97,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.39,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1504,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    30.78,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    11.24,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.42,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.15,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    30.47,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    11.52,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.45,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1497,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    30.15,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    11.79,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.48,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1494,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    29.83,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    12.06,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.51,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1491,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    29.52,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    12.34,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.54,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1488,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    29.2,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    12.62,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.57,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1485,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    28.88,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    12.9,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.6,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1481,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    28.57,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    13.18,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.63,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1478,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    28.25,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    13.47,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.66,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1475,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    27.93,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    13.75,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.69,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g348"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1472,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    27.62,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    14.04,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.71,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1469,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    27.3,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    14.33,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.73,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1466,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    26.98,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    14.61,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.76,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1462,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    26.67,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    14.9,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.78,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1459,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    26.35,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    15.19,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.8,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1456,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    26.03,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    15.48,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.82,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1453,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    25.72,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    15.78,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.85,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.145,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    25.4,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    16.07,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.87,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1447,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    25.08,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    16.36,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.89,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1443,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    24.77,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    16.66,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.91,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.144,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    24.45,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    16.95,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.94,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1437,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    24.13,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    17.25,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.96,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1434,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    23.82,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    17.55,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    17.98,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1431,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    23.5,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    17.84,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.0,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1428,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    23.18,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    18.14,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.03,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g349"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1424,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    22.87,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    18.44,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.05,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1421,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    22.55,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    18.74,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.07,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1418,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    22.23,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    19.04,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.09,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1415,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    21.92,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    19.33,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.12,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1412,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    21.6,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    19.63,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.14,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1409,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    21.28,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    19.94,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.16,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1405,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    20.97,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    20.24,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.18,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1402,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    20.65,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    20.54,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.21,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1399,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    20.33,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    20.84,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.23,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1396,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    20.02,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    21.14,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.25,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1393,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    19.7,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    21.44,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.27,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.139,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    19.38,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    21.75,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.29,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1386,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    19.07,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    22.05,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.32,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1383,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    18.75,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    22.35,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.34,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.138,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    18.43,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    22.66,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.36,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g350"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1377,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    18.12,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    22.96,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.38,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1374,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    17.8,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    23.26,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.4,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1371,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    17.48,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    23.57,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.42,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1367,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    17.17,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    23.87,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.43,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1364,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    16.85,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    24.18,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.45,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1361,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    16.53,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    24.48,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.47,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1358,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    16.22,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    24.79,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.48,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1355,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    15.9,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    25.09,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.5,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1352,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    15.58,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    25.4,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.52,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1348,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    15.27,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    25.7,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.53,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1345,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    14.95,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    26.01,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.55,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1342,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    14.63,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    26.32,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.57,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1339,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    14.32,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    26.62,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.59,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "along the rail",
+   "rail": 0.1336,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    14.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    26.93,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.6,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "raise at target",
+   "rail": 0.1336,
+   "cross": -0.0054,
+   "lift": -0.022,
+   "B_clampA": [
+    14.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    26.93,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    18.6,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "raise at target",
+   "rail": 0.1336,
+   "cross": -0.0054,
+   "lift": -0.0183,
+   "B_clampA": [
+    14.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    26.4,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    14.94,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "raise at target",
+   "rail": 0.1336,
+   "cross": -0.0054,
+   "lift": -0.0147,
+   "B_clampA": [
+    14.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    26.32,
+    [
+     "tf7000_clampB_jaw0",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    11.28,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "raise at target",
+   "rail": 0.1336,
+   "cross": -0.0054,
+   "lift": -0.011,
+   "B_clampA": [
+    14.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    26.19,
+    [
+     "tf7000_clampB_head",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    7.62,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g351"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "raise at target",
+   "rail": 0.1336,
+   "cross": -0.0054,
+   "lift": -0.0073,
+   "B_clampA": [
+    14.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    25.5,
+    [
+     "tf7000_clampB_head",
+     "racket_col_ring_0107_bottom"
+    ]
+   ],
+   "B_string": [
+    3.97,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g352"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "raise at target",
+   "rail": 0.1336,
+   "cross": -0.0054,
+   "lift": -0.0037,
+   "B_clampA": [
+    14.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    25.07,
+    [
+     "tf7000_clampB_tower",
+     "racket_col_ring_0109_bottom"
+    ]
+   ],
+   "B_string": [
+    0.39,
+    [
+     "tf7000_clampB_jaw1",
+     "string_g352"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  },
+  {
+   "phase": "raise at target",
+   "rail": 0.1336,
+   "cross": -0.0054,
+   "lift": -0.0,
+   "B_clampA": [
+    14.0,
+    [
+     "tf7000_clampB_carriage",
+     "tf7000_clampA_base"
+    ]
+   ],
+   "B_racket": [
+    24.96,
+    [
+     "tf7000_clampB_tower",
+     "racket_col_ring_0109_bottom"
+    ]
+   ],
+   "B_string": [
+    -1.45,
+    [
+     "tf7000_clampB_jaw0",
+     "string_g490"
+    ]
+   ],
+   "B_robot": [
+    50.0,
+    null
+   ]
+  }
+ ]
+}

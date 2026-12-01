@@ -1,0 +1,57 @@
+continuing from the saved state after step B14 (t = 471.7 s)
+  ok   step B15: take the slack out of the 2nd throat loop and the head link
+        {"step": "B15", "name": "take the slack out of the 2nd throat loop and the head link", "t_start": 471.72, "loops_before": {"throat_loop_M08_M07": {"length_mm": 265.7, "reaches_out_mm": 65.8, "highest_above_string_plane_mm": 13.0}, "head_link_M08_M09": {"length_mm": 529.2, "reaches_out_mm": 220.2, "highest_above_string_plane_mm": 2.8}, "throat_loop_M09_M10": {"length_mm": 164.6, "reaches_out_mm": 107.4, "highest_above_string_plane_mm": 28.0}}, "tip_out_of_M10_head_after_release_mm": 14.0, "grips": [{"grip_force_N": {"left": 30.0, "right": 30.0}, "grip_off_M10_axis_before_mm": 5.13, "slip_in_grip_mm": 3.42, "string_drawn_out_through_M10_head_mm": 275.6}, {"grip_force_N": {"left": 30.0, "right"
+  ok   step B16: release and check the four mains
+        {"step": "B16", "name": "release and check the four mains", "t_start": 586.6, "end_A_out_of_M07_head_mm": 14.8, "end_B_out_of_M10_head_mm": 395.0, "max_offset_from_hole_axis_mm": {"M07-head": 1.36, "M07-throat": 1.907, "M08-throat": 1.862, "M08-head": 1.879, "M09-head": 1.889, "M09-throat": 1.637, "M10-throat": 1.809, "M10-head": 1.709}, "hole_positions_along_string_from_end_A_mm": {"M07-head": 21.6, "M07-throat": 359.9, "M08-throat": 634.8, "M08-head": 976.4, "M09-head": 1186.6, "M09-throat": 1527.5, "M10-throat": 1659.5, "M10-head": 1997.7}, "loops": {"throat_loop_M08_M07": {"length_mm": 263.4, "reaches_out_mm": -122.0, "highest_above_string_plane_mm": -0.1}, "head_link_M08_M09": {"length_
+{
+ "four_central_mains_complete": true,
+ "steps_ok": 34,
+ "steps_total": 34,
+ "string_runs_through_the_eight_holes_in_order": true,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "right_finger touches the string 2090 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "pull across M07",
+   "t": 149.69,
+   "piece": 418
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.0006253226273883376,
+  "where": "fingers open",
+  "t": 268.73,
+  "pos": [
+   -0.0031,
+   0.1758,
+   1.0437
+  ],
+  "value_mm": 0.625
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.00034358545959481824,
+  "where": "insert into M07-throat: slide back along the string (open)",
+  "t": 122.15,
+  "part": "tf7000_clampA_jaw1",
+  "value_mm": 0.344
+ },
+ "number_of_grasps": 26,
+ "simulated_seconds": 593.2,
+ "string": {
+  "pieces": 480,
+  "length_m": 2.4,
+  "piece_length_mm": 5.0
+ },
+ "setup": {
+  "machine": "TF7000 (stringing_machine/)",
+  "turntable_deg": 270.0,
+  "string_plane_height_m": 1.045,
+  "robot_base": [
+   -0.3,
+   0.1
+  ],
+  "clamps": "A on M07 11 mm inside the throat (end A), later on M10 11 mm inside the throat (end B); B on M09 11 mm inside the head (holds end B), later on M07 60 mm inside the throat (holds end A's side)"
+ }
+}
+wall time 795 s

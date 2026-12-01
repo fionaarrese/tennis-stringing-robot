@@ -1,0 +1,83 @@
+{
+ "park_collisions": {
+  "1": null,
+  "2": null
+ },
+ "ua": 1.6,
+ "ua2": -1.8,
+ "geometry": {
+  "rounded_pieces": 34,
+  "m12_grommet": {
+   "bore_d_mm": 2.2,
+   "wall_mm": 0.9,
+   "head_tube_r_mm": 0.7,
+   "head_ring_r_mm": 1.985,
+   "head_proud_mm": 1.52,
+   "exit_tube_r_mm": 0.45,
+   "axis_to_normal_deg": 21.8
+  },
+  "strip_top_local_W_mm": -2.7,
+  "wall_local_W_mm": -3.5
+ },
+ "penetration_min_dist_mm": {
+  "ss": -0.084,
+  "racket": 9.0,
+  "grommet": -0.021,
+  "robot": 9.0,
+  "where": {
+   "grommet": [
+    "grommet_m12_barrel0",
+    "anchor_g24",
+    [
+     4.91,
+     0.02,
+     -2.5
+    ]
+   ],
+   "ss": [
+    "tail_g12",
+    "anchor_g18",
+    [
+     -5.19,
+     0.39,
+     -1.44
+    ]
+   ]
+  }
+ },
+ "topology": [
+  "T-",
+  "T-",
+  "A-",
+  "A+",
+  "T-",
+  "T+",
+  "T-",
+  "A-",
+  "A+",
+  "T+",
+  "T+",
+  "T+"
+ ],
+ "tail_tail_gap_mm": 0.25,
+ "tail_anchor_gap_mm": -0.083,
+ "frame_gap_mm": 0.672,
+ "frame_gap_geom": "tail_g10",
+ "overlaps_t0": [
+  [
+   "grommet_m12_barrel0",
+   "anchor_g24",
+   0.021
+  ],
+  [
+   "tail_g12",
+   "anchor_g18",
+   0.084
+  ]
+ ],
+ "tip_local_mm": [
+  52.0,
+  -29.1,
+  241.1
+ ]
+}

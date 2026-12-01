@@ -1,0 +1,8 @@
+10 cantilever {'tip_sag_mm': 33.47, 'uniform_beam_theory_mm': 32.81, 'ratio_to_theory': 1.02, 'swing_last_4s_mm': np.float64(71.72)}
+10 loop {'stopped_because': 'pull reached 1 N', 'final': {'t': 1.75, 'drawn_mm': 3.7, 'pull_N': 9.499, 'loop_length_mm': 120.0, 'reaches_out_mm': 49.5, 'height_mm': 13.1, 'max_bend_deg': 20.8}, 'deepest_string_frame_overlap_mm': 2.601, 'computing_s_per_simulated_s': 1.43, 'pieces': 69} (9 s)
+5 cantilever {'tip_sag_mm': 32.32, 'uniform_beam_theory_mm': 32.81, 'ratio_to_theory': 0.985, 'swing_last_4s_mm': np.float64(64.78)}
+5 loop {'stopped_because': 'pull reached 1 N', 'final': {'t': 1.75, 'drawn_mm': 3.7, 'pull_N': 13.964, 'loop_length_mm': 125.0, 'reaches_out_mm': 49.0, 'height_mm': 18.9, 'max_bend_deg': 23.1}, 'deepest_string_frame_overlap_mm': 1.232, 'computing_s_per_simulated_s': 1.2, 'pieces': 69} (8 s)
+5c cantilever {'tip_sag_mm': 37.99, 'uniform_beam_theory_mm': 32.81, 'ratio_to_theory': 1.158, 'swing_last_4s_mm': np.float64(79.82)}
+5c loop {'stopped_because': 'pull reached 1 N', 'final': {'t': 1.75, 'drawn_mm': 3.7, 'pull_N': 14.327, 'loop_length_mm': 125.0, 'reaches_out_mm': 48.2, 'height_mm': 17.8, 'max_bend_deg': 22.3}, 'deepest_string_frame_overlap_mm': 1.397, 'computing_s_per_simulated_s': 1.22, 'pieces': 69} (8 s)
+10c cantilever {'tip_sag_mm': 37.7, 'uniform_beam_theory_mm': 32.81, 'ratio_to_theory': 1.149, 'swing_last_4s_mm': np.float64(79.77)}
+10c loop {'stopped_because': 'pull reached 1 N', 'final': {'t': 1.75, 'drawn_mm': 3.7, 'pull_N': 9.226, 'loop_length_mm': 120.0, 'reaches_out_mm': 49.5, 'height_mm': 14.0, 'max_bend_deg': 20.8}, 'deepest_string_frame_overlap_mm': 2.691, 'computing_s_per_simulated_s': 1.19, 'pieces': 69} (9 s)

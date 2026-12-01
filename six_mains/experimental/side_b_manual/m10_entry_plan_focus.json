@@ -1,0 +1,2288 @@
+{
+ "checkpoint": "side_b_manual/after_T10B_branch1",
+ "lead_mm": 75.1,
+ "M10_throat": {
+  "entry_mm": [
+   16.1,
+   174.7,
+   1045.0
+  ],
+  "dir": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "length_mm": 12.26,
+  "min_width_in_plane_mm": 4.0,
+  "min_height_mm": 4.0,
+  "rays": [
+   {
+    "depth_mm": 0.3,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 32.05,
+    "-side_geom": "racket_col_throat_0310",
+    "up": 2.0,
+    "up_geom": "racket_col_throat_0311_top",
+    "down": 2.0,
+    "down_geom": "racket_col_throat_0311_bottom"
+   },
+   {
+    "depth_mm": 1.3,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0218_mid1",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 2.2,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0218_mid1",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 3.2,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0217_mid0",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 4.2,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0217_mid0",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 5.2,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0217_mid0",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 6.1,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0217_mid0",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 7.1,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0217_mid0",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 8.1,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0217_mid0",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 9.0,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0217_mid0",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 10.0,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0217_mid0",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 11.0,
+    "+side": 2.0,
+    "+side_geom": "racket_col_ring_0218_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0217_mid0",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   },
+   {
+    "depth_mm": 12.0,
+    "+side": 34.14,
+    "+side_geom": "racket_col_ring_0004_mid0",
+    "-side": 2.0,
+    "-side_geom": "racket_col_ring_0217_mid0",
+    "up": 2.0,
+    "up_geom": "racket_col_ring_0218_top",
+    "down": 2.0,
+    "down_geom": "racket_col_ring_0218_bottom"
+   }
+  ],
+  "axis_offset_from_channel_centre_mm": [
+   0.08,
+   0.0
+  ],
+  "straight_pass_deg_vertical": 12.64,
+  "straight_pass_deg_in_plane": 12.64,
+  "aim_rule_0.5mm_deg_vertical": 10.4,
+  "aim_rule_0.5mm_deg_in_plane": 10.4
+ },
+ "clamp_A_jaw_centre_mm": [
+  16.1,
+  151.4,
+  1045.0
+ ],
+ "clamp_A_jaw_centre_from_inner_end_mm": 11.0,
+ "tip_target_depth_mm": 41.3,
+ "clamp_A_jaw_z_range_mm": [
+  1039.0,
+  1051.0
+ ],
+ "clamp_A_jaw_gap_mm": 4.25,
+ "string_lines": [
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "band_vertical_mm": 1.244,
+   "band_in_plane_mm": 2.215,
+   "aim_rule_ok": true,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     0.56,
+     "racket_col_throat_0311_top",
+     29
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     30
+    ],
+    "TF7000_other": [
+     19.653,
+     "tf7000_pad_throat_L",
+     -5
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -4.29
+   }
+  },
+  {
+   "tv": 7.0,
+   "th": 0.0,
+   "band_vertical_mm": 1.244,
+   "band_in_plane_mm": 2.75,
+   "aim_rule_ok": true,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     -0.247,
+     "racket_col_throat_0260",
+     -6
+    ],
+    "TF7000_clampA": [
+     1.42,
+     "tf7000_clampA_jaw0",
+     35
+    ],
+    "TF7000_other": [
+     17.378,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": 0.08,
+    "up": -4.29
+   }
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "band_vertical_mm": 1.136,
+   "band_in_plane_mm": 2.215,
+   "aim_rule_ok": true,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     0.501,
+     "racket_col_throat_0311_top",
+     16
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     27
+    ],
+    "TF7000_other": [
+     20.178,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -4.61
+   }
+  },
+  {
+   "tv": 7.5,
+   "th": 0.0,
+   "band_vertical_mm": 1.136,
+   "band_in_plane_mm": 2.75,
+   "aim_rule_ok": true,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     0.031,
+     "racket_col_throat_0260",
+     -6
+    ],
+    "TF7000_clampA": [
+     1.42,
+     "tf7000_clampA_jaw0",
+     35
+    ],
+    "TF7000_other": [
+     17.974,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": 0.08,
+    "up": -4.61
+   }
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "band_vertical_mm": 1.027,
+   "band_in_plane_mm": 2.215,
+   "aim_rule_ok": true,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     0.442,
+     "racket_col_throat_0311_top",
+     33
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     35
+    ],
+    "TF7000_other": [
+     20.712,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -4.92
+   }
+  },
+  {
+   "tv": 8.0,
+   "th": 0.0,
+   "band_vertical_mm": 1.027,
+   "band_in_plane_mm": 2.75,
+   "aim_rule_ok": true,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     0.453,
+     "racket_col_throat_0311_top",
+     29
+    ],
+    "TF7000_clampA": [
+     1.42,
+     "tf7000_clampA_jaw0",
+     35
+    ],
+    "TF7000_other": [
+     18.578,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": 0.08,
+    "up": -4.92
+   }
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "band_vertical_mm": 0.808,
+   "band_in_plane_mm": 2.215,
+   "aim_rule_ok": true,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     0.324,
+     "racket_col_throat_0311_top",
+     41
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     27
+    ],
+    "TF7000_other": [
+     21.809,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -5.54
+   }
+  },
+  {
+   "tv": 9.0,
+   "th": 0.0,
+   "band_vertical_mm": 0.808,
+   "band_in_plane_mm": 2.75,
+   "aim_rule_ok": true,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     0.336,
+     "racket_col_throat_0311_top",
+     3
+    ],
+    "TF7000_clampA": [
+     1.42,
+     "tf7000_clampA_jaw0",
+     35
+    ],
+    "TF7000_other": [
+     19.805,
+     "tf7000_pad_throat_L",
+     -5
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": 0.08,
+    "up": -5.54
+   }
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "band_vertical_mm": 0.588,
+   "band_in_plane_mm": 2.215,
+   "aim_rule_ok": true,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     0.205,
+     "racket_col_throat_0311_top",
+     34
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     28
+    ],
+    "TF7000_other": [
+     22.938,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -6.17
+   }
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "band_vertical_mm": 0.588,
+   "band_in_plane_mm": 2.75,
+   "aim_rule_ok": true,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     0.218,
+     "racket_col_throat_0311_top",
+     31
+    ],
+    "TF7000_clampA": [
+     1.42,
+     "tf7000_clampA_jaw0",
+     35
+    ],
+    "TF7000_other": [
+     21.05,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": 0.08,
+    "up": -6.17
+   }
+  },
+  {
+   "tv": 12.0,
+   "th": -2.5,
+   "band_vertical_mm": 0.144,
+   "band_in_plane_mm": 2.215,
+   "aim_rule_ok": false,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     -0.033,
+     "racket_col_throat_0311_top",
+     12
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     28
+    ],
+    "TF7000_other": [
+     25.127,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -7.45
+   }
+  },
+  {
+   "tv": 12.0,
+   "th": 0.0,
+   "band_vertical_mm": 0.144,
+   "band_in_plane_mm": 2.75,
+   "aim_rule_ok": false,
+   "straight_pass": true,
+   "min_clear_mm": {
+    "racket": [
+     -0.017,
+     "racket_col_throat_0311_top",
+     15
+    ],
+    "TF7000_clampA": [
+     0.87,
+     "tf7000_clampA_head",
+     35
+    ],
+    "TF7000_other": [
+     23.323,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw_centre_mm": {
+    "along": 18.0,
+    "side": 0.08,
+    "up": -7.45
+   }
+  }
+ ],
+ "hand": [
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "roll": -60,
+   "ok": false,
+   "blocked": "start pose: (87, 'link3 hits the TF7000 part pad_side_R')"
+  },
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "roll": -45,
+   "ok": false,
+   "blocked": "start pose: (87, 'link3 hits the TF7000 part post_side_R')"
+  },
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "roll": -30,
+   "ok": false,
+   "blocked": "start pose: (87, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "roll": -15,
+   "ok": true,
+   "approach": {
+    "along_line_50": false,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.2
+  },
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "roll": 0,
+   "ok": false,
+   "blocked": "start pose: (87, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "roll": 15,
+   "ok": false,
+   "blocked": "start pose: (87, 'link4 hits the TF7000 part bar')"
+  },
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "roll": 30,
+   "ok": false,
+   "blocked": "start pose: (87, 'right finger hits the racket frame')"
+  },
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "roll": 45,
+   "ok": false,
+   "blocked": "start pose: (87, 'right finger hits the racket frame')"
+  },
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "roll": 60,
+   "ok": false,
+   "blocked": "start pose: (87, 'right finger hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": -60,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the TF7000 part pad_side_R')"
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": -45,
+   "ok": true,
+   "approach": {
+    "along_line_50": false,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.1
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": -30,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": -15,
+   "ok": true,
+   "approach": {
+    "along_line_50": false,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.1
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": 0,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": 15,
+   "ok": false,
+   "blocked": "start pose: (86, 'link4 hits the TF7000 part bar')"
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": 30,
+   "ok": false,
+   "blocked": "start pose: (86, 'right finger hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": 45,
+   "ok": false,
+   "blocked": "start pose: (86, 'right finger hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": 60,
+   "ok": false,
+   "blocked": "push: (56, 'IK')"
+  },
+  {
+   "tv": 7.5,
+   "th": 0.0,
+   "roll": -60,
+   "ok": false,
+   "blocked": "start pose: (87, 'link3 hits the TF7000 part post_side_R')"
+  },
+  {
+   "tv": 7.5,
+   "th": 0.0,
+   "roll": -45,
+   "ok": false,
+   "blocked": "start pose: (87, 'link3 hits the TF7000 part post_side_R')"
+  },
+  {
+   "tv": 7.5,
+   "th": 0.0,
+   "roll": -30,
+   "ok": false,
+   "blocked": "start pose: (87, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": 0.0,
+   "roll": -15,
+   "ok": false,
+   "blocked": "start pose: (87, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": 0.0,
+   "roll": 0,
+   "ok": false,
+   "blocked": "start pose: (87, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": 0.0,
+   "roll": 15,
+   "ok": false,
+   "blocked": "start pose: (87, 'link4 hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": 0.0,
+   "roll": 30,
+   "ok": false,
+   "blocked": "start pose: (87, 'left finger hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": 0.0,
+   "roll": 45,
+   "ok": false,
+   "blocked": "start pose: (87, 'left finger hits the racket frame')"
+  },
+  {
+   "tv": 7.5,
+   "th": 0.0,
+   "roll": 60,
+   "ok": false,
+   "blocked": "start pose: (87, 'left finger hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": -60,
+   "ok": false,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": false,
+   "retreat_blocked": "wide open",
+   "pad_end_out_of_entry_mm": 33.0
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": -45,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.0
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": -30,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": -15,
+   "ok": true,
+   "approach": {
+    "along_line_50": false,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.0
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": 0,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": 15,
+   "ok": false,
+   "blocked": "start pose: (86, 'link4 hits the TF7000 part bar')"
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": 30,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.0
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": 45,
+   "ok": false,
+   "blocked": "push: (41, 'hand hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": 60,
+   "ok": false,
+   "blocked": "push: (56, 'IK')"
+  },
+  {
+   "tv": 8.0,
+   "th": 0.0,
+   "roll": -60,
+   "ok": false,
+   "blocked": "start pose: (86, 'right finger hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": 0.0,
+   "roll": -45,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the TF7000 part post_side_R')"
+  },
+  {
+   "tv": 8.0,
+   "th": 0.0,
+   "roll": -30,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": 0.0,
+   "roll": -15,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": 0.0,
+   "roll": 0,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": 0.0,
+   "roll": 15,
+   "ok": false,
+   "blocked": "start pose: (86, 'link4 hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": 0.0,
+   "roll": 30,
+   "ok": false,
+   "blocked": "start pose: (86, 'left finger hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": 0.0,
+   "roll": 45,
+   "ok": false,
+   "blocked": "start pose: (86, 'left finger hits the racket frame')"
+  },
+  {
+   "tv": 8.0,
+   "th": 0.0,
+   "roll": 60,
+   "ok": false,
+   "blocked": "start pose: (86, 'left finger hits the racket frame')"
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": -60,
+   "ok": false,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": false,
+   "retreat_blocked": "wide open",
+   "pad_end_out_of_entry_mm": 32.8
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": -45,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.8
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": -30,
+   "ok": false,
+   "blocked": "push: (81, 'IK')"
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": -15,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.8
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": 0,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.8
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": 15,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.8
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": 30,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.8
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": 45,
+   "ok": false,
+   "blocked": "push: (41, 'hand hits the racket frame')"
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": 60,
+   "ok": false,
+   "blocked": "push: (56, 'hand hits the racket frame')"
+  },
+  {
+   "tv": 9.0,
+   "th": 0.0,
+   "roll": -60,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the TF7000 part post_side_R')"
+  },
+  {
+   "tv": 9.0,
+   "th": 0.0,
+   "roll": -45,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the TF7000 part post_side_R')"
+  },
+  {
+   "tv": 9.0,
+   "th": 0.0,
+   "roll": -30,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 9.0,
+   "th": 0.0,
+   "roll": -15,
+   "ok": false,
+   "blocked": "start pose: (86, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 9.0,
+   "th": 0.0,
+   "roll": 0,
+   "ok": false,
+   "blocked": "push: (81, 'right finger hits the racket frame')"
+  },
+  {
+   "tv": 9.0,
+   "th": 0.0,
+   "roll": 15,
+   "ok": false,
+   "blocked": "start pose: (86, 'link4 hits the racket frame')"
+  },
+  {
+   "tv": 9.0,
+   "th": 0.0,
+   "roll": 30,
+   "ok": false,
+   "blocked": "start pose: (86, 'link4 hits the racket frame')"
+  },
+  {
+   "tv": 9.0,
+   "th": 0.0,
+   "roll": 45,
+   "ok": false,
+   "blocked": "start pose: (86, 'left finger hits the racket frame')"
+  },
+  {
+   "tv": 9.0,
+   "th": 0.0,
+   "roll": 60,
+   "ok": false,
+   "blocked": "start pose: (86, 'left finger hits the racket frame')"
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": -60,
+   "ok": false,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": false,
+   "retreat_blocked": "wide open",
+   "pad_end_out_of_entry_mm": 32.6
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": -45,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.6
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": -30,
+   "ok": false,
+   "blocked": "push: (86, 'link3 hits the racket frame')"
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": -15,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.6
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": 0,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.6
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": 15,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.6
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": 30,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.6
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": 45,
+   "ok": false,
+   "blocked": "push: (41, 'hand hits the racket frame')"
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": 60,
+   "ok": false,
+   "blocked": "push: (56, 'hand hits the racket frame')"
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": -60,
+   "ok": false,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": false,
+   "retreat_blocked": "wide open",
+   "pad_end_out_of_entry_mm": 32.7
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": -45,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.7
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": -30,
+   "ok": false,
+   "blocked": "push: (81, 'IK')"
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": -15,
+   "ok": false,
+   "blocked": "push: (76, 'right finger hits the racket frame')"
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": 0,
+   "ok": false,
+   "blocked": "push: (76, 'right finger hits the racket frame')"
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": 15,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.7
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": 30,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.7
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": 45,
+   "ok": false,
+   "blocked": "push: (41, 'hand hits the racket frame')"
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": 60,
+   "ok": false,
+   "blocked": "push: (76, 'left finger hits the racket frame')"
+  }
+ ],
+ "feasible": [
+  {
+   "tv": 7.0,
+   "th": -2.5,
+   "roll": -15,
+   "ok": true,
+   "approach": {
+    "along_line_50": false,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.2,
+   "band_v": 1.244,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.56,
+     "racket_col_throat_0311_top",
+     29
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     30
+    ],
+    "TF7000_other": [
+     19.653,
+     "tf7000_pad_throat_L",
+     -5
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -4.29
+   }
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": -45,
+   "ok": true,
+   "approach": {
+    "along_line_50": false,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.1,
+   "band_v": 1.136,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.501,
+     "racket_col_throat_0311_top",
+     16
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     27
+    ],
+    "TF7000_other": [
+     20.178,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -4.61
+   }
+  },
+  {
+   "tv": 7.5,
+   "th": -2.5,
+   "roll": -15,
+   "ok": true,
+   "approach": {
+    "along_line_50": false,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.1,
+   "band_v": 1.136,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.501,
+     "racket_col_throat_0311_top",
+     16
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     27
+    ],
+    "TF7000_other": [
+     20.178,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -4.61
+   }
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": -45,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.0,
+   "band_v": 1.027,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.442,
+     "racket_col_throat_0311_top",
+     33
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     35
+    ],
+    "TF7000_other": [
+     20.712,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -4.92
+   }
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": -15,
+   "ok": true,
+   "approach": {
+    "along_line_50": false,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.0,
+   "band_v": 1.027,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.442,
+     "racket_col_throat_0311_top",
+     33
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     35
+    ],
+    "TF7000_other": [
+     20.712,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -4.92
+   }
+  },
+  {
+   "tv": 8.0,
+   "th": -2.5,
+   "roll": 30,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 33.0,
+   "band_v": 1.027,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.442,
+     "racket_col_throat_0311_top",
+     33
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     35
+    ],
+    "TF7000_other": [
+     20.712,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -4.92
+   }
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": -45,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.8,
+   "band_v": 0.808,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.324,
+     "racket_col_throat_0311_top",
+     41
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     27
+    ],
+    "TF7000_other": [
+     21.809,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -5.54
+   }
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": -15,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.8,
+   "band_v": 0.808,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.324,
+     "racket_col_throat_0311_top",
+     41
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     27
+    ],
+    "TF7000_other": [
+     21.809,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -5.54
+   }
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": 0,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.8,
+   "band_v": 0.808,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.324,
+     "racket_col_throat_0311_top",
+     41
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     27
+    ],
+    "TF7000_other": [
+     21.809,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -5.54
+   }
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": 15,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.8,
+   "band_v": 0.808,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.324,
+     "racket_col_throat_0311_top",
+     41
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     27
+    ],
+    "TF7000_other": [
+     21.809,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -5.54
+   }
+  },
+  {
+   "tv": 9.0,
+   "th": -2.5,
+   "roll": 30,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.8,
+   "band_v": 0.808,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.324,
+     "racket_col_throat_0311_top",
+     41
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     27
+    ],
+    "TF7000_other": [
+     21.809,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -5.54
+   }
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": -45,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.6,
+   "band_v": 0.588,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.205,
+     "racket_col_throat_0311_top",
+     34
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     28
+    ],
+    "TF7000_other": [
+     22.938,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -6.17
+   }
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": -15,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.6,
+   "band_v": 0.588,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.205,
+     "racket_col_throat_0311_top",
+     34
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     28
+    ],
+    "TF7000_other": [
+     22.938,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -6.17
+   }
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": 0,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.6,
+   "band_v": 0.588,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.205,
+     "racket_col_throat_0311_top",
+     34
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     28
+    ],
+    "TF7000_other": [
+     22.938,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -6.17
+   }
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": 15,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.6,
+   "band_v": 0.588,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.205,
+     "racket_col_throat_0311_top",
+     34
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     28
+    ],
+    "TF7000_other": [
+     22.938,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -6.17
+   }
+  },
+  {
+   "tv": 10.0,
+   "th": -2.5,
+   "roll": 30,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.6,
+   "band_v": 0.588,
+   "band_h": 2.215,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.205,
+     "racket_col_throat_0311_top",
+     34
+    ],
+    "TF7000_clampA": [
+     0.7,
+     "tf7000_clampA_jaw1",
+     28
+    ],
+    "TF7000_other": [
+     22.938,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": -1.45,
+    "up": -6.17
+   }
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": -45,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.7,
+   "band_v": 0.588,
+   "band_h": 2.75,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.218,
+     "racket_col_throat_0311_top",
+     31
+    ],
+    "TF7000_clampA": [
+     1.42,
+     "tf7000_clampA_jaw0",
+     35
+    ],
+    "TF7000_other": [
+     21.05,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": 0.08,
+    "up": -6.17
+   }
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": 15,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.7,
+   "band_v": 0.588,
+   "band_h": 2.75,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.218,
+     "racket_col_throat_0311_top",
+     31
+    ],
+    "TF7000_clampA": [
+     1.42,
+     "tf7000_clampA_jaw0",
+     35
+    ],
+    "TF7000_other": [
+     21.05,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": 0.08,
+    "up": -6.17
+   }
+  },
+  {
+   "tv": 10.0,
+   "th": 0.0,
+   "roll": 30,
+   "ok": true,
+   "approach": {
+    "along_line_50": true,
+    "above_50": true
+   },
+   "retreat": true,
+   "retreat_blocked": null,
+   "pad_end_out_of_entry_mm": 32.7,
+   "band_v": 0.588,
+   "band_h": 2.75,
+   "aim_rule_ok": true,
+   "min_clear_mm": {
+    "racket": [
+     0.218,
+     "racket_col_throat_0311_top",
+     31
+    ],
+    "TF7000_clampA": [
+     1.42,
+     "tf7000_clampA_jaw0",
+     35
+    ],
+    "TF7000_other": [
+     21.05,
+     "tf7000_pad_throat_L",
+     -6
+    ],
+    "robot": [
+     1000.0,
+     null,
+     null
+    ],
+    "other": [
+     1000.0,
+     null,
+     null
+    ]
+   },
+   "tip_end_vs_jaw": {
+    "along": 18.0,
+    "side": 0.08,
+    "up": -6.17
+   }
+  }
+ ],
+ "wall_s": 142
+}

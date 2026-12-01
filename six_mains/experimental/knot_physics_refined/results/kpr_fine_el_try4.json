@@ -1,0 +1,101 @@
+{
+ "variant": "fine_el",
+ "init": {
+  "variant": "fine_el",
+  "tail_pieces": 127,
+  "tail_length_mm": 404.0,
+  "piece_lengths_mm": [
+   1.5,
+   5.0
+  ],
+  "fine_pieces": 66,
+  "anchor_pieces": 39,
+  "tail_inertial_mass_g": 294.39,
+  "tail_net_weight_g": 0.863,
+  "real_weight_g_(1380 kg/m3, cylinder)": 0.684,
+  "joint_stiffness_Nm_per_rad": [
+   0.0959,
+   0.3196
+  ],
+  "EI_check_k_times_lmean": 0.0,
+  "max_bend_deg": 69.2,
+  "M_p_Nm": 0.0358,
+  "tau_kv_ms": 2.086,
+  "topology": [
+   "T-",
+   "A-",
+   "A+",
+   "T+"
+  ],
+  "tail_tail_gap_mm": 0.25,
+  "tail_anchor_gap_mm": 0.402,
+  "frame_gap_mm": 1.038,
+  "frame_gap_geom": "tail_g33",
+  "overlaps_at_t0": [],
+  "max_elastic_moment_Nm_t0": 0.3857
+ },
+ "completed": false,
+ "stop": "string-racket overlap 0.625 mm on racket_col_ring_0183_bottom by tail_g28 at t 0.0030 during 'S0 settle 100 ms'",
+ "runtime_s": 2.1,
+ "monitor": {
+  "max_ss_overlap_mm": 0.0,
+  "max_ss_where": null,
+  "max_racket_overlap_mm": 0.625,
+  "max_machine_overlap_mm": 0.0,
+  "max_ss_force_N": 0.0,
+  "max_racket_force_N": 11.985,
+  "max_speed_mm_s": 0.0
+ },
+ "log": [
+  {
+   "label": "init",
+   "t": 0.0,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.25,
+   "tail_anchor_gap_mm": 0.402,
+   "arc_inner_to_mouth_mm": 49.5,
+   "pieces_touching_anchor": 2,
+   "wrap_U_mm": -3.53,
+   "tip_local_mm": [
+    -99.6,
+    -64.8,
+    271.3
+   ],
+   "energy_pot_J": 667.56846,
+   "energy_kin_J": 0.0,
+   "speed_mm_s": 0.0,
+   "max_elastic_moment_Nm": 0.3857
+  },
+  {
+   "label": "at stop",
+   "t": 0.003,
+   "signature": [
+    "T-",
+    "A-",
+    "A+",
+    "T+"
+   ],
+   "topology_ok": true,
+   "tail_tail_gap_mm": 0.244,
+   "tail_anchor_gap_mm": 1.587,
+   "arc_inner_to_mouth_mm": 49.86,
+   "pieces_touching_anchor": 0,
+   "wrap_U_mm": null,
+   "tip_local_mm": [
+    -99.6,
+    -64.8,
+    271.3
+   ],
+   "energy_pot_J": 666.70651,
+   "energy_kin_J": 0.158233,
+   "speed_mm_s": 0.0,
+   "max_elastic_moment_Nm": 0.1427
+  }
+ ]
+}

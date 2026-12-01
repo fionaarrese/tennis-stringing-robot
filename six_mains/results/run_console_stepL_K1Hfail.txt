@@ -1,0 +1,127 @@
+continuing from the saved state after step K1S (t = 267.4 s)
+    K1H t=268.42: B half 38.52 mm/s (at 1820 mm from end B, z 366), A side 1.18 mm/s, self 0
+    K1H t=269.42: B half 27.09 mm/s (at 1920 mm from end B, z 474), A side 1.75 mm/s, self 0
+    K1H t=270.43: B half 40.32 mm/s (at 2240 mm from end B, z 772), A side 0.44 mm/s, self 0
+    K1H t=271.43: B half 21.58 mm/s (at 2020 mm from end B, z 559), A side 4.03 mm/s, self 0
+    K1H t=272.43: B half 23.18 mm/s (at 1615 mm from end B, z 170), A side 0.9 mm/s, self 0
+    K1H t=273.43: B half 20.28 mm/s (at 1825 mm from end B, z 366), A side 0.86 mm/s, self 0
+    K1H t=274.43: B half 23.88 mm/s (at 1990 mm from end B, z 522), A side 0.65 mm/s, self 0
+    K1H t=275.43: B half 12.02 mm/s (at 1635 mm from end B, z 174), A side 0.2 mm/s, self 0
+    K1H t=276.43: B half 13.44 mm/s (at 1430 mm from end B, z 35), A side 0.37 mm/s, self 0
+    K1H t=277.43: B half 11.41 mm/s (at 1450 mm from end B, z 50), A side 0.33 mm/s, self 0
+    K1H t=278.43: B half 20.13 mm/s (at 1640 mm from end B, z 184), A side 0.19 mm/s, self 0
+    K1H t=279.43: B half 18.87 mm/s (at 1950 mm from end B, z 488), A side 0.25 mm/s, self 0
+    K1H t=280.43: B half 14.98 mm/s (at 1735 mm from end B, z 279), A side 0.3 mm/s, self 0
+    K1H t=281.43: B half 11.51 mm/s (at 1440 mm from end B, z 49), A side 0.14 mm/s, self 0
+    K1H t=282.43: B half 5.68 mm/s (at 1770 mm from end B, z 312), A side 0.22 mm/s, self 0
+    K1H t=283.43: B half 12.41 mm/s (at 1535 mm from end B, z 99), A side 0.05 mm/s, self 0
+    K1H t=284.43: B half 13.16 mm/s (at 1685 mm from end B, z 226), A side 0.17 mm/s, self 0
+    K1H t=285.43: B half 14.85 mm/s (at 1900 mm from end B, z 437), A side 0.19 mm/s, self 0
+    K1H t=286.43: B half 9.26 mm/s (at 1655 mm from end B, z 196), A side 0.17 mm/s, self 0
+    K1H t=287.43: B half 7.66 mm/s (at 1435 mm from end B, z 36), A side 0.2 mm/s, self 0
+    K1H t=288.43: B half 8.35 mm/s (at 1480 mm from end B, z 61), A side 0.1 mm/s, self 0
+    K1H t=289.43: B half 9.91 mm/s (at 1635 mm from end B, z 181), A side 0.13 mm/s, self 0
+    K1H t=290.44: B half 10.04 mm/s (at 1860 mm from end B, z 400), A side 0.08 mm/s, self 0
+    K1H t=291.44: B half 7.96 mm/s (at 1780 mm from end B, z 321), A side 0.06 mm/s, self 0
+    K1H t=292.44: B half 3.95 mm/s (at 1555 mm from end B, z 114), A side 0.05 mm/s, self 0
+    K1H t=293.44: B half 4.55 mm/s (at 1765 mm from end B, z 306), A side 0.05 mm/s, self 0
+    K1H t=294.44: B half 7.97 mm/s (at 1555 mm from end B, z 114), A side 0.07 mm/s, self 0
+    K1H t=295.44: B half 8.95 mm/s (at 1760 mm from end B, z 298), A side 0.1 mm/s, self 0
+    K1H t=296.44: B half 6.49 mm/s (at 1860 mm from end B, z 397), A side 0.04 mm/s, self 0
+    K1H t=297.44: B half 3.76 mm/s (at 1500 mm from end B, z 75), A side 0.07 mm/s, self 0
+    K1H t=298.44: B half 3.22 mm/s (at 1800 mm from end B, z 338), A side 0.04 mm/s, self 0
+    K1H t=299.44: B half 6.71 mm/s (at 1600 mm from end B, z 148), A side 0.02 mm/s, self 0
+    K1H t=300.44: B half 6.25 mm/s (at 1685 mm from end B, z 226), A side 0.07 mm/s, self 0
+    K1H t=301.44: B half 5.9 mm/s (at 1810 mm from end B, z 350), A side 0.04 mm/s, self 0
+    K1H t=302.44: B half 1.95 mm/s (at 1525 mm from end B, z 93), A side 0.03 mm/s, self 0
+    K1H t=303.44: B half 2.49 mm/s (at 1815 mm from end B, z 355), A side 0.05 mm/s, self 0
+    K1H t=304.44: B half 4.32 mm/s (at 1615 mm from end B, z 163), A side 0.03 mm/s, self 0
+    K1H t=305.44: B half 5.14 mm/s (at 1730 mm from end B, z 270), A side 0.04 mm/s, self 0
+    K1H t=306.44: B half 4.05 mm/s (at 1770 mm from end B, z 308), A side 0.11 mm/s, self 0
+    K1H t=307.44: B half 2.3 mm/s (at 1775 mm from end B, z 313), A side 0.08 mm/s, self 0
+    K1H t=308.44: B half 1.45 mm/s (at 1735 mm from end B, z 274), A side 0.09 mm/s, self 0
+    K1H t=309.44: B half 3.71 mm/s (at 1610 mm from end B, z 158), A side 0.06 mm/s, self 0
+    K1H t=310.45: B half 4.07 mm/s (at 1710 mm from end B, z 251), A side 0.06 mm/s, self 0
+    K1H t=311.45: B half 3.35 mm/s (at 1805 mm from end B, z 344), A side 0.09 mm/s, self 0
+    K1H t=312.45: B half 0.91 mm/s (at 1565 mm from end B, z 121), A side 0.04 mm/s, self 0
+    K1H t=313.45: B half 2.15 mm/s (at 1790 mm from end B, z 330), A side 0.12 mm/s, self 0
+    K1H t=314.45: B half 3.26 mm/s (at 1660 mm from end B, z 203), A side 0.14 mm/s, self 0
+    K1H t=315.45: B half 3.6 mm/s (at 1715 mm from end B, z 255), A side 0.09 mm/s, self 0
+    K1H t=316.45: B half 2.17 mm/s (at 1730 mm from end B, z 269), A side 0.08 mm/s, self 0
+    K1H t=317.45: B half 1.48 mm/s (at 1880 mm from end B, z 418), A side 0.06 mm/s, self 0
+    K1H t=318.45: B half 1.85 mm/s (at 1705 mm from end B, z 245), A side 0.05 mm/s, self 0
+    K1H t=319.45: B half 3.16 mm/s (at 1715 mm from end B, z 255), A side 0.05 mm/s, self 0
+    K1H t=320.45: B half 2.84 mm/s (at 1725 mm from end B, z 265), A side 0.02 mm/s, self 0
+    K1H t=321.45: B half 1.7 mm/s (at 1685 mm from end B, z 227), A side 0.02 mm/s, self 0
+    K1H t=322.45: B half 0.88 mm/s (at 1890 mm from end B, z 429), A side 0.02 mm/s, self 0
+    K1H t=323.45: B half 2.07 mm/s (at 1655 mm from end B, z 198), A side 0.01 mm/s, self 0
+    K1H t=324.45: B half 2.73 mm/s (at 1705 mm from end B, z 245), A side 0.02 mm/s, self 0
+    K1H t=325.45: B half 2.44 mm/s (at 1760 mm from end B, z 299), A side 0.03 mm/s, self 0
+    K1H t=326.45: B half 1.14 mm/s (at 1755 mm from end B, z 294), A side 0.02 mm/s, self 0
+    K1H t=327.45: B half 1.06 mm/s (at 1890 mm from end B, z 428), A side 0.02 mm/s, self 0
+  FAIL step K1H: the whole hanging end-B half settles by itself (unchanged physics, no added damping)  -> K1H: the end-B half still moves 1.06 mm/s after 60 s (settled = < 1 mm per 1 s)
+    [K1H] ok=False wall 3748.8 s, mem 633 MB, overlap 0.048 mm, monitor {"physics_steps": 120060, "max_finger_string_force_N": [0.0, null], "max_jaw_string_force_N": [5.2, 304.5755], "max_arm_joint_speed_rad_s": [0.0, 275.8105], "max_solver_iterations": 2}
+        {"step": "K1H", "name": "the whole hanging end-B half settles by itself (unchanged physics, no added damping)", "t_start": 267.42, "ok": false, "detail": "K1H: the end-B half still moves 1.06 mm/s after 60 s (settled = < 1 mm per 1 s)", "t_end": 327.45, "robot_contacts_so_far": 0, "wall_seconds": 3748.8, "end_B_half_pieces": 537, "end_A_to_M08_head_start_mm": 670.41, "tipA_start_mm": 13.66, "settle_samples": [{"t": 268.42, "end_B_half_max_mm_per_s": 38.52, "fastest_piece_from_end_B_mm": 1820, "fastest_piece_xyz_mm": [-184, -463, 366], "end_B_last_250mm_max_mm_per_s": 0.09, "end_A_side_max_mm_per_s": 1.18, "string_on_string": 0, "overlap_so_far_mm": 0.031, "robot_touch": null}, {"t": 269.42, 
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 16,
+ "steps_total": 19,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "left_finger touches the string 120 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 246.535,
+   "piece": 24
+  },
+  {
+   "what": "hand touches the string 0 mm from end B (robot body)",
+   "part": "hand",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.225,
+   "piece": 0
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.37,
+   "piece": 12
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.000533785914902034,
+  "where": "end B: draw it back out of M09-head (slow, end B leaving)",
+  "t": 241.395,
+  "pos": [
+   0.0038,
+   -0.1768,
+   1.0472
+  ],
+  "value_mm": 0.534
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.0002706941324465075,
+  "where": "end B settles (robot still)",
+  "t": 262.74,
+  "part": "tf7000_chassis",
+  "value_mm": 0.271
+ },
+ "number_of_grasps": 10,
+ "simulated_seconds": 327.5,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 3752 s, peak memory 633 MB

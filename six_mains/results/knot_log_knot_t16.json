@@ -1,0 +1,147 @@
+{
+ "log": [
+  {
+   "stage": "K0",
+   "t_start": 0.0,
+   "settle_max_motion_per_s_mm": [
+    2.79,
+    47.23,
+    15.04,
+    43.28,
+    26.19,
+    37.28,
+    34.64,
+    27.97,
+    41.68,
+    17.36,
+    46.19,
+    6.31
+   ],
+   "tail_moved_in_watch_mm": 52.87,
+   "tip_mm": [
+    0.0,
+    -329.9,
+    1128.0
+   ],
+   "n_tail": 60,
+   "tail_len_mm": 300.0,
+   "ok": true,
+   "t_end": 17.8,
+   "wall_s": 20.1,
+   "monitor": {
+    "string_string_overlap_mm": 0.0,
+    "robot_anchor_N": 0.0
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 0
+  },
+  {
+   "stage": "K1",
+   "t_start": 17.8,
+   "track_moves": 7,
+   "track_s": 0.78,
+   "finger_N": {
+    "left": 30.0,
+    "right": 30.0
+   },
+   "lead_mm": 50.1,
+   "ok": true,
+   "t_end": 26.08,
+   "wall_s": 10.1,
+   "monitor": {
+    "string_string_overlap_mm": 0.0,
+    "robot_anchor_N": 0.0
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 0
+  },
+  {
+   "stage": "K2",
+   "t_start": 26.08,
+   "slip_mm": [
+    0.004,
+    0.001,
+    0.002
+   ],
+   "tip_mm": [
+    40.0,
+    -19.9,
+    1153.1
+   ],
+   "lead_mm": 50.1,
+   "ok": true,
+   "t_end": 53.47,
+   "wall_s": 47.9,
+   "monitor": {
+    "string_string_overlap_mm": 0.0,
+    "robot_anchor_N": 0.0
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 0
+  },
+  {
+   "stage": "K3",
+   "t_start": 53.47,
+   "slip_mm": [
+    0.004,
+    0.003,
+    0.016
+   ],
+   "winding_deg": -181.7,
+   "tip_mm": [
+    40.0,
+    110.1,
+    1129.1
+   ],
+   "lead_mm": 50.1,
+   "ok": true,
+   "t_end": 69.55,
+   "wall_s": 25.4,
+   "monitor": {
+    "string_string_overlap_mm": 0.008,
+    "robot_anchor_N": 0.0
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 0
+  },
+  {
+   "stage": "K4",
+   "t_start": 69.55,
+   "turn_slip_mm": 0.023,
+   "poke_slip_mm": 0.02,
+   "tip_before_release_mm": [
+    40.0,
+    -26.2,
+    1130.3
+   ],
+   "winding_before_release_deg": -349.2,
+   "unload_N": [
+    0.285
+   ],
+   "tip_moved_after_release_mm": 1.4,
+   "winding_after_release_deg": -210.2,
+   "tip_after_release_mm": [
+    73.6,
+    3.5,
+    1138.7
+   ],
+   "ok": false,
+   "detail": "K4: regrasp the end on the -y side: the string moved 32.9 mm away",
+   "t_end": 95.02,
+   "wall_s": 46.2,
+   "monitor": {
+    "string_string_overlap_mm": 0.004,
+    "robot_anchor_N": 0.0,
+    "robot_loose_tail_N": 0.846
+   },
+   "string_racket_overlap_mm": -0.0,
+   "robot_hits": 0,
+   "robot_string_touches": 11
+  }
+ ],
+ "notes": {}
+}

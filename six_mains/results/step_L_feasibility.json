@@ -1,0 +1,352 @@
+{
+ "start": "checkpoints/transition/after_A11.pkl (real A11 end; no physics in this study)",
+ "string_to_feed_through_M08_mm": 964.7,
+ "now": {
+  "string_from_end_A_to_M08_head_mm": 670.3,
+  "loop_M08_M07_mm": 276.6,
+  "tip_beyond_tip_holder_jaws_mm": 13.64,
+  "tip_holder_A": {
+   "closed": true,
+   "squeeze_N": 28.8,
+   "string_at_jaws_from_end_A_mm": 16.65
+  },
+  "fixed_clamp_B": {
+   "closed": true,
+   "squeeze_N": 28.7,
+   "string_at_jaws_from_end_A_mm": 3269.25
+  },
+  "end_B_tip_to_fixed_clamp_mm": 30.75
+ },
+ "reserve_beyond_M08_head": {
+  "length_mm": 2630,
+  "lowest_z_m": 0.0006,
+  "on_the_floor_pieces": 10
+ },
+ "main_spacing_mm": 10.7,
+ "hole_bends": {
+  "M08-head": {
+   "string_outside_vs_hole_axis_deg": 12.2
+  },
+  "M08-throat": {
+   "string_outside_vs_hole_axis_deg": 30.4
+  },
+  "M07-throat": {
+   "string_outside_vs_hole_axis_deg": 8.7
+  }
+ },
+ "racket_friction_mu": 0.3,
+ "string_bending_stiffness_EI_Nm2": 0.00047925,
+ "option_B_pull_outside": {
+  "grasp": {
+   "along_leg_from_hole_mm": 12,
+   "clearance_to_other_string_mm": 19.1,
+   "grip_and_pull_slope_down_deg": -10.0
+  },
+  "stroke_mm": 150,
+  "pull_line_vs_M08_throat_axis_deg": 29.9,
+  "lay_aside_point_mm_from_M08_throat": 152.0,
+  "IK_and_collisions_with_string_as_obstacle": "ok",
+  "clearance": {
+   "clamp A (tip holder, M07-throat)": {
+    "min_mm": 29.8,
+    "at_waypoint": 88
+   },
+   "clamp B (fixed, M09-head)": null,
+   "racket frame": {
+    "min_mm": 0.1,
+    "at_waypoint": 113
+   }
+  },
+  "tip_side": {
+   "string_from_grip_to_M07_throat_mm": 264.6,
+   "hand_farthest_from_M07_throat_mm": 168.1,
+   "slack_left_mm": 96.5,
+   "pulls_on_the_tip": false
+  },
+  "string_fed_per_grip_mm": 150,
+  "grip_from_M08_throat_along_string_mm": 12,
+  "free_unsupported_string": "none in compression: the string between M08-throat and the fingers is in tension"
+ },
+ "option_B_release_in_place": {
+  "grasp": {
+   "along_leg_from_hole_mm": 12,
+   "clearance_to_other_string_mm": 19.1,
+   "grip_and_pull_slope_down_deg": -10.0
+  },
+  "stroke_mm": 150,
+  "pull_line_vs_M08_throat_axis_deg": 29.9,
+  "IK_and_collisions_with_string_as_obstacle": "ok",
+  "clearance": {
+   "clamp A (tip holder, M07-throat)": {
+    "min_mm": 29.8,
+    "at_waypoint": 88
+   },
+   "clamp B (fixed, M09-head)": null,
+   "racket frame": {
+    "min_mm": 0.1,
+    "at_waypoint": 113
+   }
+  },
+  "tip_side": {
+   "string_from_grip_to_M07_throat_mm": 264.6,
+   "hand_farthest_from_M07_throat_mm": 168.1,
+   "slack_left_mm": 96.5,
+   "pulls_on_the_tip": false
+  },
+  "string_fed_per_grip_mm": 150,
+  "grip_from_M08_throat_along_string_mm": 12,
+  "free_unsupported_string": "none in compression: the string between M08-throat and the fingers is in tension"
+ },
+ "option_B_pull_along_hole_axis": {
+  "grasp": {
+   "along_leg_from_hole_mm": 12,
+   "clearance_to_other_string_mm": 19.1,
+   "grip_and_pull_slope_down_deg": -10.0
+  },
+  "stroke_mm": 150,
+  "pull_line_vs_M08_throat_axis_deg": 0.0,
+  "IK_and_collisions_with_string_as_obstacle": "B: pull along the hole->grasp line: left finger hits the racket frame",
+  "clearance": {
+   "clamp A (tip holder, M07-throat)": {
+    "min_mm": 30.1,
+    "at_waypoint": 98
+   },
+   "clamp B (fixed, M09-head)": null,
+   "racket frame": {
+    "min_mm": 7.1,
+    "at_waypoint": 95
+   }
+  },
+  "tip_side": {
+   "string_from_grip_to_M07_throat_mm": 264.6,
+   "hand_farthest_from_M07_throat_mm": 161.8,
+   "slack_left_mm": 102.8,
+   "pulls_on_the_tip": false
+  },
+  "string_fed_per_grip_mm": 150,
+  "grip_from_M08_throat_along_string_mm": 12,
+  "free_unsupported_string": "none in compression: the string between M08-throat and the fingers is in tension"
+ },
+ "option_A_push_inside": {
+  "grasp_points": [
+   {
+    "grasp_mm_from_M08_throat_inner_end": 40,
+    "nearest_other_string_mm": 14.7,
+    "open_fingers_clear_of_other_string": true,
+    "grasp": "ok",
+    "first_refusal": "4 mm: A: push toward M08-throat: right finger hits the TF7000 part clampA_tower",
+    "push_ends_mm_from_hole": 20,
+    "stroke_mm": 20,
+    "free_length_ahead_of_fingers_at_start_mm": 31,
+    "strokes_for_965_mm": 49,
+    "slide_back": "ok",
+    "clearance": {
+     "clamp A (tip holder, M07-throat)": {
+      "min_mm": 1.7,
+      "at_waypoint": 11
+     },
+     "clamp B (fixed, M09-head)": {
+      "min_mm": 100.0,
+      "at_waypoint": 1
+     },
+     "racket frame": {
+      "min_mm": 17.2,
+      "at_waypoint": 11
+     }
+    }
+   },
+   {
+    "grasp_mm_from_M08_throat_inner_end": 60,
+    "nearest_other_string_mm": 33.2,
+    "open_fingers_clear_of_other_string": true,
+    "grasp": "ok",
+    "first_refusal": "4 mm: A: push toward M08-throat: right finger hits the TF7000 part clampA_tower",
+    "push_ends_mm_from_hole": 20,
+    "stroke_mm": 40,
+    "free_length_ahead_of_fingers_at_start_mm": 51,
+    "strokes_for_965_mm": 25,
+    "slide_back": "ok",
+    "clearance": {
+     "clamp A (tip holder, M07-throat)": {
+      "min_mm": 1.5,
+      "at_waypoint": 21
+     },
+     "clamp B (fixed, M09-head)": {
+      "min_mm": 100.0,
+      "at_waypoint": 1
+     },
+     "racket frame": {
+      "min_mm": 16.7,
+      "at_waypoint": 21
+     }
+    }
+   },
+   {
+    "grasp_mm_from_M08_throat_inner_end": 80,
+    "nearest_other_string_mm": 52.8,
+    "open_fingers_clear_of_other_string": true,
+    "grasp": "ok",
+    "first_refusal": "4 mm: A: push toward M08-throat: right finger hits the TF7000 part clampA_tower",
+    "push_ends_mm_from_hole": 20,
+    "stroke_mm": 60,
+    "free_length_ahead_of_fingers_at_start_mm": 71,
+    "strokes_for_965_mm": 17,
+    "slide_back": "ok",
+    "clearance": {
+     "clamp A (tip holder, M07-throat)": {
+      "min_mm": 1.4,
+      "at_waypoint": 31
+     },
+     "clamp B (fixed, M09-head)": {
+      "min_mm": 100.0,
+      "at_waypoint": 1
+     },
+     "racket frame": {
+      "min_mm": 16.6,
+      "at_waypoint": 31
+     }
+    }
+   },
+   {
+    "grasp_mm_from_M08_throat_inner_end": 100,
+    "nearest_other_string_mm": 72.5,
+    "open_fingers_clear_of_other_string": true,
+    "grasp": "ok",
+    "first_refusal": "4 mm: A: push toward M08-throat: right finger hits the TF7000 part clampA_tower",
+    "push_ends_mm_from_hole": 20,
+    "stroke_mm": 80,
+    "free_length_ahead_of_fingers_at_start_mm": 91,
+    "strokes_for_965_mm": 13,
+    "slide_back": "ok",
+    "clearance": {
+     "clamp A (tip holder, M07-throat)": {
+      "min_mm": 1.4,
+      "at_waypoint": 41
+     },
+     "clamp B (fixed, M09-head)": {
+      "min_mm": 100.0,
+      "at_waypoint": 1
+     },
+     "racket frame": {
+      "min_mm": 16.8,
+      "at_waypoint": 41
+     }
+    }
+   },
+   {
+    "grasp_mm_from_M08_throat_inner_end": 130,
+    "nearest_other_string_mm": 102.3,
+    "open_fingers_clear_of_other_string": true,
+    "grasp": "ok",
+    "first_refusal": "4 mm: A: push toward M08-throat: left finger hits the TF7000 part clampA_head",
+    "push_ends_mm_from_hole": 20,
+    "stroke_mm": 110,
+    "free_length_ahead_of_fingers_at_start_mm": 121,
+    "strokes_for_965_mm": 9,
+    "slide_back": "ok",
+    "clearance": {
+     "clamp A (tip holder, M07-throat)": {
+      "min_mm": 1.8,
+      "at_waypoint": 56
+     },
+     "clamp B (fixed, M09-head)": {
+      "min_mm": 100.0,
+      "at_waypoint": 1
+     },
+     "racket frame": {
+      "min_mm": 17.4,
+      "at_waypoint": 56
+     }
+    }
+   },
+   {
+    "grasp_mm_from_M08_throat_inner_end": 160,
+    "nearest_other_string_mm": 127.4,
+    "open_fingers_clear_of_other_string": true,
+    "grasp": "ok",
+    "first_refusal": "4 mm: A: push toward M08-throat: right finger hits the TF7000 part clampA_head",
+    "push_ends_mm_from_hole": 20,
+    "stroke_mm": 140,
+    "free_length_ahead_of_fingers_at_start_mm": 151,
+    "strokes_for_965_mm": 7,
+    "slide_back": "ok",
+    "clearance": {
+     "clamp A (tip holder, M07-throat)": {
+      "min_mm": 2.3,
+      "at_waypoint": 71
+     },
+     "clamp B (fixed, M09-head)": {
+      "min_mm": 100.0,
+      "at_waypoint": 1
+     },
+     "racket frame": {
+      "min_mm": 17.7,
+      "at_waypoint": 71
+     }
+    }
+   },
+   {
+    "grasp_mm_from_M08_throat_inner_end": 200,
+    "nearest_other_string_mm": 87.9,
+    "open_fingers_clear_of_other_string": true,
+    "grasp": "ok",
+    "push_ends_mm_from_hole": 4,
+    "stroke_mm": 196,
+    "free_length_ahead_of_fingers_at_start_mm": 191,
+    "strokes_for_965_mm": 5,
+    "slide_back": "A: slide back open: right finger hits the TF7000 part clampA_jaw1",
+    "clearance": {
+     "clamp A (tip holder, M07-throat)": {
+      "min_mm": 1.2,
+      "at_waypoint": 98
+     },
+     "clamp B (fixed, M09-head)": {
+      "min_mm": 100.0,
+      "at_waypoint": 1
+     },
+     "racket frame": {
+      "min_mm": 2.1,
+      "at_waypoint": 99
+     }
+    }
+   }
+  ],
+  "buckling_length_mm_by_push_force": {
+   "0.05 N": {
+    "K=0.7 (held by the fingers, guided by the hole)": 439.0,
+    "K=2 (held by the fingers, free ahead)": 154.0
+   },
+   "0.15 N": {
+    "K=0.7 (held by the fingers, guided by the hole)": 254.0,
+    "K=2 (held by the fingers, free ahead)": 89.0
+   },
+   "0.5 N": {
+    "K=0.7 (held by the fingers, guided by the hole)": 139.0,
+    "K=2 (held by the fingers, free ahead)": 49.0
+   },
+   "1.0 N": {
+    "K=0.7 (held by the fingers, guided by the hole)": 98.0,
+    "K=2 (held by the fingers, free ahead)": 34.0
+   },
+   "2.0 N": {
+    "K=0.7 (held by the fingers, guided by the hole)": 69.0,
+    "K=2 (held by the fingers, free ahead)": 24.0
+   }
+  },
+  "push_line_vs_M08_throat_axis_deg": 0.0
+ },
+ "friction_capstan_factor_exp_mu_theta": {
+  "M08-head bend (both options)": {
+   "deg": 12.2,
+   "factor": 1.07
+  },
+  "M08-throat bend, B (pull line vs hole axis)": {
+   "deg": 29.9,
+   "factor": 1.17
+  },
+  "M08-throat bend, A (push along the axis)": {
+   "deg": 0.0,
+   "factor": 1.0
+  }
+ }
+}

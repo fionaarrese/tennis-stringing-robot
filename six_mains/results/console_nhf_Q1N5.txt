@@ -1,0 +1,134 @@
+continuing from the saved state after step M4 (t = 671.0 s)
+    finger-string contact: Setting A from L4 applied at Q1 (t 670.996): [0.002, 1.0] -> [0.002, 2.0], priority 1, 34 finger geoms
+    Q1 before grasp 1 pre-settle t=671.998: loop RMS 2.44 mm/s, fastest 10.6 mm/s
+    Q1 before grasp 1 pre-settle t=673.0: loop RMS 2.44 mm/s, fastest 10.7 mm/s
+    Q1 before grasp 1: pre-settle done {"waited_s": 2.0, "ended": "loop motion subsided"}
+    Q1 before grasp 1 settle t=674.0: near grasp 9.27 mm/s (32 pts), moving elsewhere 28 pts (range up to 2.7 mm), gap approach 55.3 / stroke 107.4 mm, KE ratio None  NOT OK: string near the grasp point moving 9.27 mm/s
+    Q1 before grasp 1 settle t=675.001: near grasp 7.62 mm/s (32 pts), moving elsewhere 28 pts (range up to 2.7 mm), gap approach 55.3 / stroke 107.3 mm, KE ratio None  NOT OK: string near the grasp point moving 7.62 mm/s
+    Q1 before grasp 1 settle t=676.001: near grasp 5.84 mm/s (32 pts), moving elsewhere 28 pts (range up to 2.7 mm), gap approach 55.3 / stroke 111.6 mm, KE ratio 0.27  NOT OK: string near the grasp point moving 5.84 mm/s
+    Q1 before grasp 1 settle t=677.002: near grasp 4.69 mm/s (31 pts), moving elsewhere 20 pts (range up to 1.9 mm), gap approach 93.1 / stroke 148.5 mm, KE ratio 0.38
+    Q1 before grasp 1 settle t=678.002: near grasp 4.39 mm/s (32 pts), moving elsewhere 0 pts (range up to 0.0 mm), gap approach None / stroke None mm, KE ratio 0.12
+    Q1 before grasp 1: {"grip": 1, "t": 670.996, "presettle": {"waited_s": 2.0, "ended": "loop motion subsided", "rows": [{"t": 671.998, "loop_rms_mm_s": 2.44, "loop_fastest_mm_s": 10.6, "ok": true}, {"t": 673.0, "loop_rms_mm_s": 2.44, "loop_fastest_mm_s": 10.7, "ok": true}]}, "released_loop": null, "legs": {"loop_mm": 862.0, "M08_leg_to_other_loop_string_mm": {"12mm": 4.3, "20mm": 1.8, "30mm": 6.6, "40mm": 12.3, "60mm": 24.6, "80mm": 38.1}}}
+    Q1: release to grasp again: tail unload {"t": 695.215, "radius_mm": 140.5, "tail_mm": 166.6, "rest_from": "hole axis (short stiff tail)", "rest_drop_deg": 0.0, "droop_at_hand_mm": 0.0, "swing_deg": 19.9, "moves": 5, "drop_fraction": 1.0, "plans_rejected": [], "retreat_after_release": "up 50 mm", "done": "on the rest line", "finger_vs_string_deg_after": 0.49504596560450653}
+    Q1 grip 1 after release: {"tail_out_mm": 167.6, "tip_mm": [-15.6, -343.6, 1038.5], "tail_lowest_z_below_hole_mm": 6.5, "tail_x_range_mm": [-15.8, -15.6], "max_tail_frame_overlap_mm": 0.0, "tail_frame_contacts": 0, "on_the_throat": false, "tip_moved_in_last_1s_mm": 6.66, "on_the_throat_logged": false}
+    Q1: {"step": "Q1", "snug": false, "loop_before_after_mm": [862.0, 762.6], "tail_out_before_after_mm": [68.3, 167.6], "drawn_out_of_M07_head_mm": 99.3, "hand_travel_mm": 101.9, "max_pull_force_N": 0.189, "max_grip_slip_mm": 0.14, "grip_force_N": {"left": 38.4, "right": 39.5}, "stopped_because": null, "pull_line": "M07-head: heading -20 deg, rise 20 deg", "grasps_in_step": 1, "still_holding": false, "clamp_A": {"closed": true, "squeeze_N": 27.6, "string_at_jaws_from_end_A_mm": 495.79}}
+  ok   step Q1: M07-head stroke as M5a, 100 mm (end A's tail -> ~165 mm), tail unload, release (clamp A holds M07)
+    [Q1] ok=True wall 957.0 s, mem 635 MB, overlap 0.229 mm, monitor {"physics_steps": 72899, "max_finger_string_force_N": [37.5, 698.1125], "max_jaw_string_force_N": [7.8, 696.9475], "max_arm_joint_speed_rad_s": [0.602, 695.723], "max_solver_iterations": 29}
+        {"step": "Q1", "name": "M07-head stroke as M5a, 100 mm (end A's tail -> ~165 mm), tail unload, release (clamp A holds M07)", "t_start": 671.0, "before": {"loop_mm": 862.0, "tail_out_of_M07_head_mm": 68.3, "side_B": {"to_grasp_points": {"12mm": 7.4, "16mm": 7.0, "20mm": 6.6, "24mm": 6.6, "30mm": 7.4, "40mm": 10.4}, "best_12_30_mm": 7.4, "min_12_30_mm": 6.6, "to_M07_head_entry_mm": 10.0, "open_finger_rule_mm": 13.0, "a_grasp_point_meets_rule": false}, "clamp_A": {"closed": true, "squeeze_N": 27.6, "string_at_jaws_from_end_A_mm": 396.17}}, "stroke_mm_planned": 100.0, "grips": [{"grip": 1, "grip_force_N": {"left": 38.4, "right": 39.5}, "loose_string_to_pull_path_mm": 40.7, "tail_out_at_grasp_mm"
+    Q2 before regrasp 2 pre-settle t=708.447: loop RMS 3.87 mm/s, fastest 13.2 mm/s
+    Q2 before regrasp 2 pre-settle t=709.449: loop RMS 3.31 mm/s, fastest 10.3 mm/s
+    Q2 before regrasp 2: pre-settle done {"waited_s": 2.0, "ended": "loop motion subsided"}
+    Q2 before regrasp 2 settle t=710.45: near grasp 5.04 mm/s (22 pts), moving elsewhere 29 pts (range up to 8.2 mm), gap approach 20.4 / stroke None mm, KE ratio None  NOT OK: string near the grasp point moving 5.04 mm/s
+    Q2 before regrasp 2 settle t=711.45: near grasp 3.99 mm/s (22 pts), moving elsewhere 29 pts (range up to 12.5 mm), gap approach 19.3 / stroke None mm, KE ratio None
+    Q2 before regrasp 2 settle t=712.451: near grasp 4.54 mm/s (23 pts), moving elsewhere 29 pts (range up to 12.5 mm), gap approach 23.5 / stroke None mm, KE ratio 0.75
+    Q2 before grasp 2: {"grip": 2, "t": 707.445, "presettle": {"waited_s": 2.0, "ended": "loop motion subsided", "rows": [{"t": 708.447, "loop_rms_mm_s": 3.87, "loop_fastest_mm_s": 13.2, "ok": true}, {"t": 709.449, "loop_rms_mm_s": 3.31, "loop_fastest_mm_s": 10.3, "ok": true}]}, "released_loop": null, "legs": {"loop_mm": 762.6, "M08_leg_to_other_loop_string_mm": {"12mm": 3.7, "20mm": 2.4, "30mm": 8.3, "40mm": 14.4, "60mm": 28.5, "80mm": 43.8}}}
+    Q2: {"step": "Q2", "snug": false, "loop_before_after_mm": [762.6, 762.6], "tail_out_before_after_mm": [167.6, 167.4], "drawn_out_of_M07_head_mm": -0.2, "hand_travel_mm": 0.0, "max_pull_force_N": 0.0, "max_grip_slip_mm": 0.0, "grip_force_N": {"left": 36.3, "right": 41.6}, "stopped_because": "grasp only (next-hole-first: the Panda keeps holding)", "pull_line": "M07-head: heading -20 deg, rise 20 deg", "grasps_in_step": 1, "still_holding": true, "clamp_A": {"closed": false, "squeeze_N": 0.0, "string_at_jaws_from_end_A_mm": 495.86}}
+  ok   step Q2: grasp at M07-head as M5b (settling, 13 mm rule) and keep holding: grip ~110 mm behind the tip
+    [Q2] ok=True wall 219.5 s, mem 635 MB, overlap 0.035 mm, monitor {"physics_steps": 21414, "max_finger_string_force_N": [35.1, 717.4195], "max_jaw_string_force_N": [7.7, 717.3985], "max_arm_joint_speed_rad_s": [0.37, 713.0505], "max_solver_iterations": 24}
+        {"step": "Q2", "name": "grasp at M07-head as M5b (settling, 13 mm rule) and keep holding: grip ~110 mm behind the tip", "t_start": 707.45, "before": {"loop_mm": 762.6, "tail_out_of_M07_head_mm": 167.6, "side_B": {"to_grasp_points": {"12mm": 7.3, "16mm": 7.0, "20mm": 6.5, "24mm": 6.6, "30mm": 7.4, "40mm": 10.4}, "best_12_30_mm": 7.4, "min_12_30_mm": 6.5, "to_M07_head_entry_mm": 9.9, "open_finger_rule_mm": 13.0, "a_grasp_point_meets_rule": false}, "clamp_A": {"closed": true, "squeeze_N": 27.6, "string_at_jaws_from_end_A_mm": 495.79}}, "stroke_mm_planned": 135.0, "grips": [{"grip": 1, "grip_force_N": {"left": 36.3, "right": 41.6}, "loose_string_to_pull_path_mm": 23.7, "tail_out_at_grasp_mm": 16
+  ok   step P4: clamp A opens; second pull with the long lead (tail ~400 mm); clamp A stays open for the carry
+    [P4] ok=True wall 477.4 s, mem 635 MB, overlap 0.059 mm, monitor {"physics_steps": 32401, "max_finger_string_force_N": [34.1, 730.9555], "max_jaw_string_force_N": [7.0, 721.287], "max_arm_joint_speed_rad_s": [0.133, 718.456], "max_solver_iterations": 21}
+        {"step": "P4", "name": "clamp A opens; second pull with the long lead (tail ~400 mm); clamp A stays open for the carry", "t_start": 718.15, "pull_line_tried": [], "pull_line": {"heading_deg": -20, "rise_deg": -10, "pull_mm": 250}, "rows": [{"k": 1, "t": 719.4, "hand_mm": 14.9, "tail_out_mm": 181.4, "pull_N": 0.084, "slip_mm": 0.01}, {"k": 2, "t": 720.35, "hand_mm": 29.9, "tail_out_mm": 196.0, "pull_N": 0.029, "slip_mm": 0.01}, {"k": 3, "t": 721.3, "hand_mm": 44.9, "tail_out_mm": 210.7, "pull_N": 0.061, "slip_mm": 0.01}, {"k": 4, "t": 722.25, "hand_mm": 59.9, "tail_out_mm": 225.5, "pull_N": 0.015, "slip_mm": 0.01}, {"k": 5, "t": 723.2, "hand_mm": 74.9, "tail_out_mm": 240.3, "pull_N": 0.377, "
+  ok   step N2: carry end A around to M06-head, aimed at the hole
+    [N2] ok=True wall 350.8 s, mem 635 MB, overlap 0.096 mm, monitor {"physics_steps": 21795, "max_finger_string_force_N": [36.5, 739.3995], "max_jaw_string_force_N": [7.1, 739.224], "max_arm_joint_speed_rad_s": [0.749, 737.2505], "max_solver_iterations": 22}
+        {"step": "N2", "name": "carry end A around to M06-head, aimed at the hole", "t_start": 734.35, "grip_point_from_end_mm": 119.4, "aim_offsets_before_correction_mm": [4.16, 3.61], "end_in_front_of_hole_mm": 6.0, "end_off_hole_axis_mm": 1.68, "loops": {"throat_loop_M08_M07": {"length_mm": 518.7, "reaches_out_mm": 213.8, "highest_above_string_plane_mm": 32.5}}, "max_bend_deg": 8.81, "head_loop_mm": 411.0, "side_B": {"to_grasp_points": {"12mm": 7.3, "16mm": 7.0, "20mm": 6.5, "24mm": 6.6, "30mm": 7.4, "40mm": 10.4}, "best_12_30_mm": 7.4, "min_12_30_mm": 6.5, "to_M07_head_entry_mm": 9.9, "open_finger_rule_mm": 13.0, "a_grasp_point_meets_rule": false}, "validation": {"contacts": {"normal": {"clamp B
+  ok   step N3: push end A into M06-head past clamp A's spot on M06 (clamp A holds M07 at every regrasp)
+    [N3] ok=True wall 527.8 s, mem 635 MB, overlap 0.057 mm, monitor {"physics_steps": 33950, "max_finger_string_force_N": [34.8, 761.69], "max_jaw_string_force_N": [7.0, 760.5985], "max_arm_joint_speed_rad_s": [0.029, 753.6075], "max_solver_iterations": 23}
+        {"step": "N3", "name": "push end A into M06-head past clamp A's spot on M06 (clamp A holds M07 at every regrasp)", "t_start": 745.25, "end_past_inner_end_mm": 101.5, "target_past_M06_head_inner_end_mm": 82.5, "head_loop_mm": 295.6, "clamp_A_on_M07": {"closed": false, "squeeze_N": 0.1, "string_at_jaws_from_end_A_mm": 739.57}, "validation": {"contacts": {"normal": {"clamp B holds the string": {"samples": 849, "episodes": 1, "contact_s": 16.98, "longest_episode_s": 16.98, "first_t": 745.251, "max_force_N": 7.048, "max_total_force_N": 55.733, "max_overlap_mm": 0.1182, "max_contacts": 11, "last_t": 762.211}, "fingers grip the string": {"samples": 849, "episodes": 1, "contact_s": 16.98, "longest_e
+  ok   step N4: clamp A moves from M07 to M06 (67.5 mm inside M06-head) and closes; the Panda holds
+    [N4] ok=True wall 217.5 s, mem 635 MB, overlap 0.058 mm, monitor {"physics_steps": 18808, "max_finger_string_force_N": [35.1, 768.1145], "max_jaw_string_force_N": [7.1, 766.911], "max_arm_joint_speed_rad_s": [0.001, 768.2735], "max_solver_iterations": 23}
+        {"step": "N4", "name": "clamp A moves from M07 to M06 (67.5 mm inside M06-head) and closes; the Panda holds", "t_start": 762.23, "before": {"clamp_A": {"closed": false, "squeeze_N": 0.1, "string_at_jaws_from_end_A_mm": 739.57}, "clamp_joints": {"A_rail": -0.15144008647770812, "A_cross": -0.016071825431248195, "A_lift": -2.0175377462260347e-05, "B_rail": 0.13357026172140785, "B_cross": -0.0010105355256004227, "B_lift": -1.9863337938739844e-05}, "end_past_M06_head_inner_end_mm": 101.5}, "move": {"clamp_A_jaw_center_from_M06-head_inner_end_mm": 67.5, "clamp_A_jaw_center_off_M06_axis_mm": 0.54, "clamp_A_touched_string_or_frame": [], "clamp_A_shifted_onto_the_string_mm": 0.12}, "clamp_A_on_M06": 
+  ok   step N5: the Panda lets go: clamp A holds end A in M06
+    [N5] ok=True wall 186.5 s, mem 635 MB, overlap 0.093 mm, monitor {"physics_steps": 17608, "max_finger_string_force_N": [21.5, 772.783], "max_jaw_string_force_N": [7.1, 775.97], "max_arm_joint_speed_rad_s": [0.105, 777.3035], "max_solver_iterations": 23}
+        {"step": "N5", "name": "the Panda lets go: clamp A holds end A in M06", "t_start": 771.63, "release_planner": {"5.6": "ok", "4.5": "ok", "3.5": "ok", "2.1": "ok"}, "release_mm": 5.6, "after": {"clamp_A": {"closed": true, "squeeze_N": 28.4, "string_at_jaws_from_end_A_mm": 34.03}, "head_loop_mm": 296.0, "throat_loop_mm": 518.3, "side_B": {"to_grasp_points": {"12mm": 7.3, "16mm": 7.0, "20mm": 6.5, "24mm": 6.6, "30mm": 7.4, "40mm": 10.4}, "best_12_30_mm": 7.4, "min_12_30_mm": 6.5, "to_M07_head_entry_mm": 9.9, "open_finger_rule_mm": 13.0, "a_grasp_point_meets_rule": false}, "end_A_moved_in_clamp_A_mm": 0.0}, "validation": {"contacts": {"normal": {"clamp A holds the string": {"samples": 441, "epis
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 36,
+ "steps_total": 46,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "left_finger touches the string 120 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 246.535,
+   "piece": 24
+  },
+  {
+   "what": "hand touches the string 0 mm from end B (robot body)",
+   "part": "hand",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.225,
+   "piece": 0
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.37,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 2445 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: open the fingers wide",
+   "t": 433.58,
+   "piece": 489
+  },
+  {
+   "what": "left_finger touches the string 2455 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: lift the wide-open hand 50 mm straight up",
+   "t": 433.945,
+   "piece": 491
+  },
+  {
+   "what": "left_finger touches the string 2945 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "N5: open the fingers",
+   "t": 776.265,
+   "piece": 589
+  },
+  {
+   "what": "left_finger touches the string 2945 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "N5: lift",
+   "t": 776.435,
+   "piece": 589
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.000533785914902034,
+  "where": "end B: draw it back out of M09-head (slow, end B leaving)",
+  "t": 241.395,
+  "pos": [
+   0.0038,
+   -0.1768,
+   1.0472
+  ],
+  "value_mm": 0.534
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.0002706941324465075,
+  "where": "end B settles (robot still)",
+  "t": 262.74,
+  "part": "tf7000_chassis",
+  "value_mm": 0.271
+ },
+ "number_of_grasps": 23,
+ "simulated_seconds": 780.4,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 2944 s, peak memory 647 MB

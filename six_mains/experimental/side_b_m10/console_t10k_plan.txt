@@ -1,0 +1,5 @@
+{"roll": 90, "stage": "a roll", "why": "hand at 24/30: left finger hits the racket frame"}
+{"roll": -90, "stage": "a roll", "why": "hand at 23/30: right finger hits the racket frame"}
+{"roll": 75, "stage": "a roll", "why": "hand at 28/30: left finger hits the racket frame"}
+{"roll": -75, "stage": "a roll", "why": "hand at 28/30: right finger hits the racket frame"}
+OK []

@@ -1,0 +1,189 @@
+{
+ "model_facts": {
+  "rail_axis": "racket length (racket x; +x toward the head)",
+  "rail_travel_mm": [
+   -215.0,
+   160.0
+  ],
+  "base_length_along_rail_mm": 44.0,
+  "rule": "both bases slide on ONE rail: they keep their order (A on the throat side of B) and their jaw positions along the racket must stay >= 44 mm apart",
+  "fixed_central_clamp": "model clamp B on M09 at the head, rail x = 152.6 mm (11 mm inside M09-head)",
+  "tip_holder": "model clamp A, now at M07-throat, rail x = -151.4 mm"
+ },
+ "rail_table": [
+  {
+   "case": "fixed clamp at the HEAD (as now)",
+   "tip_enters": "M07-throat",
+   "normal_spot_rail_x_mm": -151.4,
+   "reachable_at_normal_11mm": true,
+   "closest_possible_depth_mm": 11.0,
+   "tip_must_reach_past_inner_wall_mm": 23.0
+  },
+  {
+   "case": "fixed clamp at the HEAD (as now)",
+   "tip_enters": "M06-head",
+   "normal_spot_rail_x_mm": 149.4,
+   "reachable_at_normal_11mm": false,
+   "closest_possible_depth_mm": 51.8,
+   "tip_must_reach_past_inner_wall_mm": 63.8
+  },
+  {
+   "case": "fixed clamp at the HEAD (as now)",
+   "tip_enters": "M05-throat",
+   "normal_spot_rail_x_mm": -144.7,
+   "reachable_at_normal_11mm": true,
+   "closest_possible_depth_mm": 11.0,
+   "tip_must_reach_past_inner_wall_mm": 23.0
+  },
+  {
+   "case": "fixed clamp at the HEAD (as now)",
+   "tip_enters": "M04-head",
+   "normal_spot_rail_x_mm": 140.5,
+   "reachable_at_normal_11mm": false,
+   "closest_possible_depth_mm": 42.9,
+   "tip_must_reach_past_inner_wall_mm": 54.9
+  },
+  {
+   "case": "fixed clamp at the HEAD (as now)",
+   "tip_enters": "M03-throat",
+   "normal_spot_rail_x_mm": -130.1,
+   "reachable_at_normal_11mm": true,
+   "closest_possible_depth_mm": 11.0,
+   "tip_must_reach_past_inner_wall_mm": 23.0
+  },
+  {
+   "case": "fixed clamp at the HEAD (as now)",
+   "tip_enters": "M02-head",
+   "normal_spot_rail_x_mm": 121.2,
+   "reachable_at_normal_11mm": false,
+   "closest_possible_depth_mm": 23.6,
+   "tip_must_reach_past_inner_wall_mm": 35.6
+  },
+  {
+   "case": "fixed clamp at the HEAD (as now)",
+   "tip_enters": "M01-throat",
+   "normal_spot_rail_x_mm": -94.8,
+   "reachable_at_normal_11mm": true,
+   "closest_possible_depth_mm": 11.0,
+   "tip_must_reach_past_inner_wall_mm": 23.0
+  },
+  {
+   "case": "fixed clamp at the THROAT instead",
+   "tip_enters": "M07-throat",
+   "normal_spot_rail_x_mm": -151.4,
+   "reachable_at_normal_11mm": false,
+   "closest_possible_depth_mm": 53.9,
+   "tip_must_reach_past_inner_wall_mm": 65.9
+  },
+  {
+   "case": "fixed clamp at the THROAT instead",
+   "tip_enters": "M06-head",
+   "normal_spot_rail_x_mm": 149.4,
+   "reachable_at_normal_11mm": true,
+   "closest_possible_depth_mm": 11.0,
+   "tip_must_reach_past_inner_wall_mm": 23.0
+  },
+  {
+   "case": "fixed clamp at the THROAT instead",
+   "tip_enters": "M05-throat",
+   "normal_spot_rail_x_mm": -144.7,
+   "reachable_at_normal_11mm": false,
+   "closest_possible_depth_mm": 47.1,
+   "tip_must_reach_past_inner_wall_mm": 59.1
+  },
+  {
+   "case": "fixed clamp at the THROAT instead",
+   "tip_enters": "M04-head",
+   "normal_spot_rail_x_mm": 140.5,
+   "reachable_at_normal_11mm": true,
+   "closest_possible_depth_mm": 11.0,
+   "tip_must_reach_past_inner_wall_mm": 23.0
+  },
+  {
+   "case": "fixed clamp at the THROAT instead",
+   "tip_enters": "M03-throat",
+   "normal_spot_rail_x_mm": -130.1,
+   "reachable_at_normal_11mm": false,
+   "closest_possible_depth_mm": 32.5,
+   "tip_must_reach_past_inner_wall_mm": 44.5
+  },
+  {
+   "case": "fixed clamp at the THROAT instead",
+   "tip_enters": "M02-head",
+   "normal_spot_rail_x_mm": 121.2,
+   "reachable_at_normal_11mm": true,
+   "closest_possible_depth_mm": 11.0,
+   "tip_must_reach_past_inner_wall_mm": 23.0
+  },
+  {
+   "case": "fixed clamp at the THROAT instead",
+   "tip_enters": "M01-throat",
+   "normal_spot_rail_x_mm": -94.8,
+   "reachable_at_normal_11mm": true,
+   "closest_possible_depth_mm": 11.0,
+   "tip_must_reach_past_inner_wall_mm": 23.0
+  }
+ ],
+ "model_check_M06_head": {
+  "base_gap_at_normal_spot_mm": -20.0,
+  "base_gap_at_closest_possible_spot_mm": 0.0,
+  "note": "negative = the two bases would overlap (impossible); measured with mj_geomDistance in the model"
+ },
+ "loop_legs_vs_fingers": {
+  "finger_opening_mm_each_side": 2.13,
+  "rows": [
+   {
+    "loop_legs": "M08-throat / M07-throat",
+    "leg_spacing_at_the_frame_mm": 10.7,
+    "open_finger_reaches_mm": 11.1,
+    "other_leg_clear_of_open_fingers": false
+   },
+   {
+    "loop_legs": "M07-head / M06-head",
+    "leg_spacing_at_the_frame_mm": 10.3,
+    "open_finger_reaches_mm": 11.1,
+    "other_leg_clear_of_open_fingers": false
+   },
+   {
+    "loop_legs": "M06-throat / M05-throat",
+    "leg_spacing_at_the_frame_mm": 13.3,
+    "open_finger_reaches_mm": 11.1,
+    "other_leg_clear_of_open_fingers": true
+   },
+   {
+    "loop_legs": "M05-head / M04-head",
+    "leg_spacing_at_the_frame_mm": 11.6,
+    "open_finger_reaches_mm": 11.1,
+    "other_leg_clear_of_open_fingers": false
+   },
+   {
+    "loop_legs": "M04-throat / M03-throat",
+    "leg_spacing_at_the_frame_mm": 25.0,
+    "open_finger_reaches_mm": 11.1,
+    "other_leg_clear_of_open_fingers": true
+   },
+   {
+    "loop_legs": "M03-head / M02-head",
+    "leg_spacing_at_the_frame_mm": 27.7,
+    "open_finger_reaches_mm": 11.1,
+    "other_leg_clear_of_open_fingers": true
+   },
+   {
+    "loop_legs": "M02-throat / M01-throat",
+    "leg_spacing_at_the_frame_mm": 32.1,
+    "open_finger_reaches_mm": 11.1,
+    "other_leg_clear_of_open_fingers": true
+   }
+  ],
+  "meaning": "grasping one leg close to the frame puts the other open finger onto the second leg unless the legs have moved apart there"
+ },
+ "string_budget_one_side": {
+  "eight_mains_mm": 2549,
+  "seven_outside_loops_mm (estimate: spacing + 40 mm)": 411,
+  "side_total_m": 2.96,
+  "plus_tie_off_and_handling_m": 0.5,
+  "whole_string_for_16_mains_m": 6.9,
+  "simulated_string_m": 3.3,
+  "note": "the simulated 3.3 m string has enough for M08 + M07 on side A (the test)"
+ }
+}

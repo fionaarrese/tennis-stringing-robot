@@ -1,0 +1,71 @@
+continuing from the saved state after step A14 (t = 231.2 s)
+  ok   step A15: end A: take the slack out of the loop around the frame
+        {"step": "A15", "name": "end A: take the slack out of the loop around the frame", "t_start": 231.2, "loop_before": {"loop_length_mm": 162.6, "loop_reaches_out_mm": 68.0, "loop_highest_above_racket_plane_mm": 10.4}, "tip_out_of_M07_head_after_release_mm": 11.5, "M08_grip": {"touched_string_before_closing": false, "finger_force_N": {"left": 38.6, "right": 38.8}, "finger_opening_mm": 0.483}, "M08_off_axis_before_mm": 8.48, "clamp_A_jaw_center_from_M08-throat_inner_end_mm": 11.0, "clamp_A_jaw_center_off_M08_axis_mm": 0.52, "clamp_A_touched_string_or_frame": [], "clamp_A_squeeze_on_M08_N": 27.7, "end_A_slid_while_M07_unclamped_mm": 19.67, "grips": [{"grip_force_N": {"left": 30.4, "right": 29.6}, 
+  ok   step A16: end A: release and check both mains
+        {"step": "A16", "name": "end A: release and check both mains", "t_start": 303.35, "tip_out_of_M07_head_mm": 85.8, "max_offset_from_hole_axis_mm": {"M07-head": null, "M07-throat": 2.47, "M08-throat": 2.069, "M08-head": 1.849, "M09-head": 1.81, "M09-throat": null, "M10-throat": null, "M10-head": null}, "hole_positions_along_string_from_tail_mm": {"M07-head": null, "M07-throat": 482.1, "M08-throat": 536.3, "M08-head": 877.2, "M09-head": 1779.0, "M09-throat": null, "M10-throat": null, "M10-head": null}, "loop": {"loop_length_mm": 42.1, "loop_reaches_out_mm": 16.6, "loop_highest_above_racket_plane_mm": 2.4}, "string_inside_frame_samples": 13, "max_bend_deg": 44.46, "clamp_closed": true, "clamp_sq
+  ok   step B4: end B: regrasp inside, beyond clamp B (clamp B opens)
+        {"step": "B4", "name": "end B: regrasp inside, beyond clamp B (clamp B opens)", "t_start": 309.95, "touched_string_before_closing": false, "finger_force_N": {"left": 39.0, "right": 39.1}, "finger_opening_mm": 0.48, "tip_ahead_of_fingers_mm": 14.9, "clamp_B_open": true, "ok": true, "t_end": 320.78, "robot_contacts_so_far": 0, "wall_seconds": 41.0, "max_string_frame_overlap_mm_so_far": 1.579, "robot_string_touches_so_far": 0}
+  ok   step C: clamp B moves to M10 at the throat
+        {"step": "C", "name": "clamp B moves to M10 at the throat", "t_start": 320.78, "clamp_B_jaw_center_from_M10-throat_inner_end_mm": 60.0, "clamp_B_jaw_center_off_M10_axis_mm": 0.52, "clamp_B_touched_string_or_frame": ["string"], "ok": true, "t_end": 328.08, "robot_contacts_so_far": 0, "wall_seconds": 26.2, "max_string_frame_overlap_mm_so_far": 1.579, "robot_string_touches_so_far": 0}
+  ok   step B5: end B: pull the string across the racket (M09)
+        {"step": "B5", "name": "end B: pull the string across the racket (M09)", "t_start": 328.08, "pull_length_mm": 289.7, "regrasps": 0, "lead_start_mm": 14.87, "lead_end_mm": 14.83, "slip_per_100_mm_pulled_mm": 0.015, "regrips_farther_back": 0, "total_slip_in_grip_mm": 0.043, "string_slid_into_M08_head_mm": 0.7, "max_bend_deg": 44.34, "A_string_slid_through_M08_head_mm": 0.7, "head_link": {"length_mm": 597.5, "reaches_out_mm": 45.0, "highest_above_string_plane_mm": 15.2}, "ok": true, "t_end": 343.78, "robot_contacts_so_far": 0, "wall_seconds": 61.4, "max_string_frame_overlap_mm_so_far": 1.579, "robot_string_touches_so_far": 1}
+  ok   step B6: end B: insert it through M09-throat
+        {"step": "B6", "name": "end B: insert it through M09-throat", "t_start": 343.78, "tip_out_of_second_hole_mm": 27.0, "ok": true, "t_end": 355.57, "robot_contacts_so_far": 0, "wall_seconds": 49.0, "max_string_frame_overlap_mm_so_far": 1.579, "robot_string_touches_so_far": 1}
+  ok   step B7: end B: release and check M09
+        {"step": "B7", "name": "end B: release and check M09", "t_start": 355.57, "tip_out_of_second_hole_mm": 24.6, "string_in_M09-head_max_offset_mm": 1.311, "string_in_M09-throat_max_offset_mm": 1.886, "head_link": {"length_mm": 557.8, "reaches_out_mm": 47.4, "highest_above_string_plane_mm": 2.4}, "ok": true, "t_end": 362.18, "robot_contacts_so_far": 0, "wall_seconds": 42.4, "max_string_frame_overlap_mm_so_far": 1.579, "robot_string_touches_so_far": 1}
+WARNING: Nan, Inf or huge value in QACC at DOF 62. The simulation is unstable. Time = 367.1140.
+
+  FAIL step B8: end B: pull more string out of M09-throat (slack for the loop)  -> grasp the tip outside the throat: close: the simulation became numerically unstable
+        {"step": "B8", "name": "end B: pull more string out of M09-throat (slack for the loop)", "t_start": 362.18, "ok": false, "detail": "grasp the tip outside the throat: close: the simulation became numerically unstable", "t_end": 0.0, "robot_contacts_so_far": 0, "wall_seconds": 39.0, "max_string_frame_overlap_mm_so_far": 2.487, "robot_string_touches_so_far": 1}
+{
+ "four_central_mains_complete": false,
+ "steps_ok": 25,
+ "steps_total": 34,
+ "string_runs_through_the_eight_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "right_finger touches the string 1000 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "pull across M09",
+   "t": 329.63,
+   "piece": 200
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.0024869402915550587,
+  "where": "grasp the tip outside the throat: close",
+  "t": 367.11,
+  "pos": [
+   0.0003,
+   0.1749,
+   1.0442
+  ],
+  "value_mm": 2.487
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.0013215318027341434,
+  "where": "clamp B: along the racket",
+  "t": 325.25,
+  "part": "tf7000_arm_side_R",
+  "value_mm": 1.322
+ },
+ "number_of_grasps": 22,
+ "simulated_seconds": 0.0,
+ "string": {
+  "pieces": 364,
+  "length_m": 1.82,
+  "piece_length_mm": 5.0
+ },
+ "setup": {
+  "machine": "TF7000 (stringing_machine/)",
+  "turntable_deg": 270.0,
+  "string_plane_height_m": 1.045,
+  "robot_base": [
+   -0.3,
+   0.1
+  ],
+  "clamps": "A on M07 11 mm inside the throat; B on M09 11 mm inside the head, later on M10 60 mm inside the throat"
+ }
+}
+wall time 581 s

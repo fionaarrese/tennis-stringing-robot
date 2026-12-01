@@ -1,0 +1,47 @@
+continuing from the saved state after step A15 (t = 283.2 s)
+  FAIL step A16: end A: release and check both mains  -> lift away (joint-space move): no collision-free way there (last problem: no IK solution)
+        {"step": "A16", "name": "end A: release and check both mains", "t_start": 283.19, "ok": false, "detail": "lift away (joint-space move): no collision-free way there (last problem: no IK solution)", "t_end": 283.59, "robot_contacts_so_far": 0, "wall_seconds": 4.3, "max_string_frame_overlap_mm_so_far": 0.422, "robot_string_touches_so_far": 0}
+{
+ "four_central_mains_complete": false,
+ "steps_ok": 19,
+ "steps_total": 34,
+ "string_runs_through_the_eight_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [],
+ "deepest_string_frame_overlap": {
+  "value": -0.0004219098845602617,
+  "where": "pull across M07",
+  "t": 205.25,
+  "pos": [
+   -0.0032,
+   0.1759,
+   1.0437
+  ],
+  "value_mm": 0.422
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.00036233282578252096,
+  "where": "insert into M09-head: regrasp",
+  "t": 20.28,
+  "part": "tf7000_clampB_jaw1",
+  "value_mm": 0.362
+ },
+ "number_of_grasps": 18,
+ "simulated_seconds": 283.6,
+ "string": {
+  "pieces": 364,
+  "length_m": 1.82,
+  "piece_length_mm": 5.0
+ },
+ "setup": {
+  "machine": "TF7000 (stringing_machine/)",
+  "turntable_deg": 270.0,
+  "string_plane_height_m": 1.045,
+  "robot_base": [
+   -0.3,
+   0.1
+  ],
+  "clamps": "A on M07 11 mm inside the throat; B on M09 11 mm inside the head, later on M10 60 mm inside the throat"
+ }
+}
+wall time 8 s

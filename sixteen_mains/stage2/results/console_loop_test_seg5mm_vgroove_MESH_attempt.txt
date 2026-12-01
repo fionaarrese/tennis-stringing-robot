@@ -1,0 +1,61 @@
+  ok   step T1: start: grasp 41 mm behind the tip (run 10 A9 shape)
+        {"step": "T1", "name": "start: grasp 41 mm behind the tip (run 10 A9 shape)", "t_start": 0.0, "touched_string_before_closing": false, "finger_force_N": {"left": 30.0, "right": 30.0}, "finger_opening_mm": 0.518, "held_piece": 42, "start": {"t": 2.303, "label": "start", "loop_high_mm": -1.41, "loop_low_mm": -14.64, "string_off_pad_centre_mm": 0.13, "grip_point_from_tip_mm": 40.61, "finger_q_mm": [0.573, 0.568], "finger_string_max_N": 16.9, "tip_progress_mm": -6.25, "overlap_in_step_mm": 0.267}, "ok": true, "t_end": 2.3, "robot_contacts_so_far": 0, "wall_seconds": 4.2, "max_string_frame_overlap_mm_in_step": 0.267}
+  ok   step T2: hold still 7 s
+        {"step": "T2", "name": "hold still 7 s", "t_start": 2.3, "slip_in_grip_mm": 5.2, "loop_high_max_mm": -0.32, "loop_high_end_mm": -0.93, "loop_low_end_mm": -22.85, "string_off_pad_centre_max_mm": 0.86, "string_off_pad_centre_end_mm": 0.76, "finger_string_max_N": 30.0, "finger_q_min_mm": 0.246, "ok": true, "t_end": 9.3, "robot_contacts_so_far": 0, "wall_seconds": 6.4, "max_string_frame_overlap_mm_in_step": 0.4}
+  ok   step T3: push 1
+        {"step": "T3", "name": "push 1", "t_start": 9.3, "aim_offsets_mm": [1.13, 0.02], "pad_moved_mm": 42.84, "tip_moved_mm": 42.83, "slip_in_grip_mm": 0.003, "tip_inside_hole_entry_mm": 31.4, "loop_high_max_mm": 2.71, "loop_high_end_mm": 2.71, "loop_low_end_mm": -16.33, "string_off_pad_centre_max_mm": 0.76, "string_off_pad_centre_end_mm": 0.69, "finger_string_max_N": 6.8, "finger_q_min_mm": 0.621, "ok": true, "t_end": 15.66, "robot_contacts_so_far": 0, "wall_seconds": 7.1, "max_string_frame_overlap_mm_in_step": 0.229}
+  ok   step T4: release and watch 2 s
+        {"step": "T4", "name": "release and watch 2 s", "t_start": 15.66, "string_off_pad_centre_right_after_release_mm": [-0.88, 0.0, 2.28], "string_off_pad_centre_after_2s_xyz_mm": [-0.87, 0.0, 2.14], "spring_back_at_fingers_mm": 2.31, "tip_moved_back_mm": 14.24, "loop_high_max_mm": 15.91, "loop_high_end_mm": 12.89, "loop_low_end_mm": -10.75, "string_off_pad_centre_max_mm": 2.5, "string_off_pad_centre_end_mm": 2.31, "finger_string_max_N": 320.0, "finger_q_min_mm": 0.621, "ok": true, "t_end": 18.06, "robot_contacts_so_far": 0, "wall_seconds": 2.1, "max_string_frame_overlap_mm_in_step": 0.325}
+  FAIL step T5: regrasp and push to 30 mm inside  -> regrasp: the fingers did not grip the string (finger forces {'left': 0.0, 'right': np.float64(0.0)})
+        {"step": "T5", "name": "regrasp and push to 30 mm inside", "t_start": 18.06, "ok": false, "detail": "regrasp: the fingers did not grip the string (finger forces {'left': 0.0, 'right': np.float64(0.0)})", "t_end": 20.82, "robot_contacts_so_far": 0, "wall_seconds": 3.0, "max_string_frame_overlap_mm_in_step": 1.293}
+{
+ "test": "loop_test_seg5mm_vgroove",
+ "all_steps_ok": false,
+ "simulated_s": 20.8,
+ "wall_s": 22.8,
+ "wall_s_per_simulated_s": 1.1,
+ "string_m": 0.255,
+ "deepest_string_frame_overlap_mm": 1.293,
+ "deepest_overlap_where": {
+  "value": -0.0012926338423566413,
+  "where": "open fingers onto the string",
+  "t": 19.73,
+  "pos": [
+   0.0085,
+   0.2836,
+   1.0543
+  ]
+ },
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "hand touches the string 240 mm from end B (robot body)",
+   "part": "hand",
+   "during": "slide back along the string (open)",
+   "t": 18.58,
+   "piece": 48
+  },
+  {
+   "what": "hand touches the string 250 mm from end B (robot body)",
+   "part": "hand",
+   "during": "open fingers onto the string",
+   "t": 19.02,
+   "piece": 50
+  },
+  {
+   "what": "right_finger touches the string 90 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "open fingers onto the string",
+   "t": 19.55,
+   "piece": 18
+  },
+  {
+   "what": "right_finger touches the string 80 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "regrasp",
+   "t": 20.33,
+   "piece": 16
+  }
+ ],
+ "unstable": false
+}

@@ -1,0 +1,51 @@
+# --- environments / caches (reproducible) ---
+.venv/
+venv*/
+__pycache__/
+*.pyc
+MUJOCO_LOG.TXT
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- large research data: distributed as GitHub Release assets (docs/DATA.md), never committed ---
+*.pkl
+*.npz
+*.npy
+*.mp4
+*.webm
+**/_parts/
+
+# research screenshots / figures (≈190 MB, kept in the archive); only the curated presentation images are public
+*.png
+*.jpg
+!research_videos/final_mains_demo/screenshots/*.png
+!research_videos/knot_final_assisted/screenshots/*.png
+!docs/media/**
+
+# per-step physics logs of every run (170 files, 1.1 GB; kept in the research archive)
+six_mains/results/six_log_*.json
+
+# --- third-party material that must NOT be redistributed ---
+racket_v3/reference/*.pdf
+racket_v3/reference/*.jpg
+
+# --- third-party repository: only the Panda model is used and vendored ---
+mujoco_menagerie/*
+!mujoco_menagerie/franka_emika_panda/
+
+# --- local-only archives (kept in the private research backup) ---
+backups/
+milestones/
+
+# --- secrets (none found in the audit; ignored defensively) ---
+.env
+.env.*
+*.pem
+*.key
+
+# release downloads (docs/DATA.md)
+_downloads/

@@ -1,0 +1,965 @@
+{
+ "robot_base": [
+  0.3,
+  -0.1
+ ],
+ "racket_height": 0.55,
+ "reports": {
+  "0": [
+   {
+    "name": "C19-y",
+    "level": 1,
+    "reason": "collision",
+    "detail": "arm/hand hits the racket"
+   },
+   {
+    "name": "C18-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.039
+   },
+   {
+    "name": "C17-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.042
+   },
+   {
+    "name": "C16-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.046
+   },
+   {
+    "name": "C15-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.041
+   },
+   {
+    "name": "C14-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.038
+   },
+   {
+    "name": "C13-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.035
+   },
+   {
+    "name": "C12-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.032
+   },
+   {
+    "name": "C11-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.029
+   },
+   {
+    "name": "C10-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.027
+   },
+   {
+    "name": "C09-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.025
+   },
+   {
+    "name": "C08-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.023
+   },
+   {
+    "name": "C07-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.022
+   },
+   {
+    "name": "C06-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.021
+   },
+   {
+    "name": "C05-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.02
+   },
+   {
+    "name": "C04-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.02
+   },
+   {
+    "name": "C03-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.02
+   },
+   {
+    "name": "C02-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.046
+   },
+   {
+    "name": "C01-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.066
+   },
+   {
+    "name": "C01+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.017
+   },
+   {
+    "name": "C02+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.025
+   },
+   {
+    "name": "C03+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.022
+   },
+   {
+    "name": "C04+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.022
+   },
+   {
+    "name": "C05+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.023
+   },
+   {
+    "name": "C06+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.024
+   },
+   {
+    "name": "C07+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.024
+   },
+   {
+    "name": "C08+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.025
+   },
+   {
+    "name": "C09+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.026
+   },
+   {
+    "name": "C10+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.027
+   },
+   {
+    "name": "C11+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.028
+   },
+   {
+    "name": "C12+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.028
+   },
+   {
+    "name": "C13+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.029
+   },
+   {
+    "name": "C14+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.03
+   },
+   {
+    "name": "C15+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.031
+   },
+   {
+    "name": "C16+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.032
+   },
+   {
+    "name": "C17+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.034
+   },
+   {
+    "name": "C18+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.035
+   },
+   {
+    "name": "C19+y",
+    "level": 0,
+    "reason": "orientation",
+    "detail": "hand gets there but cannot point the probe along the hole"
+   }
+  ],
+  "180": [
+   {
+    "name": "C19-y",
+    "level": 1,
+    "reason": "collision",
+    "detail": "arm/hand hits the racket"
+   },
+   {
+    "name": "C18-y",
+    "level": 1,
+    "reason": "collision",
+    "detail": "arm/hand hits the racket"
+   },
+   {
+    "name": "C17-y",
+    "level": 1,
+    "reason": "collision",
+    "detail": "arm/hand hits the racket"
+   },
+   {
+    "name": "C16-y",
+    "level": 1,
+    "reason": "collision",
+    "detail": "arm/hand hits the racket"
+   },
+   {
+    "name": "C15-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.027
+   },
+   {
+    "name": "C14-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.028
+   },
+   {
+    "name": "C13-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.028
+   },
+   {
+    "name": "C12-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.028
+   },
+   {
+    "name": "C11-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.029
+   },
+   {
+    "name": "C10-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.03
+   },
+   {
+    "name": "C09-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.03
+   },
+   {
+    "name": "C08-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.031
+   },
+   {
+    "name": "C07-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.031
+   },
+   {
+    "name": "C06-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.032
+   },
+   {
+    "name": "C05-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.033
+   },
+   {
+    "name": "C04-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.034
+   },
+   {
+    "name": "C03-y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.035
+   },
+   {
+    "name": "C02-y",
+    "level": 0,
+    "reason": "orientation",
+    "detail": "hand gets there but cannot point the probe along the hole"
+   },
+   {
+    "name": "C01-y",
+    "level": 0,
+    "reason": "orientation",
+    "detail": "hand gets there but cannot point the probe along the hole"
+   },
+   {
+    "name": "C01+y",
+    "level": 1,
+    "reason": "collision",
+    "detail": "arm/hand hits the racket"
+   },
+   {
+    "name": "C02+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.165
+   },
+   {
+    "name": "C03+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.096
+   },
+   {
+    "name": "C04+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.11
+   },
+   {
+    "name": "C05+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.129
+   },
+   {
+    "name": "C06+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.696
+   },
+   {
+    "name": "C07+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.052
+   },
+   {
+    "name": "C08+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.041
+   },
+   {
+    "name": "C09+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.036
+   },
+   {
+    "name": "C10+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.032
+   },
+   {
+    "name": "C11+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.029
+   },
+   {
+    "name": "C12+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.025
+   },
+   {
+    "name": "C13+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.023
+   },
+   {
+    "name": "C14+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.021
+   },
+   {
+    "name": "C15+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.019
+   },
+   {
+    "name": "C16+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.019
+   },
+   {
+    "name": "C17+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.019
+   },
+   {
+    "name": "C18+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.02
+   },
+   {
+    "name": "C19+y",
+    "level": 3,
+    "reason": null,
+    "detail": null,
+    "max_offset_mm": 0.042
+   }
+  ]
+ },
+ "combined": [
+  {
+   "name": "C19-y",
+   "level": 1,
+   "reason": "collision",
+   "detail": "arm/hand hits the racket",
+   "verified_at": []
+  },
+  {
+   "name": "C18-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.039,
+   "verified_at": [
+    0
+   ]
+  },
+  {
+   "name": "C17-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.042,
+   "verified_at": [
+    0
+   ]
+  },
+  {
+   "name": "C16-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.046,
+   "verified_at": [
+    0
+   ]
+  },
+  {
+   "name": "C15-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.041,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C14-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.038,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C13-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.035,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C12-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.032,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C11-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.029,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C10-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.027,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C09-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.025,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C08-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.023,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C07-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.022,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C06-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.021,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C05-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.02,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C04-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.02,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C03-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.02,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C02-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.046,
+   "verified_at": [
+    0
+   ]
+  },
+  {
+   "name": "C01-y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.066,
+   "verified_at": [
+    0
+   ]
+  },
+  {
+   "name": "C01+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.017,
+   "verified_at": [
+    0
+   ]
+  },
+  {
+   "name": "C02+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.025,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C03+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.022,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C04+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.022,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C05+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.023,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C06+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.024,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C07+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.024,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C08+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.025,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C09+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.026,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C10+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.027,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C11+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.028,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C12+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.028,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C13+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.029,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C14+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.03,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C15+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.031,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C16+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.032,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C17+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.034,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C18+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.035,
+   "verified_at": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "C19+y",
+   "level": 3,
+   "reason": null,
+   "detail": null,
+   "max_offset_mm": 0.042,
+   "verified_at": [
+    180
+   ]
+  }
+ ],
+ "counts": {
+  "0deg": {
+   "ik_reachable": 37,
+   "collision_free": 36,
+   "verified": 36,
+   "unreachable": 1
+  },
+  "180deg": {
+   "ik_reachable": 36,
+   "collision_free": 31,
+   "verified": 31,
+   "unreachable": 2
+  },
+  "combined": {
+   "ik_reachable": 38,
+   "collision_free": 37,
+   "verified": 37,
+   "unreachable": 0
+  }
+ }
+}

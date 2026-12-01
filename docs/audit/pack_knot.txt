@@ -1,0 +1,11 @@
+six_mains/checkpoints/knot_autonomous_final/dual_a1_after_H5r.pkl
+six_mains/checkpoints/knot_autonomous_final/dual_t3_after_F1.pkl
+six_mains/checkpoints/knot_autonomous_final/states_t3.pkl
+six_mains/checkpoints/knot_dual_panda_short/states_s1.pkl
+six_mains/checkpoints/knot_final_assisted/final_robot_tightened_parnell_released_stable.pkl
+six_mains/checkpoints/knot_final_assisted/loose_parnell_init_1.pkl
+six_mains/checkpoints/knot_final_assisted/loose_parnell_settled_1.pkl
+six_mains/checkpoints/knot_final_assisted/robot_1_load_10N.pkl
+six_mains/checkpoints/knot_final_assisted/robot_1_load_5N.pkl
+six_mains/checkpoints/knot_final_assisted/states_init_1.pkl
+six_mains/checkpoints/knot_final_assisted/states_robot_1.pkl

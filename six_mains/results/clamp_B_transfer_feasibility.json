@@ -1,0 +1,1089 @@
+{
+ "start": "checkpoints/transition/after_A11.pkl (no physics in this study)",
+ "clamp_B_now": {
+  "rail": 0.1526,
+  "cross": 0.0054,
+  "holds": "end B, 30.75 mm from its tip, 11 mm inside M09-head"
+ },
+ "A13_A14_with_clamp_B_on_M08": {
+  "clamp B as now (on end B, M09-head, 11 mm), along M07": {
+   "closest_pad_to_M07_head_inner_end_mm": 4,
+   "A14_needs_mm": 4,
+   "A14_ok": true,
+   "first_refusal": null
+  },
+  "clamp B on M08, 11 mm inside the head, along M07": {
+   "closest_pad_to_M07_head_inner_end_mm": 4,
+   "A14_needs_mm": 4,
+   "A14_ok": true,
+   "first_refusal": null
+  },
+  "clamp B on M08, 11 mm inside the head, along M09": {
+   "closest_pad_to_M07_head_inner_end_mm": 4,
+   "A14_needs_mm": 4,
+   "A14_ok": true,
+   "first_refusal": null
+  },
+  "clamp B on M08, 30 mm inside the head, along M07": {
+   "closest_pad_to_M07_head_inner_end_mm": 4,
+   "A14_needs_mm": 4,
+   "A14_ok": true,
+   "first_refusal": null
+  },
+  "clamp B on M08, 30 mm inside the head, along M09": {
+   "closest_pad_to_M07_head_inner_end_mm": 4,
+   "A14_needs_mm": 4,
+   "A14_ok": true,
+   "first_refusal": null
+  },
+  "clamp B on M08, 60 mm inside the head, along M07": {
+   "closest_pad_to_M07_head_inner_end_mm": 4,
+   "A14_needs_mm": 4,
+   "A14_ok": true,
+   "first_refusal": null
+  },
+  "clamp B on M08, 60 mm inside the head, along M09": {
+   "closest_pad_to_M07_head_inner_end_mm": 4,
+   "A14_needs_mm": 4,
+   "A14_ok": true,
+   "first_refusal": null
+  },
+  "clamp B on M08, 100 mm inside the head, along M07": {
+   "closest_pad_to_M07_head_inner_end_mm": 4,
+   "A14_needs_mm": 4,
+   "A14_ok": true,
+   "first_refusal": null
+  },
+  "clamp B on M08, 100 mm inside the head, along M09": {
+   "closest_pad_to_M07_head_inner_end_mm": 4,
+   "A14_needs_mm": 4,
+   "A14_ok": true,
+   "first_refusal": null
+  }
+ },
+ "end_B_control_outside_draw_out": {
+  "refused_closer_points": 4,
+  "grasp_from_end_B_mm": 80,
+  "outside_M09_head_mm": 23.6,
+  "clearance_to_other_string_mm": 17.8,
+  "string_slope_down_deg": 17.1,
+  "finger_tilt_deg": 17.1,
+  "grasp": "ok",
+  "draw_out_lower_release": "ok",
+  "end_B_after_draw_out_mm_outside_M09_head": 25
+ },
+ "end_B_control_inside_grasp": {
+  "grasp_from_end_B_mm": 17.5,
+  "pad_beyond_clamp_B_jaws_mm": 12,
+  "string_ahead_of_pad_centre_mm": 17.5,
+  "nearest_other_string_mm": 12.1,
+  "open_fingers_clear": false,
+  "grasp": "ok",
+  "hand_vs_clamp_B_path_mm": {
+   "min_mm": 6.1,
+   "pair": [
+    "tf7000_clampB_tower",
+    "R_pad_11"
+   ]
+  },
+  "release_and_lift": "ok"
+ },
+ "clamp_B_path": [
+  {
+   "depth_from_M08_head_inner_end_mm": 11,
+   "joint_targets": {
+    "rail": 0.1526,
+    "cross": -0.0054
+   },
+   "path": [
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -0.0,
+     "racket_mm": 5.97,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 1.48,
+     "string_piece": "string_g13"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -5.5,
+     "racket_mm": 6.61,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 1.5,
+     "string_piece": "string_g11"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -11.0,
+     "racket_mm": 7.5,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 5.1,
+     "string_piece": "string_g10"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -16.5,
+     "racket_mm": 7.5,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 10.06,
+     "string_piece": "string_g9"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.14,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": 0.0036,
+     "lift_mm": -22.0,
+     "racket_mm": 9.56,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": 0.0018,
+     "lift_mm": -22.0,
+     "racket_mm": 9.7,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0,
+     "lift_mm": -22.0,
+     "racket_mm": 9.77,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0018,
+     "lift_mm": -22.0,
+     "racket_mm": 9.7,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.04,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0036,
+     "lift_mm": -22.0,
+     "racket_mm": 9.56,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.26,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.68,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.68,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.68,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.68,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.68,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.68,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.68,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -16.5,
+     "racket_mm": 7.5,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 10.84,
+     "string_piece": "string_g9"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -11.0,
+     "racket_mm": 7.5,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 6.45,
+     "string_piece": "string_g10"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -5.5,
+     "racket_mm": 6.6,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 2.05,
+     "string_piece": "string_g541"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -0.0,
+     "racket_mm": 5.97,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 1.24,
+     "string_piece": "string_g542"
+    }
+   ],
+   "min_racket_mm": 5.97,
+   "min_clamp_A_mm": 50.0,
+   "min_robot_mm": 50.0,
+   "min_string_mm_while_lowered_or_moving": 1.48,
+   "raised_M08_string_sideways_off_jaw_centre_mm": [
+    0.18,
+    0.18
+   ],
+   "open_jaw_free_space_each_side_mm": 1.5
+  },
+  {
+   "depth_from_M08_head_inner_end_mm": 30,
+   "joint_targets": {
+    "rail": 0.1336,
+    "cross": -0.0054
+   },
+   "path": [
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -0.0,
+     "racket_mm": 5.97,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 1.48,
+     "string_piece": "string_g13"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -5.5,
+     "racket_mm": 6.61,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 1.5,
+     "string_piece": "string_g11"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -11.0,
+     "racket_mm": 7.5,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 5.1,
+     "string_piece": "string_g10"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -16.5,
+     "racket_mm": 7.5,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 10.06,
+     "string_piece": "string_g9"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.14,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": 0.0036,
+     "lift_mm": -22.0,
+     "racket_mm": 9.56,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": 0.0018,
+     "lift_mm": -22.0,
+     "racket_mm": 9.7,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0,
+     "lift_mm": -22.0,
+     "racket_mm": 9.77,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0018,
+     "lift_mm": -22.0,
+     "racket_mm": 9.7,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.04,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0036,
+     "lift_mm": -22.0,
+     "racket_mm": 9.56,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.26,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.68,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1494,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 12.06,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 14.63,
+     "string_piece": "string_g7"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1462,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 14.9,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 13.58,
+     "string_piece": "string_g6"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1431,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 17.84,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 12.55,
+     "string_piece": "string_g5"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1399,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 20.84,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 11.52,
+     "string_piece": "string_g4"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1367,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 23.87,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 10.52,
+     "string_piece": "string_g2"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1336,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 26.93,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 9.53,
+     "string_piece": "string_g1"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1336,
+     "cross": -0.0054,
+     "lift_mm": -16.5,
+     "racket_mm": 26.32,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 5.46,
+     "string_piece": "string_g2"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1336,
+     "cross": -0.0054,
+     "lift_mm": -11.0,
+     "racket_mm": 26.19,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 4.09,
+     "string_piece": "string_g4"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1336,
+     "cross": -0.0054,
+     "lift_mm": -5.5,
+     "racket_mm": 25.31,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 2.51,
+     "string_piece": "string_g545"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1336,
+     "cross": -0.0054,
+     "lift_mm": -0.0,
+     "racket_mm": 24.96,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 0.82,
+     "string_piece": "string_g546"
+    }
+   ],
+   "min_racket_mm": 5.97,
+   "min_clamp_A_mm": 50.0,
+   "min_robot_mm": 50.0,
+   "min_string_mm_while_lowered_or_moving": 1.48,
+   "raised_M08_string_sideways_off_jaw_centre_mm": [
+    0.67,
+    0.67
+   ],
+   "open_jaw_free_space_each_side_mm": 1.5
+  },
+  {
+   "depth_from_M08_head_inner_end_mm": 60,
+   "joint_targets": {
+    "rail": 0.1036,
+    "cross": -0.0054
+   },
+   "path": [
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -0.0,
+     "racket_mm": 5.97,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 1.48,
+     "string_piece": "string_g13"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -5.5,
+     "racket_mm": 6.61,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 1.5,
+     "string_piece": "string_g11"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -11.0,
+     "racket_mm": 7.5,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 5.1,
+     "string_piece": "string_g10"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -16.5,
+     "racket_mm": 7.5,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 10.06,
+     "string_piece": "string_g9"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.14,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": 0.0036,
+     "lift_mm": -22.0,
+     "racket_mm": 9.56,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": 0.0018,
+     "lift_mm": -22.0,
+     "racket_mm": 9.7,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0,
+     "lift_mm": -22.0,
+     "racket_mm": 9.77,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0018,
+     "lift_mm": -22.0,
+     "racket_mm": 9.7,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.04,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0036,
+     "lift_mm": -22.0,
+     "racket_mm": 9.56,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.26,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.68,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1444,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 16.6,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 12.98,
+     "string_piece": "string_g5"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1362,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 24.35,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 10.36,
+     "string_piece": "string_g2"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1281,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 32.25,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 7.92,
+     "string_piece": "string_g0"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1199,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 40.19,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 7.77,
+     "string_piece": "string_g0"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1117,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 48.13,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 11.42,
+     "string_piece": "string_g0"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1036,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 18.16,
+     "string_piece": "string_g0"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1036,
+     "cross": -0.0054,
+     "lift_mm": -16.5,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 13.22,
+     "string_piece": "string_g552"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1036,
+     "cross": -0.0054,
+     "lift_mm": -11.0,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 7.79,
+     "string_piece": "string_g552"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1036,
+     "cross": -0.0054,
+     "lift_mm": -5.5,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 2.63,
+     "string_piece": "string_g552"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.1036,
+     "cross": -0.0054,
+     "lift_mm": -0.0,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 1.01,
+     "string_piece": "string_g551"
+    }
+   ],
+   "min_racket_mm": 5.97,
+   "min_clamp_A_mm": 50.0,
+   "min_robot_mm": 50.0,
+   "min_string_mm_while_lowered_or_moving": 1.48,
+   "raised_M08_string_sideways_off_jaw_centre_mm": [
+    0.4,
+    0.4
+   ],
+   "open_jaw_free_space_each_side_mm": 1.5
+  },
+  {
+   "depth_from_M08_head_inner_end_mm": 100,
+   "joint_targets": {
+    "rail": 0.0636,
+    "cross": -0.0054
+   },
+   "path": [
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -0.0,
+     "racket_mm": 5.97,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 1.48,
+     "string_piece": "string_g13"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -5.5,
+     "racket_mm": 6.61,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 1.5,
+     "string_piece": "string_g11"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -11.0,
+     "racket_mm": 7.5,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 5.1,
+     "string_piece": "string_g10"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -16.5,
+     "racket_mm": 7.5,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 10.06,
+     "string_piece": "string_g9"
+    },
+    {
+     "phase": "lower",
+     "rail": 0.1526,
+     "cross": 0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.14,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": 0.0036,
+     "lift_mm": -22.0,
+     "racket_mm": 9.56,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": 0.0018,
+     "lift_mm": -22.0,
+     "racket_mm": 9.7,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0,
+     "lift_mm": -22.0,
+     "racket_mm": 9.77,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.0,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0018,
+     "lift_mm": -22.0,
+     "racket_mm": 9.7,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.04,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0036,
+     "lift_mm": -22.0,
+     "racket_mm": 9.56,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.26,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "across",
+     "rail": 0.1526,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 9.42,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 15.68,
+     "string_piece": "string_g8"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1377,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 22.91,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 10.83,
+     "string_piece": "string_g3"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1229,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 37.27,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 7.76,
+     "string_piece": "string_g0"
+    },
+    {
+     "phase": "along",
+     "rail": 0.1081,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 14.27,
+     "string_piece": "string_g0"
+    },
+    {
+     "phase": "along",
+     "rail": 0.0932,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 18.37,
+     "string_piece": "string_g554"
+    },
+    {
+     "phase": "along",
+     "rail": 0.0784,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 17.61,
+     "string_piece": "string_g557"
+    },
+    {
+     "phase": "along",
+     "rail": 0.0636,
+     "cross": -0.0054,
+     "lift_mm": -22.0,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 16.65,
+     "string_piece": "string_g560"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.0636,
+     "cross": -0.0054,
+     "lift_mm": -16.5,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 11.17,
+     "string_piece": "string_g560"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.0636,
+     "cross": -0.0054,
+     "lift_mm": -11.0,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 5.71,
+     "string_piece": "string_g560"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.0636,
+     "cross": -0.0054,
+     "lift_mm": -5.5,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 0.59,
+     "string_piece": "string_g560"
+    },
+    {
+     "phase": "raise",
+     "rail": 0.0636,
+     "cross": -0.0054,
+     "lift_mm": -0.0,
+     "racket_mm": 50.0,
+     "clamp_A_mm": 50.0,
+     "robot_mm": 50.0,
+     "string_mm": 0.3,
+     "string_piece": "string_g560"
+    }
+   ],
+   "min_racket_mm": 5.97,
+   "min_clamp_A_mm": 50.0,
+   "min_robot_mm": 50.0,
+   "min_string_mm_while_lowered_or_moving": 0.59,
+   "raised_M08_string_sideways_off_jaw_centre_mm": [
+    -1.14,
+    -1.14
+   ],
+   "open_jaw_free_space_each_side_mm": 1.5
+  }
+ ]
+}

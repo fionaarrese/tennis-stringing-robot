@@ -1,0 +1,375 @@
+{
+ "racket": "Wilson Blade 98 16x19 v9 reconstruction",
+ "rules": {
+  "mains_skip": [
+   "8T",
+   "8H"
+  ],
+  "mains_tie_off": [
+   "5H"
+  ],
+  "crosses_start": "8H (top)",
+  "crosses_tie_off_one_piece": [
+   "6T"
+  ],
+  "crosses_tie_off_two_piece": [
+   "9H",
+   "6T"
+  ],
+  "string_length": "one piece 11.0 m, or 6.1 m mains + 5.2 m crosses; start mains at head"
+ },
+ "mains": [
+  {
+   "main": "M01",
+   "dir": "throat->head",
+   "bed_mm": 215.72868549638918,
+   "holes_mm": 23.887398720283475,
+   "total_mm": 239.61608421667265,
+   "head": "9H left",
+   "throat": "9T left"
+  },
+  {
+   "main": "M02",
+   "dir": "head->throat",
+   "bed_mm": 259.2608995317266,
+   "holes_mm": 27.299953524160898,
+   "total_mm": 286.56085305588755,
+   "head": "7H left",
+   "throat": "7T left"
+  },
+  {
+   "main": "M03",
+   "dir": "throat->head",
+   "bed_mm": 283.657,
+   "holes_mm": 31.46283213628595,
+   "total_mm": 315.11983213628594,
+   "head": "6H left",
+   "throat": "6T left"
+  },
+  {
+   "main": "M04",
+   "dir": "head->throat",
+   "bed_mm": 301.69100000000003,
+   "holes_mm": 29.456681262668138,
+   "total_mm": 331.1476812626682,
+   "head": "5H left",
+   "throat": "5T left"
+  },
+  {
+   "main": "M05",
+   "dir": "throat->head",
+   "bed_mm": 311.861,
+   "holes_mm": 27.038000000000007,
+   "total_mm": 338.899,
+   "head": "4H left",
+   "throat": "4T left"
+  },
+  {
+   "main": "M06",
+   "dir": "head->throat",
+   "bed_mm": 320.565,
+   "holes_mm": 26.231000000000005,
+   "total_mm": 346.796,
+   "head": "3H left",
+   "throat": "3T left"
+  },
+  {
+   "main": "M07",
+   "dir": "throat->head",
+   "bed_mm": 324.949,
+   "holes_mm": 25.837,
+   "total_mm": 350.786,
+   "head": "2H left",
+   "throat": "2T left"
+  },
+  {
+   "main": "M08",
+   "dir": "head->throat",
+   "bed_mm": 327.185,
+   "holes_mm": 25.575000000000014,
+   "total_mm": 352.76,
+   "head": "1H left",
+   "throat": "1T left"
+  },
+  {
+   "main": "M09",
+   "dir": "head->throat",
+   "bed_mm": 327.185,
+   "holes_mm": 25.575000000000014,
+   "total_mm": 352.76,
+   "head": "1H right",
+   "throat": "1T right"
+  },
+  {
+   "main": "M10",
+   "dir": "throat->head",
+   "bed_mm": 324.949,
+   "holes_mm": 25.837,
+   "total_mm": 350.786,
+   "head": "2H right",
+   "throat": "2T right"
+  },
+  {
+   "main": "M11",
+   "dir": "head->throat",
+   "bed_mm": 320.565,
+   "holes_mm": 26.231000000000005,
+   "total_mm": 346.796,
+   "head": "3H right",
+   "throat": "3T right"
+  },
+  {
+   "main": "M12",
+   "dir": "throat->head",
+   "bed_mm": 311.861,
+   "holes_mm": 27.038000000000007,
+   "total_mm": 338.899,
+   "head": "4H right",
+   "throat": "4T right"
+  },
+  {
+   "main": "M13",
+   "dir": "head->throat",
+   "bed_mm": 301.69100000000003,
+   "holes_mm": 29.456681262668138,
+   "total_mm": 331.1476812626682,
+   "head": "5H right",
+   "throat": "5T right"
+  },
+  {
+   "main": "M14",
+   "dir": "throat->head",
+   "bed_mm": 283.657,
+   "holes_mm": 31.46283213628595,
+   "total_mm": 315.11983213628594,
+   "head": "6H right",
+   "throat": "6T right"
+  },
+  {
+   "main": "M15",
+   "dir": "head->throat",
+   "bed_mm": 259.2608995317266,
+   "holes_mm": 27.299953524160898,
+   "total_mm": 286.56085305588755,
+   "head": "7H right",
+   "throat": "7T right"
+  },
+  {
+   "main": "M16",
+   "dir": "throat->head",
+   "bed_mm": 215.72868549638918,
+   "holes_mm": 23.887398720283475,
+   "total_mm": 239.61608421667265,
+   "head": "9H right",
+   "throat": "9T right"
+  }
+ ],
+ "loops_side_A": [
+  {
+   "from": "M08-throat",
+   "to": "M07-throat",
+   "labels": "1T left -> 2T left",
+   "chord_mm": 10.729785552377084,
+   "along_frame_mm": 16.09760036560503,
+   "outline": "throat opening",
+   "snap_mm": [
+    1.3110689785227243,
+    0.49803223541699226
+   ]
+  },
+  {
+   "from": "M07-head",
+   "to": "M06-head",
+   "labels": "2H left -> 3H left",
+   "chord_mm": 10.262416869334437,
+   "along_frame_mm": 12.239040336196844,
+   "outline": "outside",
+   "snap_mm": [
+    0.013190869023461099,
+    0.016907506564335054
+   ]
+  },
+  {
+   "from": "M06-throat",
+   "to": "M05-throat",
+   "labels": "3T left -> 4T left",
+   "chord_mm": 13.299592813315753,
+   "along_frame_mm": 19.651052219824173,
+   "outline": "throat opening",
+   "snap_mm": [
+    0.42610107395372115,
+    0.33045836570324666
+   ]
+  },
+  {
+   "from": "M05-head",
+   "to": "M04-head",
+   "labels": "4H left -> 5H left",
+   "chord_mm": 11.59054601819949,
+   "along_frame_mm": 13.557412476450498,
+   "outline": "outside",
+   "snap_mm": [
+    0.18496308019841062,
+    0.19470720107360154
+   ]
+  },
+  {
+   "from": "M04-throat",
+   "to": "M03-throat",
+   "labels": "5T left -> 6T left",
+   "chord_mm": 24.978416483035904,
+   "along_frame_mm": 66.1784164830359,
+   "outline": "crosses the throat arm (3D)",
+   "note": "ESTIMATE: entries on different outline loops (throat opening vs outside); the loop must pass over the throat arm - path not defined by the model, verify on a real racket"
+  },
+  {
+   "from": "M03-head",
+   "to": "M02-head",
+   "labels": "6H left -> 7H left",
+   "chord_mm": 27.685213562477703,
+   "along_frame_mm": 29.68586804933222,
+   "outline": "outside",
+   "snap_mm": [
+    0.13806928370111124,
+    0.206072719432732
+   ]
+  },
+  {
+   "from": "M02-throat",
+   "to": "M01-throat",
+   "labels": "7T left -> 9T left",
+   "chord_mm": 32.11126313305038,
+   "along_frame_mm": 35.648006782874134,
+   "outline": "outside",
+   "snap_mm": [
+    0.478202614950652,
+    0.15510050451971424
+   ]
+  }
+ ],
+ "loops_side_B": [
+  {
+   "from": "M09-throat",
+   "to": "M10-throat",
+   "labels": "1T right -> 2T right",
+   "chord_mm": 10.729785552377084,
+   "along_frame_mm": 16.09760036560503,
+   "outline": "throat opening",
+   "snap_mm": [
+    1.3110689785227243,
+    0.49803223541699226
+   ]
+  },
+  {
+   "from": "M10-head",
+   "to": "M11-head",
+   "labels": "2H right -> 3H right",
+   "chord_mm": 10.262416869334437,
+   "along_frame_mm": 12.358616647294689,
+   "outline": "outside",
+   "snap_mm": [
+    0.07137152406986187,
+    0.06475823802748035
+   ]
+  },
+  {
+   "from": "M11-throat",
+   "to": "M12-throat",
+   "labels": "3T right -> 4T right",
+   "chord_mm": 13.299592813315753,
+   "along_frame_mm": 19.651052219824173,
+   "outline": "throat opening",
+   "snap_mm": [
+    0.42610107395372115,
+    0.33045836570324666
+   ]
+  },
+  {
+   "from": "M12-head",
+   "to": "M13-head",
+   "labels": "4H right -> 5H right",
+   "chord_mm": 11.59054601819949,
+   "along_frame_mm": 14.077771780444944,
+   "outline": "outside",
+   "snap_mm": [
+    0.2605193931106108,
+    0.12858854143215034
+   ]
+  },
+  {
+   "from": "M13-throat",
+   "to": "M14-throat",
+   "labels": "5T right -> 6T right",
+   "chord_mm": 24.978416483035904,
+   "along_frame_mm": 66.1784164830359,
+   "outline": "crosses the throat arm (3D)",
+   "note": "ESTIMATE: entries on different outline loops (throat opening vs outside); the loop must pass over the throat arm - path not defined by the model, verify on a real racket"
+  },
+  {
+   "from": "M14-head",
+   "to": "M15-head",
+   "labels": "6H right -> 7H right",
+   "chord_mm": 27.685213562477703,
+   "along_frame_mm": 29.685796820198313,
+   "outline": "outside",
+   "snap_mm": [
+    0.20446100873981465,
+    0.07450429293218741
+   ]
+  },
+  {
+   "from": "M15-throat",
+   "to": "M16-throat",
+   "labels": "7T right -> 9T right",
+   "chord_mm": 32.11126313305038,
+   "along_frame_mm": 35.51520538087358,
+   "outline": "outside",
+   "snap_mm": [
+    0.478202614950652,
+    0.0888216606346208
+   ]
+  }
+ ],
+ "head_link": {
+  "from": "M08-head",
+  "to": "M09-head",
+  "labels": "1H left -> 1H right",
+  "chord_mm": 10.788,
+  "along_frame_mm": 13.26658524839852,
+  "outline": "outside",
+  "snap_mm": [
+   0.2568946686006578,
+   0.19069800071029624
+  ]
+ },
+ "last_exit": {
+  "A": "M01-head",
+  "B": "M16-head"
+ },
+ "tie_off": {
+  "A": {
+   "from": "M01-head",
+   "to": "M04-head",
+   "labels": "9H left -> 5H left",
+   "along_frame_mm": 77.29691184742475,
+   "chord_mm": 74.00839839504702,
+   "tie_hole_length_mm": 14.719
+  },
+  "B": {
+   "from": "M16-head",
+   "to": "M13-head",
+   "labels": "9H right -> 5H right",
+   "along_frame_mm": 77.16502626170563,
+   "chord_mm": 74.00839839504702,
+   "tie_hole_length_mm": 14.719
+  }
+ },
+ "totals_mm": {
+  "16_mains": 5123.370901343029,
+  "mains_A": 2561.6854506715144,
+  "mains_B": 2561.6854506715144,
+  "loops_geometric_14_plus_head_link": 399.888441658994,
+  "loops_A_geo": 193.0573967133188,
+  "loops_B_geo": 193.56445969727662
+ }
+}

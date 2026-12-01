@@ -1,0 +1,109 @@
+continuing from the saved state after step K1A (t = 231.6 s)
+  FAIL step K1B: clamp B opens and lowers; end B drawn out of M09-head, lowered, let go  -> move the open hand out, away from the head: link3 hits the racket frame
+    [K1B] ok=False wall 279.7 s, mem 633 MB, overlap 0.534 mm, monitor {"physics_steps": 35214, "max_finger_string_force_N": [37.0, 244.4745], "max_jaw_string_force_N": [5.6, 231.6075], "max_arm_joint_speed_rad_s": [0.159, 247.8685], "max_solver_iterations": 26}
+        {"step": "K1B", "name": "clamp B opens and lowers; end B drawn out of M09-head, lowered, let go", "t_start": 231.61, "ok": false, "detail": "move the open hand out, away from the head: link3 hits the racket frame", "t_end": 249.21, "robot_contacts_so_far": 0, "wall_seconds": 279.7, "after_clamp_B_opened": {"fingers_N": {"left": 38.86511285316932, "right": 38.35427387091054}, "clamp_B_squeeze_N": 0.0, "slip_mm": 0.014}, "draw_out_increments": [{"t": 233.708, "hand_mm": 4.8, "end_B_out_mm": -50.4, "slow": false, "slip_mm": 0.023, "fingers_N": {"left": 39.2, "right": 38.4}}, {"t": 234.209, "hand_mm": 9.7, "end_B_out_mm": -45.8, "slow": false, "slip_mm": 0.026, "fingers_N": {"left": 36.3, "right
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 14,
+ "steps_total": 17,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "left_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "move the open hand up, away from end B",
+   "t": 247.005,
+   "piece": 10
+  },
+  {
+   "what": "right_finger touches the string 80 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "move the open hand up, away from end B",
+   "t": 247.065,
+   "piece": 16
+  },
+  {
+   "what": "left_finger touches the string 30 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "move the open hand up, away from end B",
+   "t": 247.1,
+   "piece": 6
+  },
+  {
+   "what": "hand touches the string 0 mm from end B (robot body)",
+   "part": "hand",
+   "during": "move the open hand up, away from end B",
+   "t": 247.125,
+   "piece": 0
+  },
+  {
+   "what": "left_finger touches the string 20 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "move the open hand up, away from end B",
+   "t": 247.165,
+   "piece": 4
+  },
+  {
+   "what": "right_finger touches the string 65 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "move the open hand up, away from end B",
+   "t": 247.175,
+   "piece": 13
+  },
+  {
+   "what": "left_finger touches the string 5 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "move the open hand up, away from end B",
+   "t": 247.25,
+   "piece": 1
+  },
+  {
+   "what": "right_finger touches the string 50 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "move the open hand up, away from end B",
+   "t": 247.26,
+   "piece": 10
+  },
+  {
+   "what": "left_finger touches the string 0 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "move the open hand up, away from end B",
+   "t": 247.28,
+   "piece": 0
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.000533785914902034,
+  "where": "end B: draw it back out of M09-head (slow, end B leaving)",
+  "t": 241.395,
+  "pos": [
+   0.0038,
+   -0.1768,
+   1.0472
+  ],
+  "value_mm": 0.534
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.00023429568607093116,
+  "where": "A2: release outside",
+  "t": 75.155,
+  "part": "tf7000_post_head_R",
+  "value_mm": 0.234
+ },
+ "number_of_grasps": 10,
+ "simulated_seconds": 249.2,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 281 s, peak memory 633 MB

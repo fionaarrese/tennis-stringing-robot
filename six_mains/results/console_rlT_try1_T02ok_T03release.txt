@@ -1,0 +1,124 @@
+continuing from the saved state after step T01 (t = 813.6 s)
+    finger-string contact: Setting A from L4 applied at T02 (t 813.560): [0.002, 1.0] -> [0.002, 2.0], priority 1, 34 finger geoms
+WARNING: Insufficient arena memory for the number of constraints generated. Increase arena memory allocation above 15M bytes. Time = 0.0000.
+
+    WARNING t=845.840: string-solid overlap 0.346 mm > half the limit (0.3125 mm) at piece 562 (tf7000_post_head_R, [-18, -194, 1037] mm)
+    T02: {"step": "T02", "snug": false, "grasp_s_mm": 150, "roll_deg": 120, "robot_gap_mm": 10.3, "hand_mm": 39.8, "fed_mm": 40.1, "transferred_mm": 96.7, "new_loop_gained_mm": 96.6, "max_pull_N": 2.121, "max_slip_mm": 0.02, "ended_because": "planned travel done", "grew_back_after_release_mm": -56.4, "old_loop_mm": 368.3, "new_loop_mm": 446.3}
+  ok   step T02: reserve-loop transfer stroke 2: old loop M08-M07 -> new loop M07-M06 (clamp A holds end A in M06); the 1 N snug once the old loop is < 150 mm
+    [T02] ok=True wall 976.3 s, mem 635 MB, overlap 0.333 mm, monitor {"physics_steps": 70466, "max_finger_string_force_N": [31.5, 838.371], "max_jaw_string_force_N": [7.1, 845.832], "max_arm_joint_speed_rad_s": [0.745, 822.7975], "max_solver_iterations": 27}
+        {"step": "T02", "name": "reserve-loop transfer stroke 2: old loop M08-M07 -> new loop M07-M06 (clamp A holds end A in M06); the 1 N snug once the old loop is < 150 mm", "t_start": 813.56, "label": "T02", "snug": false, "before": {"t": 813.56, "old_loop_mm": 465.0, "old_chord_mm": 10.7, "old_slack_mm": 454.3, "old_bulge_mm": 192.7, "new_loop_mm": 349.7, "main_W_string_mm": 351.5, "main_W_polyline_mm": 350.8, "main_W_excess_mm": 0.68, "tip_in_N_from_entry_mm": 115.1, "clamp_A": {"closed": true, "squeeze_N": 28.4, "string_at_jaws_from_end_A_mm": 34.03}}, "plan_first": {"s": 150, "roll": 120, "robot_gap_mm": 10.3, "travel_mm": 40.0, "predicted_feed_mm": 29.0, "heading_deg": 0, "rise_deg": -20, "
+    WARNING t=862.633: string-solid overlap 0.336 mm > half the limit (0.3125 mm) at piece 647 (racket_col_ring_0104_bottom, [-28, -174, 1043] mm)
+    WARNING t=862.813: string-solid overlap 0.353 mm > half the limit (0.3125 mm) at piece 647 (racket_col_ring_0104_bottom, [-28, -174, 1043] mm)
+    WARNING t=862.973: string-solid overlap 0.328 mm > half the limit (0.3125 mm) at piece 647 (racket_col_ring_0104_bottom, [-28, -174, 1043] mm)
+    WARNING t=863.173: string-solid overlap 0.340 mm > half the limit (0.3125 mm) at piece 647 (racket_col_ring_0104_bottom, [-28, -174, 1043] mm)
+    WARNING t=873.613: string-solid overlap 0.408 mm > half the limit (0.3125 mm) at piece 435 (racket_col_throat_0245, [-10, 274, 1055] mm)
+    RECOVERY {"step": "T03", "t": 874.187, "kind": "T03: recoverable -> another grasp (s, roll) on the loop", "attempt": 1, "why": "T03: the open hand is still -2.7 mm from string after backing out 110 mm (the fingers stay wide) - planner", "excluded": [[195, 120]]}
+    RECOVERY {"step": "T03", "t": 881.89, "kind": "T03: recoverable -> another grasp (s, roll) on the loop", "attempt": 2, "why": "T03: follow the string: the move would bring the robot -2.1 mm from other string - planner", "excluded": [[195, 120], [255, 120]]}
+  FAIL step T03: reserve-loop transfer stroke 3: old loop M08-M07 -> new loop M07-M06 (clamp A holds end A in M06); the 1 N snug once the old loop is < 150 mm  -> no grasp on the new loop with the robot >= 10 mm from all other string and a planner-accepted pull (loop 565 mm, 34 grasp points) - planner
+    [T03] ok=False wall 3884.6 s, mem 635 MB, overlap 0.554 mm, monitor {"physics_steps": 70196, "max_finger_string_force_N": [35.9, 861.7155], "max_jaw_string_force_N": [7.1, 873.3925], "max_arm_joint_speed_rad_s": [0.634, 877.7885], "max_solver_iterations": 25}
+        {"step": "T03", "name": "reserve-loop transfer stroke 3: old loop M08-M07 -> new loop M07-M06 (clamp A holds end A in M06); the 1 N snug once the old loop is < 150 mm", "t_start": 848.79, "ok": false, "detail": "no grasp on the new loop with the robot >= 10 mm from all other string and a planner-accepted pull (loop 565 mm, 34 grasp points) - planner", "t_end": 883.89, "robot_contacts_so_far": 0, "wall_seconds": 3884.6, "validation": {"contacts": {"normal": {"clamp A holds the string": {"samples": 1755, "episodes": 1, "contact_s": 35.1, "longest_episode_s": 35.1, "first_t": 848.793, "max_force_N": 6.557, "max_total_force_N": 56.729, "max_overlap_mm": 0.1241, "max_contacts": 12, "last_t": 883.
+{
+ "six_central_mains_complete": false,
+ "steps_ok": 38,
+ "steps_total": 77,
+ "string_runs_through_the_twelve_holes_in_order": false,
+ "robot_contacts_with_racket_machine_tray_or_floor": [],
+ "robot_touches_of_the_string_away_from_its_grip": [
+  {
+   "what": "left_finger touches the string 120 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 246.535,
+   "piece": 24
+  },
+  {
+   "what": "hand touches the string 0 mm from end B (robot body)",
+   "part": "hand",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.225,
+   "piece": 0
+  },
+  {
+   "what": "right_finger touches the string 60 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "lift the wide-open hand straight up",
+   "t": 247.37,
+   "piece": 12
+  },
+  {
+   "what": "left_finger touches the string 2445 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: open the fingers wide",
+   "t": 433.58,
+   "piece": 489
+  },
+  {
+   "what": "left_finger touches the string 2455 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "L: release to grasp again: lift the wide-open hand 50 mm straight up",
+   "t": 433.945,
+   "piece": 491
+  },
+  {
+   "what": "left_finger touches the string 2945 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "N5: open the fingers",
+   "t": 776.265,
+   "piece": 589
+  },
+  {
+   "what": "left_finger touches the string 2945 mm from end B (finger, away from its grip)",
+   "part": "left_finger",
+   "during": "N5: lift",
+   "t": 776.435,
+   "piece": 589
+  },
+  {
+   "what": "right_finger touches the string 3065 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "T01: open the fingers wide",
+   "t": 809.48,
+   "piece": 613
+  },
+  {
+   "what": "right_finger touches the string 3050 mm from end B (finger, away from its grip)",
+   "part": "right_finger",
+   "during": "T01: lift the open hand",
+   "t": 809.6,
+   "piece": 610
+  }
+ ],
+ "deepest_string_frame_overlap": {
+  "value": -0.0005540054568260467,
+  "where": "T03: draw string out of M07-head (6)",
+  "t": 862.68,
+  "pos": [
+   -0.0276,
+   -0.1738,
+   1.0427
+  ],
+  "value_mm": 0.554
+ },
+ "deepest_string_machine_overlap": {
+  "value": -0.00044425435270644385,
+  "where": "T02: back the open hand out",
+  "t": 845.83,
+  "part": "tf7000_post_head_R",
+  "value_mm": 0.444
+ },
+ "number_of_grasps": 26,
+ "simulated_seconds": 883.9,
+ "string": {
+  "pieces": 682,
+  "length_m": 3.3,
+  "piece_length_mm": 5.0
+ },
+ "settings": {
+  "noslip_iterations": 10,
+  "solver": "newton",
+  "regrasp_beyond_clamp_jaws_mm": 12.0,
+  "tray_length_m": 1.6
+ },
+ "strategy": "two TF7000 clamps: model clamp B fixed on M09 (head), model clamp A = tip holder at M07-throat"
+}
+wall time 4866 s, peak memory 657 MB
