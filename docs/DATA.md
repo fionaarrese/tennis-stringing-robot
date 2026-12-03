@@ -1,47 +1,43 @@
-# Data, checkpoints and videos (GitHub Release assets)
+# Data, checkpoints and videos (GitHub Release `v2.0-final`)
 
-Git holds the code, models and documentation (about 90 MB). Checkpoints, recordings and videos are **GitHub Release assets** of release **`v1.0-presentation`**. That keeps them out of git history, and Releases allow up to 2 GB per asset at no cost (no LFS, no paid storage).
+Git holds the code, models, documentation and figures. Checkpoints, recorded states and videos are **assets of the
+GitHub Release [`v2.0-final`](https://github.com/fionaarrese/tennis-stringing-robot/releases/tag/v2.0-final)**, which keeps
+them out of git history (GitHub Release assets may be up to 2 GB each).
 
 | Asset | Size | SHA-256 | Contents |
 |---|---|---|---|
-| `mains-replay-data.zip` | 746 MB | `dda8753ab0cc0292e159802f4c935a5742357ca350d19d103b27be810c2d915e` | 89 files (`docs/audit/pack_mains.txt`) |
-| `knot-data.zip` | 31 MB | `b9e3b4edcb63f8275428889e1f29a02d8a5b0968c1ca064a91e21a0468ed97d2` | 11 files (`docs/audit/pack_knot.txt`) |
-| `final_mains_demo.mp4` | 193 MB | `9fbd4fc09dfbce11977351757cde3bfc314393e4073637b55086aceb222dc2d4` | main-stringing demo, 3:05.5, 1920×1080 |
-| `parnell_final_demo.mp4` | 11 MB | `334433eac4fca178637777120332f8ff748428b8e3d8db3ccb947d13f3055c7b` | hand-initialized Parnell, robot-tightened, 0:57.5 |
-| `dual_panda_knot_demo.mp4` | 19 MB | `1f33ca22bc7c1dd4ff349881dde6e7e2ab060d9fb6d8f650f1c2198d69aa8c5e` | dual-Panda push, handoff, guided pull, no knot, 1:08.3 |
-| `dual_handoff_diagnostic.mp4` | 3 MB | `8ff88860bc0d15ef3163541172e12fbf2975c85830bdfc8076902142c2784889` | dual-Panda handoff diagnostic, 0:38.1 |
+| `mains-replay-data.zip` | 746 MB | `dda8753ab0cc0292e159802f4c935a5742357ca350d19d103b27be810c2d915e` | four-main replay frames, validated checkpoints and recordings (89 files, `docs/data/pack_mains.txt`) |
+| `knot-overhand-data.zip` | 132 MB | `133ebfcc7ce42855ddbf9504058fa5c4809318b28e156a51b0cccf692c81ef39` | bimanual overhand chain: 32 checkpoints and 10 recordings (42 files, `docs/data/pack_knot_kbg.txt`) |
+| `08_main_stringing_presentation.mp4` | 11 MB | `e1cc9a48ae5a9a0eaaf6b03a2e913ed8825cd0563a2effaec0925d00d6513a6f` | four-main presentation video, 0:49.5 |
+| `final_mains_demo.mp4` | 192 MB | `9fbd4fc09dfbce11977351757cde3bfc314393e4073637b55086aceb222dc2d4` | full four-main recorded demo, 3:05.5 |
+| `21d_bimanual_overhand_near_frame_progress.mp4` | 13 MB | `3687caf025ef555048408aa621d86eb5902ff63f8bf6c0031ef72ad6eef0121f` | bimanual overhand knot (selected experiment), 0:37.3 |
+| `SHA256SUMS.txt` | | | checksums of the five files above |
 
-**`mains-replay-data.zip`** contains:
-- every `frames_after_*.npz` the replay viewer and the final video use: `step_L`, `m07`, `nhf`, `nhf_transfer`, `nhf_takeup`, `m06`, `side_b`, `side_b_manual`, `side_b_m10`, `side_b_m10r`;
-- the validated checkpoints `transition/after_A11`, `step_L/after_LC`, `m07/after_M4`, `m07/after_M5a`, `nhf/after_T01`, `nhf_transfer/after_T06`, `nhf_takeup/after_TC` (= `after_M07_partially_seated`), `m06/after_G3`, `side_b/after_X3`, `side_b_manual/after_I1`, `manual_end_B_initialization` and `after_S9E`;
-- `six_mains/checkpoints/start_state.pkl`;
-- the recordings `six_mains/results/six_recording_pull_through.npz` and `six_recording_transition_A11.npz`.
-
-**`knot-data.zip`** contains:
-- `knot_final_assisted`: the hand-placed loose Parnell (init and settled), the robot-tightened released state, the 5 N and 10 N load states, and the init and robot recordings;
-- `knot_autonomous_final`: `dual_a1_after_H5r`, `dual_t3_after_F1` and `states_t3`;
-- `knot_dual_panda_short`: `states_s1`.
+`mains-replay-data.zip` is byte-identical to the asset of the same name in the earlier release `v1.0-presentation`.
 
 ## Download and restore (PowerShell, from the repository root)
 ```powershell
-$base = "https://github.com/fionaarrese/tennis-stringing-robot/releases/download/v1.0-presentation"
+$base = "https://github.com/fionaarrese/tennis-stringing-robot/releases/download/v2.0-final"
 New-Item -ItemType Directory -Force _downloads | Out-Null
-foreach ($f in "mains-replay-data.zip","knot-data.zip") { Invoke-WebRequest "$base/$f" -OutFile "_downloads\$f" }
-# optional integrity check against the table above
-Get-FileHash _downloads\*.zip -Algorithm SHA256
-# the zips hold repository-relative paths (six_mains/checkpoints/..., six_mains/results/...)
+foreach ($f in "mains-replay-data.zip","knot-overhand-data.zip","SHA256SUMS.txt") { Invoke-WebRequest "$base/$f" -OutFile "_downloads\$f" }
+Get-FileHash _downloads\*.zip -Algorithm SHA256          # compare with the table above
+# the zips contain repository-relative paths (six_mains/checkpoints/..., six_mains/results/...)
 Expand-Archive _downloads\mains-replay-data.zip -DestinationPath . -Force
-Expand-Archive _downloads\knot-data.zip -DestinationPath . -Force
-# videos go to their research_videos/ folders
-$v = @{ "final_mains_demo.mp4"="research_videos\final_mains_demo"; "parnell_final_demo.mp4"="research_videos\knot_final_assisted";
-        "dual_panda_knot_demo.mp4"="research_videos\knot_dual_panda_short"; "dual_handoff_diagnostic.mp4"="research_videos\knot_dual_panda" }
-foreach ($k in $v.Keys) { New-Item -ItemType Directory -Force $v[$k] | Out-Null; Invoke-WebRequest "$base/$k" -OutFile "$($v[$k])\$k" }
+Expand-Archive _downloads\knot-overhand-data.zip -DestinationPath . -Force
+# videos
+New-Item -ItemType Directory -Force research_videos\presentation_assets, research_videos\final_mains_demo | Out-Null
+Invoke-WebRequest "$base/08_main_stringing_presentation.mp4" -OutFile research_videos\presentation_assets\08_main_stringing_presentation.mp4
+Invoke-WebRequest "$base/21d_bimanual_overhand_near_frame_progress.mp4" -OutFile research_videos\presentation_assets\21d_bimanual_overhand_near_frame_progress.mp4
+Invoke-WebRequest "$base/final_mains_demo.mp4" -OutFile research_videos\final_mains_demo\final_mains_demo.mp4
 .venv\Scripts\python.exe demo.py check
 ```
-`_downloads/`, `*.pkl`, `*.npz` and `*.mp4` are git-ignored, so restored data never ends up in a commit.
+`_downloads/`, `*.pkl`, `*.npz` and `*.mp4` are git-ignored, so restored data never enters a commit.
 
-Manual alternative: download the assets from the Release page in a browser. Unzip both zips **into the repository root** (Windows "Extract All…", choosing the repository folder), and put each MP4 into the folder shown above.
+Manual alternative: download the assets from the Release page and unzip both zips **into the repository root** (Windows
+"Extract All…", choosing the repository folder); put the videos into the folders shown above.
 
-## Optional data (not in the Release)
-- The replay viewer's phase labels come from three larger recordings that are not in the Release (92 / 102 / 69 MB). The viewer works without them.
-- The complete research archive (about 16 GB: every attempt, failed run, diagnostic and per-step log) is kept privately by the author, with a verified SHA-256 manifest.
+## Not included
+- The replay viewer's optional phase labels come from three larger recordings that are not in the release; the viewer works
+  without them.
+- The complete research history (all attempts, negative results, diagnostics and per-step logs) is kept in a private,
+  checksum-verified archive by the author.

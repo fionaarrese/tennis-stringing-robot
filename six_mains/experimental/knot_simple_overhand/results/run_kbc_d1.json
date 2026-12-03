@@ -1,0 +1,379 @@
+{
+ "tag": "_d1",
+ "geometry_m": {
+  "R": 0.04,
+  "WC": 0.052,
+  "DU": 0.007,
+  "HOOK_U": -0.265,
+  "TIP_U": -0.02,
+  "CROSS_V": -0.0016
+ },
+ "args": {
+  "tag": "_d1",
+  "geo": "{\"HOOK_U\": -0.265}",
+  "z1": "0,0,-1",
+  "z2": "0,-1,0",
+  "gap": 210.0,
+  "stop_u": -10.0,
+  "targets": "2,4,6,8,10",
+  "resume": "",
+  "from_stage": "K4",
+  "until": "K8"
+ },
+ "loop_idx": [
+  111,
+  251
+ ],
+ "tail_idx": 310,
+ "start": "ASSISTED: open UNTHREADED loop + both grippers placed open around the string",
+ "stages": {
+  "I_tail": {
+   "tip_local_mm": [
+    -21.3,
+    40.0,
+    52.0
+   ],
+   "tail_mid_local_mm": [
+    -259.4,
+    37.7,
+    52.0
+   ],
+   "free_tail_straight_mm": 221.7
+  },
+  "I_p2": {
+   "centring": [
+    [
+     -0.01,
+     -0.02,
+     0.01
+    ],
+    [
+     -7.52,
+     -0.02,
+     -1.93
+    ]
+   ],
+   "panda": 2,
+   "target_local_mm": [
+    -230.0,
+    40.0,
+    52.0
+   ],
+   "point_local_mm": [
+    -229.8,
+    40.4,
+    52.0
+   ],
+   "n_candidates": 1,
+   "rejections": {}
+  },
+  "I_p1": {
+   "centring": [
+    [
+     -0.03,
+     -0.02,
+     0.01
+    ],
+    [
+     -7.51,
+     -0.02,
+     -1.29
+    ],
+    [
+     -7.54,
+     -0.02,
+     -1.99
+    ]
+   ],
+   "panda": 1,
+   "target_local_mm": [
+    1.75,
+    40.0,
+    92.0
+   ],
+   "point_local_mm": [
+    1.7,
+    39.7,
+    92.0
+   ],
+   "n_candidates": 1,
+   "rejections": {}
+  },
+  "I_check": {
+   "planner_collision": {
+    "1": null,
+    "2": null
+   },
+   "pen": {
+    "ss": 9.0,
+    "racket": 9.0,
+    "grommet": 9.0,
+    "robot": 9.0,
+    "where": {}
+   },
+   "knot": {
+    "determinant": 1,
+    "dets": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "overhand": false,
+    "tip_local_mm": [
+     -21.3,
+     40.0,
+     52.0
+    ],
+    "knot_extent_mm": [
+     277.2,
+     81.9,
+     91.4
+    ]
+   },
+   "through": [
+    false,
+    {
+     "plane_cross_mm": null,
+     "tip_beyond_plane_mm": -24.2
+    }
+   ]
+  },
+  "K1_p2": {
+   "grip_N": {
+    "left": 30.0,
+    "right": 30.0
+   }
+  },
+  "K1_p1": {
+   "grip_N": {
+    "left": 30.0,
+    "right": 30.0
+   }
+  },
+  "K2": {
+   "knot": {
+    "determinant": 1,
+    "dets": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "overhand": false,
+    "tip_local_mm": [
+     -22.5,
+     19.7,
+     52.0
+    ],
+    "knot_extent_mm": [
+     276.7,
+     83.7,
+     92.0
+    ]
+   },
+   "through": {
+    "plane_cross_mm": null,
+    "tip_beyond_plane_mm": -24.5
+   },
+   "metrics": {
+    "knot_core_pieces": 0
+   },
+   "tip_local_mm": [
+    -22.5,
+    19.7,
+    52.0
+   ],
+   "pad1_local_mm": [
+    1.8,
+    39.8,
+    89.3
+   ],
+   "pad2_local_mm": [
+    -229.8,
+    38.5,
+    52.0
+   ],
+   "monitor": {
+    "max_ss_overlap_mm": 0.0,
+    "max_ss_where": null,
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.0,
+    "max_ss_force_N": 0.0,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 0.0,
+    "max_grommet_overlap_mm": 0.005,
+    "max_grommet_force_N": 0.138,
+    "max_racket_where": null,
+    "max_open_hand_on_tail_N": 0.0,
+    "max_robot_on_anchor_N": 0.0,
+    "max_grip_N": 30.0,
+    "max_finger_tail_overlap_mm": 0.225,
+    "panda_panda_contacts": 0,
+    "max_slip_mm": 0.0
+   }
+  },
+  "K3": {
+   "knot": {
+    "determinant": 3,
+    "dets": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      3,
+      3
+     ]
+    ],
+    "overhand": true,
+    "tip_local_mm": [
+     197.9,
+     27.3,
+     55.6
+    ],
+    "knot_extent_mm": [
+     255.5,
+     124.6,
+     92.5
+    ]
+   },
+   "through": {
+    "plane_cross_mm": [
+     7.8,
+     33.4
+    ],
+    "inside_loop": false,
+    "tip_beyond_plane_mm": 77.7,
+    "loop_centre_local_mm": [
+     26.0,
+     55.8,
+     68.4
+    ]
+   },
+   "metrics": {
+    "knot_core_pieces": 0
+   },
+   "tip_local_mm": [
+    197.9,
+    27.3,
+    55.6
+   ],
+   "pad1_local_mm": [
+    1.8,
+    39.8,
+    89.3
+   ],
+   "pad2_local_mm": [
+    -10.0,
+    38.5,
+    52.0
+   ],
+   "monitor": {
+    "max_ss_overlap_mm": 0.009,
+    "max_ss_where": [
+     "tail_g266",
+     "tail_g602",
+     "K3: Panda 2 passes the tip through the loop",
+     18.1425
+    ],
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.031,
+    "max_ss_force_N": 0.122,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 0.0,
+    "max_grommet_overlap_mm": 0.009,
+    "max_grommet_force_N": 0.282,
+    "max_racket_where": null,
+    "max_open_hand_on_tail_N": 0.0,
+    "max_robot_on_anchor_N": 0.0,
+    "max_grip_N": 30.0,
+    "max_finger_tail_overlap_mm": 0.225,
+    "panda_panda_contacts": 0,
+    "max_slip_mm": 0.851
+   },
+   "push_mm": 219.8,
+   "stopped": null,
+   "tip_through": false
+  }
+ },
+ "grasp_log": [
+  {
+   "panda": 2,
+   "attempt": 0,
+   "centring": [
+    [
+     -7.52,
+     -0.02,
+     -1.93
+    ]
+   ],
+   "finger_N": {
+    "left": 30.0,
+    "right": 30.0
+   }
+  },
+  {
+   "panda": 1,
+   "attempt": 0,
+   "centring": [
+    [
+     7.5,
+     0.12,
+     -1.77
+    ]
+   ],
+   "finger_N": {
+    "left": 30.0,
+    "right": 30.0
+   }
+  }
+ ],
+ "stop": "K3: tip NOT through the loop (det 3, {'plane_cross_mm': [7.8, 33.4], 'inside_loop': False, 'tip_beyond_plane_mm': 77.7, 'loop_centre_local_mm': [26.0, 55.8, 68.4]})",
+ "last": "K2",
+ "monitor": {
+  "max_ss_overlap_mm": 0.009,
+  "max_ss_where": [
+   "tail_g266",
+   "tail_g602",
+   "K3: Panda 2 passes the tip through the loop",
+   18.1425
+  ],
+  "max_racket_overlap_mm": 0.0,
+  "max_machine_overlap_mm": 0.031,
+  "max_ss_force_N": 0.122,
+  "max_racket_force_N": 0.0,
+  "max_speed_mm_s": 0.0,
+  "max_grommet_overlap_mm": 0.009,
+  "max_grommet_force_N": 0.282,
+  "max_racket_where": null,
+  "max_open_hand_on_tail_N": 0.0,
+  "max_robot_on_anchor_N": 0.0,
+  "max_grip_N": 30.0,
+  "max_finger_tail_overlap_mm": 0.225,
+  "panda_panda_contacts": 0,
+  "max_slip_mm": 0.851
+ },
+ "sim_t": 23.999999999989416,
+ "wall_s": 625.0
+}

@@ -1,2 +1,0 @@
-insert into M07-throat: push 2: string-frame overlap 0.86 mm
-rows 469

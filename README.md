@@ -1,318 +1,200 @@
-# Robotic Tennis-Racket Stringing in Simulation
+# Robotic Tennis Racket Stringing in MuJoCo
 
-Research on autonomous tennis-racket stringing with Franka Emika Panda robots in **MuJoCo**. The scene is a reconstructed 16×19 racket mounted on a simulated **Tecnifibre TF7000** stringing machine. A single continuous, flexible string is threaded through the racket's main (vertical) holes. The TF7000's two clamps are coordinated with the robot. A second research line studies **tie-off knots** with two Pandas.
+Physics-based simulation study of **robotic tennis-racket stringing** with Franka Emika Panda arms, a reconstructed
+Wilson Blade 98 (16×19) racket and a simplified Tecnifibre TF7000 stringing machine. One continuous, deformable string is
+handled throughout. The repository contains two contributions:
 
-> **Status (December 2026).** This is ongoing simulation research.
-> - Four main strings are threaded: **M08, M07, M06 and M09**. M07 is only partially seated.
-> - **No string has been tensioned, and the racket is not fully strung.**
-> - The only knot that holds was **placed by a human** and **tightened by a robot**.
-> - The autonomous knot experiments have not yet formed a knot.
->
-> Everything is simulated; there has been no hardware validation.
+1. **Four-main robotic stringing.** One Panda, coordinated with the TF7000's two clamps, threads and divides a 3.3 m string
+   and strings the four centre mains **M08, M07, M06 and M09**.
+2. **Bimanual overhand knot on one main.** Two Pandas pass the string tip through a loop, hand it over, pull it through
+   cooperatively, position the knot toward the exterior grommet and tighten it together (selected experiment `kbg_c3`).
+
+> **Scope.** Everything is MuJoCo simulation; there is no hardware validation. The racket is **not** fully strung, **no
+> string is tensioned**, M07 is only partially seated, and the knot was **not** closed compactly or released. The project
+> does not claim autonomous racket stringing or a validated tennis tie-off. Assisted steps are labelled throughout.
 
 <p align="center">
-  <img src="research_videos/final_mains_demo/screenshots/shot_1_division_clamp_B_closed.png" width="48%">
-  <img src="research_videos/final_mains_demo/screenshots/shot_6_M09_threaded.png" width="48%">
+  <img src="docs/media/09_final_four_mains.png" width="49%" alt="Four mains threaded">
+  <img src="docs/media/22d_bimanual_overhand_near_frame_progress.png" width="49%" alt="Bimanual overhand knot near the grommet">
 </p>
 
-### Who did what
-
-| Label | Meaning | Items |
-|---|---|---|
-| **AUTONOMOUS, validated** | Robot and machine clamps only, physics-validated with the per-step safety monitor | Initial threading; string division; clamp B securing the division; M07 (partially seated); reserve-loop transfer; M06; clamp-role exchange; M09 |
-| **ASSISTED INITIALIZATION** | A documented external intervention set up the starting state | End B drawn into M09-head by a virtual hand (step I1, ≤ 0.3 N on 5 pieces); the loose Parnell crossings placed by hand |
-| **ROBOTIC KNOT TIGHTENING** | Robot acts on a human-initialized knot | Panda 2 tightens the hand-placed Parnell to 6 N and releases it. It holds 5 N and 10 N test loads and fails at 20 N. |
-| **UNFINISHED: autonomous knot formation** | Robots must form every crossing | Robots form the under-anchor crossing, the handoff and one feed cycle. No half hitch or Parnell has been formed yet. |
-| **NOT DONE** | | M05, M10, remaining mains, cross strings, **string tensioning** |
-
-### Quick start
-```powershell
-py -3.13 -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-# download + unzip the Release data (docs/DATA.md), then:
-.venv\Scripts\python.exe demo.py status     # what is validated / assisted / unfinished
-.venv\Scripts\python.exe demo.py replay     # MuJoCo replay of the validated main stringing
-.venv\Scripts\python.exe demo.py check      # lightweight verification (no physics)
-```
-
----
-
 ## Contents
-1. [System overview](#1-system-overview)
-2. [System architecture](#2-system-architecture)
-3. [Main-stringing results](#3-main-stringing-results)
-4. [Knot-tying research](#4-knot-tying-research)
-5. [Results and limitations](#5-results-and-limitations)
+1. [Motivation and objectives](#1-motivation-and-objectives)
+2. [Simulation environment](#2-simulation-environment)
+3. [Four-main stringing](#3-four-main-stringing)
+4. [Bimanual knot manipulation](#4-bimanual-knot-manipulation)
+5. [Results summary](#5-results-summary)
 6. [Installation](#6-installation)
-7. [Running the project](#7-running-the-project)
-8. [Repository layout](#8-repository-layout)
-9. [Future work](#9-future-work)
-10. [Assets, licences and data](#10-assets-licences-and-data)
+7. [Replay and verification](#7-replay-and-verification)
+8. [Demonstration videos](#8-demonstration-videos)
+9. [Repository structure](#9-repository-structure)
+10. [Limitations and future work](#10-limitations-and-future-work)
+11. [Licences and attribution](#11-licences-and-attribution)
 
----
+Detailed documents: [methodology](docs/methodology.md) · [experimental results](docs/experimental_results.md) ·
+[limitations](docs/limitations.md) · [reproducibility](docs/reproducibility.md) · [data download](docs/DATA.md).
 
-## 1. System overview
+## 1. Motivation and objectives
+Racket stringing is a skilled, repetitive manual task. It combines long-reach manipulation of a flexible string, threading
+through millimetre-scale holes, and close coordination with machine clamps. It ends with a tie-off knot tied against the
+frame. These features make it a demanding benchmark for deformable-object manipulation.
 
-| Component | Model in this project |
+Objectives:
+- build a physically meaningful simulation of racket, machine, robot and one continuous string;
+- show that a robot, together with the machine clamps, can thread and route mains with a single string;
+- study whether two robots can form and tighten a knot in the same string, near the racket frame;
+- report validated, assisted and unachieved steps separately and quantitatively.
+
+## 2. Simulation environment
+
+| Component | Model |
 |---|---|
-| Robot | Franka Emika Panda (MuJoCo Menagerie model, Apache-2.0) with project-designed **slim steel fingertips with 90° V-groove pads** (`main_string/slim_gripper.py`) |
-| Racket | 16×19 head reconstructed from public stringing documents and product photos (`racket_v3/generate_racket_v3.py`). It has 70 holes; the hole axes and the collision pieces are generated. |
-| Stringing machine | Simplified but mechanically meaningful **Tecnifibre TF7000**: turntable, racket supports, and **two independent clamps on separate rails** (`stringing_machine/tf7000.py`, `tf7000_two_rails.py`) |
-| String | One continuous 3.3 m string: **682 capsule pieces** (5 mm, 2.5 mm near the ends) on ball joints. Radius 0.625 mm, E = 4 GPa, friction 0.25. It is mass-scaled for numerical stability (`two_mains/string_model.py`, configured in `six_mains/six_run.py`). |
-| Simulator | MuJoCo 3.15, Newton solver, **0.5 ms** timestep, 10 noslip iterations |
+| Simulator | MuJoCo 3.15 (Python), Newton solver, 0.5 ms time step |
+| Racket | 16×19 head reconstructed from Wilson's public Blade 98 stringing instructions and product photos (`racket_v3/`); 70 holes with generated hole axes and convex collision pieces |
+| Stringing machine | Simplified **Tecnifibre TF7000**: turntable, racket supports and two clamps on independent rails (`stringing_machine/`) |
+| Robot | **Franka Emika Panda** (MuJoCo Menagerie model, Apache-2.0) with project-designed **slim tapered fingertips with 90° V-groove pads** (`main_string/slim_gripper.py`) |
+| String (stringing) | One continuous 3.3 m string: 682 capsule pieces on ball joints (bending stiffness EI/l, Kelvin–Voigt damping), r = 0.625 mm, E = 4 GPa, friction 0.25, mass-scaled for stability (`two_mains/string_model.py`) |
+| String (knot) | Same string with **elastic–perfectly-plastic** bending hinges (M_p = 0.0358 N·m) and 1.5 mm pieces in the knot region (`six_mains/experimental/knot_physics_refined/`) |
 
-## 2. System architecture
+<p align="center">
+  <img src="docs/media/01_racket_model.png" width="32%" alt="Racket model">
+  <img src="docs/media/02_franka_panda_custom_gripper.png" width="32%" alt="Franka Panda with custom fingertips">
+  <img src="docs/media/03_tecnifibre_machine.png" width="32%" alt="TF7000 model">
+</p>
 
-```
- racket_v3 ──► racket/ (mesh, collision pieces, hole data)
- mujoco_menagerie/franka_emika_panda ─┐
- main_string/slim_gripper.py ─────────┼─► scene builders ──► stringing_machine/ (TF7000, two rails)
- two_mains/string_model.py ───────────┘                         │
-                                                                ▼
-            four_mains/scene_fc.py + fc_run.py   (scene, IK/planner hooks, save/load, recording)
-                                                                │  (run classes inherit step by step)
-            six_mains/six_run.py → … → tip_holder_test*.py → transition_test.py → step_L_test.py
-                                                                │
-              m07_test.py · nhf_test.py (+ reserve_loop.py) · m06_test.py · side_b_run.py
-              experimental/side_b_manual/side_b_mains.py (M09)          validation.py (rules)
-                                                                │
-            checkpoints/*.pkl (state)  +  frames_after_*.npz (30 fps)  ──►  replay_viewer.py, video renderers
-```
+Every motion is planned on the live state and checked against the racket, the machine and the string itself. It is then
+executed in physics under a per-step safety monitor: string–solid overlap ≤ 0.625 mm, grip slip ≤ 1 mm, robot on loose
+string ≤ 1 N, no robot–solid contact. Each validated step saves a checkpoint and 30 fps recorded states. Videos and replays
+only re-pose recorded states. Details: [docs/methodology.md](docs/methodology.md).
 
-- **Robot control.** Joint-position actuators for the arm, plus a tendon-coupled gripper.
-  - Motions are executed as planned joint paths or short Cartesian segments.
-  - Grasps close to a force target; release opens to a planner-checked width.
-  - Code: `main_string/ms_core.py`, `four_mains/fc_run.py`.
-- **Inverse kinematics.** Damped least-squares IK for the 7-DoF arm.
-  - It enforces continuity, so that IK along a path does not jump between configurations.
-  - Code: `main_string/ms_core.py`; the dual-arm variant is in `six_mains/experimental/knot_dual_panda/kdp_core.py`.
-- **Motion planning.** Before any physics step, each motion is checked on the current state:
-  - candidate grasp poses and approach / pull / retreat lines;
-  - joint paths, checked for collisions against the racket, the TF7000, the clamps and the floor;
-  - the **live string treated as an obstacle**.
+## 3. Four-main stringing
+One Panda strings the centre mains with a single 3.3 m string, divided at its midpoint into side A and side B.
 
-  Adaptive variants re-plan from the string's current shape, for example the sideways pull lines and the string-tracking grasp that aligns the V-grooves with the measured string direction.
-- **String modelling.** Capsule chain with ball joints whose stiffness is EI/l and a material damping time constant.
-  - Sub-chains are welded for numerical efficiency.
-  - Finger–string contact "Setting A" (damping ratio 2.0) removes grip chatter.
-  - The knot work adds a refined elastic–perfectly-plastic string, with 1.5 mm pieces at the knot (Section 4).
-- **Collision detection.** MuJoCo contacts, plus explicit distance checks in the planner.
-  - Racket collision uses convex pieces generated from the frame cross-section.
-  - String–frame and string–machine overlap is measured every physics step.
-- **Grasping and regrasping.** V-groove pads.
-  - The grasp point and roll are chosen on the live string.
-  - Reach-based settling waits until string near the next grasp moves < 5 mm/s.
-  - Released string is checked for springback before the next action.
-- **TF7000 clamp coordination.** The robot and the two clamps work in sequence:
-  - clamp A holds the free end's tip ("tip holder") while the Panda feeds;
-  - clamp B secures the string division at M08;
-  - the clamps later swap roles (clamp-role exchange) to free clamp B for side B.
+<p align="center">
+  <img src="docs/media/04_thread_and_divide.png" width="24%" alt="Thread and divide">
+  <img src="docs/media/05_secure_midpoint.png" width="24%" alt="Secure the midpoint">
+  <img src="docs/media/06_thread_side_A.png" width="24%" alt="Thread side A">
+  <img src="docs/media/07_swap_clamp_roles.png" width="24%" alt="Swap clamp roles">
+</p>
 
-  Clamps move on their rails and close to a force; their geometry is planner-checked against the racket and the string.
-- **Safety monitoring.** Checked at **every physics step**; any breach stops the run and saves `*_at_stop`.
-  - string–solid overlap ≤ 0.625 mm;
-  - grip slip ≤ 1 mm;
-  - pull and crush force limits;
-  - robot on loose string ≤ 1 N;
-  - no robot–solid contact;
-  - open clamp on string ≤ 2 N;
-  - the clamped tip moves ≤ 1.5 mm.
+| Stage | Result | Status |
+|---|---|---|
+| Initial threading (end A through M08, clamp A as tip holder) | `transition/after_A11` | Robot, validated |
+| String division: 965 mm fed through M08 in 7 planned strokes | 965.0 / 965 mm; side A 1,635.4 mm (target 1,635.0); slip ≤ 0.19 mm per stroke | Robot, validated |
+| Midpoint clamping: clamp B closes on M08 | 27.9 N, 0.00 mm drift in 3 s | Robot + clamp, validated |
+| Side A: M07, then "next hole first" to M06 with reserve-loop transfer | M07 **partially seated** (residual loop 71.7 mm, stable); old loop 102 mm after 5 transfer strokes; M06 threaded | Robot, validated |
+| Clamp-role exchange (clamp A takes the division) | division moved ≤ 1 mm | Robot + clamps, validated |
+| End-B preparation into M09-head | virtual hand ≤ 0.3 N on 5 pieces | **Assisted** |
+| Side B: M09 threaded | head loop 1,255 mm | Robot, validated |
 
-  Task-level validation rules are in `six_mains/validation.py`.
-- **Checkpoints and replay.**
-  - Every validated step saves `after_<STEP>.pkl` (full MuJoCo integration state plus runner state) and `frames_after_<STEP>.npz` (joint positions at 30 frames per simulated second).
-  - Runs resume from the last validated checkpoint.
-  - Videos and the replay viewer only call `mj_forward` on recorded states; nothing is re-simulated.
+**Threaded mains: M08, M07 (partially seated), M06, M09. None is tensioned.**
 
-## 3. Main-stringing results
+## 4. Bimanual knot manipulation
+A single Panda can push the string tip under a strand, but the released tip springs back about 60 mm out of the passage.
+A second Panda was therefore introduced. The selected experiment ties a simple **overhand stopper knot** on one main at the
+exterior 5H grommet.
 
-One Panda strings the centre mains with a single 3.3 m string, divided into side A (end A) and side B (end B). The validated chain is below. Each step resumes from the previous step's checkpoint in `six_mains/checkpoints/`.
+| Stage | Result | Status |
+|---|---|---|
+| Open-loop initialization | an open, **unthreaded** 80 mm loop and open grippers placed by hand | **Assisted** |
+| Tip passage | Panda 2 pushes the tail through the loop held by Panda 1 (tip 78 mm past the loop plane); knot determinant 1 → 3 | Robot |
+| Correct-side handoff | Panda 1 grasps the threaded end beyond the loop (material index checked); Panda 2 opens wide and leaves; diagnostic pull draws 13.5 mm through the loop | Robot |
+| Cooperative pull-through | ≈210 mm drawn through, the hook passes the loop; knot extent 191 → 124 mm | Robot |
+| Single-strand loop control | Panda 2 grasps **one loop strand next to the crossing** (finger contacts on loop pieces 146–150 only, 38–40 N), blocking knot migration | Robot |
+| Active positioning | Panda 2 pushes the loose crossing 45 mm toward the hole: knot centre 63 → 20 mm from the hole | Robot |
+| Bimanual tightening (to the 6 N step) | knot extent **≈30 mm**, knot centre **≈51 mm from the hole**; actual pull 2.14 / 0.63 N; slip ≤ 0.52 / 0.28 mm; overhand topology kept | Robot |
+| Release and post-release stability | not validated in this experiment | **Not achieved** |
 
-| # | Stage | Result | Checkpoint |
-|---|---|---|---|
-| 1 | **Initial threading** from a hanging-string start: end A through M08, carried round the frame to M07-throat, held by clamp A; end B in M09-head | Validated | `transition/after_A11` |
-| 2 | **String division**: feed 965 mm through M08 in 7 planned strokes (L2–L7) until the point 1,635 mm from end A sits at M08-head | Validated. 965.0 / 965 mm; side A 1,635.4 mm, side B 1,664.6 mm; slip ≤ 0.19 mm per stroke | `step_L/after_L7` |
-| 3 | **Central clamp**: clamp B closes on M08 while the Panda holds, then holds alone | Validated. Clamp force 27.9 N; **0.00 mm** drift in 3 s | `step_L/after_LC` |
-| 4 | **M07** threaded with end A | Validated | `m07/after_M4` |
-| 5 | **M07 → M06** "next hole first", reserve-loop transfer and take-up | Validated. **M07 partially seated**: residual loop 71.7 mm, stable | `nhf_takeup/after_TC` |
-| 6 | **M06** threaded (end A out of M06-throat) | Validated | `m06/after_G3` |
-| 7 | **Clamp-role exchange**: clamp A takes over the division from clamp B | Validated. Division moved ≤ 1 mm | `side_b/after_X3` |
-| 8 | **Assisted end-B preparation**: a virtual hand (≤ 0.3 N on 5 pieces) draws end B from the floor into M09-head | **Human-assisted** (documented, user-approved) | `side_b_manual/after_I1` |
-| 9 | **M09** threaded by the Panda (S9A–S9E) | Validated. Head loop 1,255 mm | `side_b_manual/after_S9E` |
+The loop-strand grasp reduced knot migration from about 200 mm (in a run where Panda 2 held the standing part instead) to
+about 50 mm. Details: [docs/experimental_results.md](docs/experimental_results.md).
 
-**Threaded mains: M08, M07 (partially seated), M06, M09.** None is tensioned.
-
-**Not completed:**
-- **M05:** the partly inserted end springs out of M05-throat when released.
-- **M10:** tilted insertion and the clamp-A handoff worked in a diagnostic branch. The carry wrapped the loop round the throat arm, and every routing fix tried was blocked.
-
-Details: `research_videos/final_mains_demo/DEMO_SUMMARY.md`, and the full log in `six_mains/results/HANGING_START_RESULTS.md`.
-
-## 4. Knot-tying research
-
-All knot work is **experimental**. It lives in isolated folders under `six_mains/experimental/knot_*`, and each folder documents its scope. The validated main-stringing files are never modified (687 protected files are SHA-256 verified).
-
-| Topic | Result |
-|---|---|
-| Single Panda (short tail, tip recovery, anchor pinch) | Push-through and regrasp are reachable. **The released string springs back** out of the passage (≈ 60 mm), and a second hand is needed. A single-Panda Parnell had no feasible sequence. |
-| Refined string physics (`knot_physics_refined`) | **Elastic–perfectly-plastic hinges** (M_p = 0.0358 N·m, an estimate) and **1.5 mm pieces** in the knot region. Same time step, monitor and limits. |
-| Experimental tie-off **grommet** | Bore Ø2.2 mm, wall 0.9 mm, rounded head and exit (estimated dimensions). Replaces the sharp bare-hole edge. |
-| Hand-placed knots (physics validation only) | Half hitch, double half hitch and Parnell were all **retained under 20 N** on the standing part. **Placed by hand; no robot involved.** |
-| Dual-Panda handoff (`knot_dual_panda`) | Panda 2 pushes the tip 60 mm under the anchor and Panda 1 receives it below. Handoff **without springback** (tip moved 0.04 mm). Guided pull-through 122 mm at ≤ 6 N. |
-| Official 5H tie-off, both Pandas repositioned (`knot_dual_panda_official`) | Push, receive, handoff and guide release validated. Coordinated loop feed was planned and executed in part. |
-| **Human-initialized Parnell + robot tightening** (`knot_final_assisted`) | A loose Parnell is **placed by the experimenter**. **Panda 2 tightens it to 6 N** (2 → 4 → 6 N, slip ≤ 0.27 mm), eases, releases and retreats. The knot is **stable after release**. Test loads (diagnostic actuator): **5 N held (1.34 mm draw-in), 10 N held (1.58 mm), 20 N FAILED (slipped 41 mm).** |
-| Autonomous knot formation (`knot_autonomous_final`) | **Not achieved (ongoing).** The robots form the first under-anchor crossing themselves. The first pull-through stalls at a mouth-to-passage strand length S ≈ 195–216 mm, against the ≤ 50 mm needed. Lowering the string tray let a full Panda-2 feed cycle complete without springback (S 290 → 216 mm). The next grasp is blocked because the loop lies within 8 mm of the frame wall. |
-
-**Manual vs robot.** The only robot-*tightened* knot was *initialized by hand*. No knot has been *formed* by the robots.
-
-## 5. Results and limitations
+## 5. Results summary
 
 | Category | Items |
 |---|---|
-| **Fully validated** (physics, per-step monitor, from checkpoints) | Initial threading; string division (965 mm, 7 strokes); clamp B securing the division; M07, M06, M09 threading; reserve-loop transfer; clamp-role exchange; dual-Panda push, handoff and guide release; robot tightening and release of a hand-placed Parnell |
-| **Partially validated** | M07 (partially seated, 71.7 mm residual loop); hand-placed Parnell holds 10 N but **fails at 20 N**; dual-Panda pull-through (one feed cycle; S 216 mm reached, ≤ 50 needed) |
-| **Human-assisted** | End-B preparation into M09-head (virtual hand, I1); every knot used for physics validation and the tightened Parnell (crossings placed by hand) |
-| **Planner-only** | Reachability of all 70 holes / 16 mains; turntable cross-string study; gripper study for cross C10; knot placement and feed planning |
-| **Not completed** | M05, M10 and the remaining mains; cross strings; **string tensioning**; autonomous knot formation; full racket |
-
-Other limitations:
-- The string has a scaled inertia (free motion about 14× slower than reality).
-- The contact parameters are tuned in simulation.
-- The grommet, edge-rounding and plastic-bending parameters are estimates.
-- The racket is a reconstruction.
+| Validated in physics (robot, per-step monitor) | initial threading; string division; midpoint clamping; M07 (partially seated), reserve-loop transfer, M06; clamp-role exchange; M09; knot tip passage, correct-side handoff, cooperative pull-through, loop-strand grasp, positioning, bimanual tightening to ≈30 mm |
+| Assisted | end-B preparation into M09-head (virtual hand); knot open-loop initialization (hand-placed loop and grippers) |
+| Not achieved | remaining mains, cross strings, string tensioning; compact closed knot; release of both robots and stability of the knot |
 
 ## 6. Installation
-
-Tested on **Windows 11** with **Python 3.13.0**. Other platforms should work wherever MuJoCo 3.15 wheels exist, but have not been tested.
-
+Tested on Windows 11 with Python 3.13.0.
 ```powershell
 git clone https://github.com/fionaarrese/tennis-stringing-robot.git
 cd tennis-stringing-robot
 py -3.13 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
+Checkpoints, recorded states and videos are **GitHub Release assets** (release `v2.0-final`), not git files. Download
+and extract them into the repository root as described in [docs/DATA.md](docs/DATA.md).
 
-- MuJoCo is installed from pip (`mujoco==3.15.0`); no separate MuJoCo installation or licence is needed.
-- The Franka Panda model is in `mujoco_menagerie/franka_emika_panda/` (Apache-2.0, DeepMind MuJoCo Menagerie commit `0059d43`).
-- **Data and videos are not stored in git.** They are GitHub Release assets: `mains-replay-data.zip`, `knot-data.zip` and four MP4s. Download them and restore them into the repository root with the commands in [`docs/DATA.md`](docs/DATA.md). Then check:
-  ```powershell
-  .venv\Scripts\python.exe demo.py check
-  ```
-  The expected result is 4 × PASS: imports, replay data, main checkpoints, knot checkpoints.
-- **VS Code:** open the folder. `.vscode/settings.json` selects `.venv`. The Run and Debug panel has ready-made "Demo: …" launch entries.
-
-## 7. Running the project
-
-All commands are run from the repository root (PowerShell shown).
-
-**Presentation entry point** `demo.py` wraps the scripts below; nothing is re-simulated:
+## 7. Replay and verification
+All commands run from the repository root. Replays only re-pose recorded states (`mj_forward`); no physics is stepped.
 ```powershell
-.venv\Scripts\python.exe demo.py status               # validated / assisted / unfinished, in one screen
-.venv\Scripts\python.exe demo.py list                 # all 54 replayable steps
-.venv\Scripts\python.exe demo.py replay               # MuJoCo replay viewer, starts at L2 (string division)
-.venv\Scripts\python.exe demo.py replay --step LC     # clamp B closes on the division
-.venv\Scripts\python.exe demo.py replay --step S9E    # M09 threaded
-.venv\Scripts\python.exe demo.py video mains          # final main-stringing video (also: parnell, dual, handoff)
-.venv\Scripts\python.exe demo.py check                # lightweight verification
+.venv\Scripts\python.exe demo.py status                 # validated / assisted / not achieved
+.venv\Scripts\python.exe demo.py list                   # 54 replayable four-main steps
+.venv\Scripts\python.exe demo.py replay                 # four-main replay viewer, starts at L2 (string division)
+.venv\Scripts\python.exe demo.py replay --step S9E      # e.g. M09 threaded
+.venv\Scripts\python.exe demo.py knot-list              # 10 replayable knot segments
+.venv\Scripts\python.exe demo.py replay-knot            # bimanual knot replay (the chain shown in video 21d)
+.venv\Scripts\python.exe demo.py check                  # verification suite (no physics)
 ```
+Viewer keys: Space pause, `+`/`-` speed, Page Down/Up next/previous step, Home restart (knot), arrow keys jump.
 
-**Replay the validated sequence directly** (interactive viewer, recorded states only, no physics; needs the replay data pack):
-```powershell
-.venv\Scripts\python.exe six_mains\replay_viewer.py --list          # every replayable step
-.venv\Scripts\python.exe six_mains\replay_viewer.py                 # starts at L2
-.venv\Scripts\python.exe six_mains\replay_viewer.py --step S9E      # e.g. M09 threaded
-```
-Keys:
-- Space: pause.
-- `=` / `-`: change speed.
-- Page Down / Page Up: next / previous step.
-- Left / Right: jump ±2 s.
-- `.` / `,`: one frame forward / back.
+Re-running the physics stages and re-rendering the videos: [docs/reproducibility.md](docs/reproducibility.md).
 
-**Load a validated checkpoint** (builds the scene as the runs do and restores the state; no physics is stepped). The smoke test `tests/smoke_load_checkpoint.py` does exactly this:
-```python
-import sys; sys.path.insert(0, "six_mains")
-import step_L_test as SL
-run = SL.StepLRun(str(SL.OUT), str(SL.OUT), "_inspect")    # builds the model, writes nothing
-run.S.load("six_mains/checkpoints/side_b_manual/after_S9E.pkl")   # M09 threaded
-```
+## 8. Demonstration videos
+Release assets of `v2.0-final` (1920×1080, H.264):
 
-**Re-run validated stages** from a checkpoint. This runs full physics and takes from tens of minutes to hours. The commands are from the scripts' own headers. Each starts from a checkpoint contained in `mains-replay-data.zip`:
-```powershell
-.venv\Scripts\python.exe six_mains\step_L_test.py --tag _new         # K1A..L2 from transition/after_A11
-.venv\Scripts\python.exe six_mains\m07_test.py --tag _new            # M0..M7 from step_L/after_LC
-.venv\Scripts\python.exe six_mains\nhf_test.py --from P1 --to N8 --load-dir six_mains\checkpoints\m07 --tag _new   # from m07/after_M4
-.venv\Scripts\python.exe six_mains\m06_test.py --plan-only           # planner only (no physics), from nhf_takeup/after_TC
-.venv\Scripts\python.exe six_mains\side_b_run.py --from X1 --to X3 --tag _new   # clamp-role exchange from m06/after_G3
-```
-New runs write their own checkpoints. Always use a new `--tag`, so the validated checkpoints are never overwritten. These physics runs were **not** re-executed for this release; the checkpoint loading they start from is verified by `tests/smoke_load_checkpoint.py`.
-
-**Verification** (no physics):
-- `tests/check_imports.py`: 31 entry scripts import cleanly.
-- `tests/check_replay_data.py`: 54 replay steps readable, 89/89 data files present.
-- `tests/smoke_load_checkpoint.py`: validated scene builds and `after_LC`, `after_X3`, `after_S9E` restore.
-- `tests/smoke_knot_checkpoint.py`: knot scene builds, the robot-tightened Parnell restores with 10 core crossings, and the autonomous resume point is present.
-
-**Knot experiments** (experimental; see each folder's docstrings):
-```powershell
-.venv\Scripts\python.exe six_mains\experimental\knot_final_assisted\kfa_run.py _1     # I0/I1: hand-placed loose Parnell + settle
-.venv\Scripts\python.exe six_mains\experimental\knot_final_assisted\kfa_robot.py _1   # R1-R4 robot tightening, V test loads
-```
-
-**Videos** (pre-rendered, Release assets):
-
-| Video | Path | Length |
+| Video | Local path after download | Length |
 |---|---|---|
-| Final main-stringing demo | `research_videos/final_mains_demo/final_mains_demo.mp4` | 3:05 |
-| Dual-Panda handoff (diagnostic) | `research_videos/knot_dual_panda/dual_handoff_diagnostic.mp4` | 0:38 |
-| Dual-Panda tie-off, short tail (no knot) | `research_videos/knot_dual_panda_short/dual_panda_knot_demo.mp4` | 1:08 |
-| Hand-initialized Parnell, robot-tightened | `research_videos/knot_final_assisted/parnell_final_demo.mp4` | 0:57 |
+| Four-main stringing, presentation cut | `research_videos/presentation_assets/08_main_stringing_presentation.mp4` | 0:49 |
+| Four-main stringing, full recorded demo (incl. labelled M05/M10 diagnostics) | `research_videos/final_mains_demo/final_mains_demo.mp4` | 3:05 |
+| Bimanual overhand knot (selected experiment, video 21d) | `research_videos/presentation_assets/21d_bimanual_overhand_near_frame_progress.mp4` | 0:37 |
 
-## 8. Repository layout
+Figures for reports: `docs/media/` (racket, gripper, machine, methodology 04–07, final four mains 09, challenges 10–12,
+knot 22d, and a conceptual cross-string geometry figure 23).
 
-The folders follow the research chronology. The validated code **imports across folders by path**, for example `six_mains` → `four_mains` → `two_mains` → `main_string`. Files are therefore kept in place rather than moved into a new package layout. See `PROPOSED_REPOSITORY_STRUCTURE.md`.
+<p align="center">
+  <img src="docs/media/10_challenge_limited_workspace.png" width="32%" alt="Limited workspace">
+  <img src="docs/media/11_challenge_string_entanglement.png" width="32%" alt="String routing and entanglement">
+  <img src="docs/media/12_challenge_string_springback.png" width="32%" alt="String springback">
+</p>
 
-| Folder | Role |
+## 9. Repository structure
+Folders follow the project's development stages. Modules import each other by path (for example `six_mains` →
+`four_mains` → `two_mains` → `main_string`), so the layout was kept rather than repackaged.
+
+| Path | Content |
 |---|---|
-| `racket_v3/`, `racket/` | Racket reconstruction (generator) and the active racket data |
-| `stringing_machine/` | TF7000 model (one-rail and two-rail variants) |
-| `main_string/` | Milestone 1: slim gripper, IK and planning core, first main (M08) |
-| `two_mains/` | Milestone 2: string model, two consecutive mains |
-| `tf7000_mains/` | Milestone 2 repeated on the TF7000 |
-| `four_mains/` | Four-mains scene (`scene_fc.py`) and runner (`fc_run.py`) used by all later work |
-| `six_mains/` | The validated main-stringing chain, validation rules, replay viewer, results log, `experimental/` (side B, knots) and `diagnostics/` |
-| `reachability/`, `turntable/`, `strings/`, `gripper_study/`, `sixteen_mains/` | Planner and feasibility studies |
-| `research_videos/` | Video renderers and summaries; MP4s are Release assets |
-| `docs/` | Presentation summary, data instructions, audit (`docs/audit/`: inventory, data-pack lists, list of excluded files) |
-| `tests/` | Lightweight verification (no physics) |
-| `demo.py`, `.vscode/` | Presentation entry point; VS Code interpreter and launch configurations |
+| `demo.py` | Single entry point: status, replays, verification, videos |
+| `racket_v3/`, `racket/`, `solidworks/v3/` | Racket reconstruction (generator, references, validation) and the active racket data / CAD source |
+| `stringing_machine/` | TF7000 model with two clamps on independent rails |
+| `mujoco_menagerie/franka_emika_panda/` | Franka Panda model (Apache-2.0, unmodified) |
+| `main_string/` | Slim V-groove fingertips, damped-least-squares IK and collision-aware planner, first main |
+| `two_mains/`, `four_mains/`, `tf7000_mains/` | String model, four-mains scene and physics runner (monitor, checkpoints, recording) |
+| `reachability/`, `turntable/` | Robot base placement and turntable set-up used by the scene builders |
+| `six_mains/` | Four-main pipeline (`six_run.py` … `side_b_run.py`, `experimental/side_b_manual/side_b_mains.py`), validation rules, replay viewer, checkpoints |
+| `six_mains/experimental/knot_*` | Knot work: refined string model, dual-Panda scene and monitor, and the selected overhand experiment in `knot_simple_overhand/` |
+| `research_videos/` | Video renderers (four-main demo, knot video 21d) |
+| `tests/` | Verification without physics |
+| `docs/` | Methodology, results, limitations, reproducibility, data download, figures |
 
-This is a **curated copy** of the research folder. Failed and superseded experiments, diagnostics data, run logs, caches and unused robot models were left out; each excluded file and the reason are listed in `docs/audit/EXCLUDED_FROM_CLEAN_COPY.csv`. All import paths are unchanged.
-- **Knot research:** the five current folders are kept (`knot_physics_refined`, `knot_dual_panda`, `knot_dual_panda_official`, `knot_final_assisted`, `knot_autonomous_final`).
-- **One extra file:** `knot_anchor_pinch/kap_model.py` is also kept, because `kdp_core.py` imports it.
+## 10. Limitations and future work
+- Simulation only; the racket and machine are reconstructions; contact, grommet and plastic-bending parameters are estimates; the string inertia is scaled.
+- Four mains threaded, M07 partially seated; no tensioning; no cross strings.
+- The knot reached ≈30 mm extent at ≈51 mm from the hole. It was not closed compactly, seated against the grommet or released.
 
-**Key source files:**
-- `six_mains/step_L_test.py`: string division.
-- `six_mains/validation.py`: validation rules.
-- `six_mains/reserve_loop.py`: reserve-loop transfer.
-- `six_mains/side_b_run.py`: clamp-role exchange.
-- `four_mains/fc_run.py` and `scene_fc.py`: runner and scene.
-- `main_string/ms_core.py`: IK and planning core.
-- `stringing_machine/tf7000_two_rails.py`: TF7000 two-rail model.
-- `two_mains/string_model.py`: string model.
-- `six_mains/replay_viewer.py`: replay viewer.
-- `six_mains/experimental/knot_final_assisted/kfa_robot.py`: robot knot tightening.
+Future work: compact knot closure and a validated release, remaining mains (M05 springback, M10 routing), cross-string
+weaving, tensioning, measured material parameters and hardware experiments. Full list:
+[docs/limitations.md](docs/limitations.md).
 
-## 9. Future work
-- **Autonomous knot formation:** a grasp primitive for a strand lying against a wall, and a shorter initial tail with fewer feed cycles. Then the tuck, tightening and a robot-formed Parnell.
-- **Remaining mains:** M05 (end springback at the throat) and M10 (loop routing round the throat arm), then the outer mains.
-- **Cross strings:** horizontal weaving. The turntable and gripper studies exist as planner-only work.
-- **String tensioning:** a tension head model and a tension-and-clamp sequence.
-- **Modelling:** measured string, grommet and contact parameters; a better grommet and frame-edge geometry; real-time-scale string inertia.
+<p align="center"><img src="docs/media/23_future_work_cross_string_geometry_concept.png" width="40%" alt="Cross-string geometry concept"><br>
+<em>Future work, conceptual: cross-string paths on the racket model (geometry only, not a simulated weave).</em></p>
 
-## 10. Assets, licences and data
-- `mujoco_menagerie/franka_emika_panda/`: © DeepMind / Franka Emika, **Apache-2.0** (licence file included).
-- Racket and machine models are project-made approximations, for research only. They are not affiliated with or endorsed by Wilson or Tecnifibre. Trademarks belong to their owners. The racket reference documents and photos used for the reconstruction are **not** redistributed (`racket_v3/reference/` is excluded).
-- Large data (checkpoints, recordings, videos): GitHub Release assets; see `docs/DATA.md`.
-- Full licence review: [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
-- Project licence: *to be chosen by the author* (no licence file yet).
+## 11. Licences and attribution
+- Franka Emika Panda model: DeepMind MuJoCo Menagerie, **Apache-2.0**, vendored unmodified with its licence.
+- MuJoCo and the Python dependencies are installed from PyPI under their own licences.
+- Racket and machine models are project-made approximations for research. "Wilson", "Blade", "Tecnifibre" and "TF7000"
+  are trademarks of their owners; this project is not affiliated with or endorsed by them. The racket reference
+  documents and photos are not redistributed (citations in `racket_v3/reference/SOURCES.txt`).
+- Full review: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). No project licence has been chosen yet.

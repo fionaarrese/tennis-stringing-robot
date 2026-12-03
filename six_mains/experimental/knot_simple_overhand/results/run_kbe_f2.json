@@ -1,0 +1,222 @@
+{
+ "tag": "_f2",
+ "resumed_from": "kbe_K4a_loop_released",
+ "stages": {
+  "K4a": {
+   "det": 3,
+   "thread_idx": 576,
+   "p1_idx": null,
+   "p2_idx": 489,
+   "F1_N": 0.0,
+   "F2_N": 0.1,
+   "slip1_mm": 0.0,
+   "slip2_mm": 0.077,
+   "pad1_local_mm": [
+    1.8,
+    39.8,
+    89.3
+   ],
+   "knot_core_pieces": 4,
+   "knot_centre_local_mm": [
+    118.9,
+    29.0,
+    47.9
+   ],
+   "knot_diameter_mm": 175.5,
+   "knot_extent_mm": [
+    175.5,
+    62.5,
+    37.9
+   ],
+   "knot_to_mouth_mm": 26.8,
+   "knot_W_min_mm": 14.7,
+   "string_in_knot_mm": 408.0
+  },
+  "K4b": {
+   "grip_N": {
+    "left": 35.18,
+    "right": 36.25
+   },
+   "point_local_mm": [
+    155.9,
+    30.0,
+    53.4
+   ],
+   "planner_rejections": {},
+   "knot": {
+    "determinant": 3,
+    "dets": [
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      3,
+      3
+     ]
+    ],
+    "overhand": true,
+    "tip_local_mm": [
+     197.7,
+     26.3,
+     53.5
+    ],
+    "knot_extent_mm": [
+     256.2,
+     95.3,
+     106.5
+    ]
+   },
+   "monitor": {
+    "max_ss_overlap_mm": 0.015,
+    "max_ss_where": [
+     "tail_g239",
+     "tail_g589",
+     "K4b: Panda 1 approaches the string (fingers open, following the live string)",
+     37.674
+    ],
+    "max_racket_overlap_mm": 0.0,
+    "max_machine_overlap_mm": 0.031,
+    "max_ss_force_N": 0.29,
+    "max_racket_force_N": 0.0,
+    "max_speed_mm_s": 0.0,
+    "max_grommet_overlap_mm": 0.009,
+    "max_grommet_force_N": 0.526,
+    "max_racket_where": null,
+    "max_open_hand_on_tail_N": 0.402,
+    "max_robot_on_anchor_N": 0.0,
+    "max_grip_N": 35.18,
+    "max_finger_tail_overlap_mm": 0.225,
+    "panda_panda_contacts": 0,
+    "max_slip_mm": 0.851
+   }
+  },
+  "K4b_check": {
+   "det": 3,
+   "thread_idx": 581,
+   "p1_idx": 600,
+   "p2_idx": 489,
+   "F1_N": 0.02,
+   "F2_N": 0.11,
+   "slip1_mm": 0.0,
+   "slip2_mm": 0.173,
+   "pad1_local_mm": [
+    156.1,
+    30.0,
+    53.4
+   ],
+   "knot_core_pieces": 6,
+   "knot_centre_local_mm": [
+    145.5,
+    30.8,
+    52.8
+   ],
+   "knot_diameter_mm": 215.8,
+   "knot_extent_mm": [
+    215.8,
+    71.4,
+    65.5
+   ],
+   "knot_to_mouth_mm": 15.3,
+   "knot_W_min_mm": -11.0,
+   "string_in_knot_mm": 517.5,
+   "target_idx": 600
+  }
+ },
+ "grasp_log": [
+  {
+   "K4b": 604,
+   "fail": "planner: P1 link6 on tf7000_post_side_L during 'K4b: Panda 1 approaches the string (fingers open, fo"
+  },
+  {
+   "panda": 1,
+   "attempt": 0,
+   "centring": [
+    [
+     6.1,
+     -0.92,
+     -0.02
+    ],
+    [
+     -7.61,
+     0.61,
+     2.16
+    ],
+    [
+     -6.61,
+     1.85,
+     5.55
+    ],
+    [
+     7.26,
+     -1.13,
+     -6.46
+    ],
+    [
+     -1.88,
+     -0.26,
+     0.05
+    ],
+    [
+     7.31,
+     0.03,
+     -4.85
+    ],
+    [
+     7.43,
+     -0.26,
+     -5.15
+    ],
+    [
+     -7.66,
+     -0.12,
+     0.36
+    ]
+   ],
+   "finger_N": {
+    "left": 35.18,
+    "right": 36.25
+   }
+  }
+ ],
+ "stop": "Panda 2 open hand presses on the tail 1.16 N during 'K4: Panda 2 retreat: lift 60 mm'",
+ "last": "kbe_K4a_loop_released",
+ "monitor": {
+  "max_ss_overlap_mm": 0.03,
+  "max_ss_where": [
+   "tail_g211",
+   "tail_g570",
+   "K4: Panda 2 retreat: -approach 50 mm",
+   50.0585
+  ],
+  "max_racket_overlap_mm": 0.042,
+  "max_machine_overlap_mm": 0.031,
+  "max_ss_force_N": 0.502,
+  "max_racket_force_N": 4.968,
+  "max_speed_mm_s": 0.0,
+  "max_grommet_overlap_mm": 0.009,
+  "max_grommet_force_N": 0.526,
+  "max_racket_where": [
+   "racket_col_ring_0120_bottom",
+   "tail_g396",
+   [
+    2.0,
+    -7.7,
+    -3.6
+   ],
+   "K4: Panda 2 opens (Panda 1 holds the threaded end): open"
+  ],
+  "max_open_hand_on_tail_N": 1.158,
+  "max_robot_on_anchor_N": 0.0,
+  "max_grip_N": 35.18,
+  "max_finger_tail_overlap_mm": 0.225,
+  "panda_panda_contacts": 0,
+  "max_slip_mm": 0.851
+ },
+ "sim_t": 53.24150000007219,
+ "wall_s": 674.0
+}

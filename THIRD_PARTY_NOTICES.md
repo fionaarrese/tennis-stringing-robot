@@ -1,4 +1,4 @@
-# Third-party notices and licence review (2026-12-01)
+# Third-party notices and licence review (2026-12-01; re-checked 2026-12-03 for release v2.0-final)
 
 | Component | Where | Licence / status | Action taken |
 |---|---|---|---|

@@ -1,0 +1,380 @@
+{
+ "tag": "_g9",
+ "resumed_from": "kbe_g7_K4_handoff_done",
+ "stages": {
+  "K5a": {
+   "grip_N": {
+    "left": 30.02,
+    "right": 30.53
+   },
+   "point_local_mm": [
+    3.9,
+    0.8,
+    13.5
+   ],
+   "planner_rejections": {
+    "P2 p2_hand touches the tail": 6,
+    "P2 p2_hand on tf7000_post_head_R": 8,
+    "P2 p2_hand on tf7000_pad_head_R": 8,
+    "P2 p2_link7 on tf7000_bar": 6,
+    "P2 p2_link5 on tf7000_pad_side_R": 2,
+    "P2 p2_link6 on tf7000_chassis": 6,
+    "P2 p2_link5 on tf7000_chassis": 4
+   },
+   "knot": {
+    "determinant": 3,
+    "dets": [
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      3
+     ]
+    ],
+    "overhand": true,
+    "tip_local_mm": [
+     217.1,
+     24.9,
+     49.8
+    ],
+    "knot_extent_mm": [
+     216.3,
+     86.3,
+     196.7
+    ]
+   },
+   "monitor": {
+    "max_ss_overlap_mm": 0.075,
+    "max_ss_where": [
+     "tail_g90",
+     "tail_g352",
+     "K5a: Panda 2 grasps",
+     66.5805
+    ],
+    "max_racket_overlap_mm": 0.234,
+    "max_machine_overlap_mm": 0.031,
+    "max_ss_force_N": 3.984,
+    "max_racket_force_N": 25.867,
+    "max_speed_mm_s": 0.0,
+    "max_grommet_overlap_mm": 0.016,
+    "max_grommet_force_N": 1.052,
+    "max_racket_where": [
+     "racket_col_ring_0124_bottom",
+     "tail_g331",
+     [
+      -17.9,
+      -8.9,
+      -5.6
+     ],
+     "K5a: Panda 2 grasps"
+    ],
+    "max_open_hand_on_tail_N": 0.402,
+    "max_robot_on_anchor_N": 0.0,
+    "max_grip_N": 35.18,
+    "max_finger_tail_overlap_mm": 0.225,
+    "panda_panda_contacts": 0,
+    "max_slip_mm": 0.851
+   }
+  },
+  "K5a_check": {
+   "det": 3,
+   "thread_idx": 542,
+   "p1_idx": 600,
+   "p2_idx": 347,
+   "F1_N": 0.26,
+   "F2_N": 0.91,
+   "slip1_mm": 0.424,
+   "slip2_mm": 0.0,
+   "pad1_local_mm": [
+    176.0,
+    28.5,
+    51.7
+   ],
+   "knot_core_pieces": 28,
+   "knot_centre_local_mm": [
+    35.5,
+    11.1,
+    36.5
+   ],
+   "knot_diameter_mm": 196.7,
+   "knot_extent_mm": [
+    97.4,
+    86.3,
+    196.7
+   ],
+   "knot_to_mouth_mm": 7.9,
+   "knot_W_min_mm": -38.2,
+   "string_in_knot_mm": 681.0,
+   "p2_local_mm": [
+    3.4,
+    -2.8,
+    13.7
+   ]
+  },
+  "K5a_hold": "crossing pinch at the hole (near-side strand piece 347)",
+  "K5": [
+   {
+    "det": 3,
+    "thread_idx": 532,
+    "p1_idx": 600,
+    "p2_idx": 347,
+    "F1_N": 0.16,
+    "F2_N": 0.97,
+    "slip1_mm": 0.421,
+    "slip2_mm": 0.042,
+    "pad1_local_mm": [
+     205.9,
+     27.0,
+     52.1
+    ],
+    "knot_core_pieces": 52,
+    "knot_centre_local_mm": [
+     63.9,
+     8.3,
+     50.4
+    ],
+    "knot_diameter_mm": 191.0,
+    "knot_extent_mm": [
+     111.9,
+     58.6,
+     191.0
+    ],
+    "knot_to_mouth_mm": 7.9,
+    "knot_W_min_mm": -31.5,
+    "string_in_knot_mm": 667.5,
+    "stroke": 1,
+    "stopped": null,
+    "pulled_through_mm": 15.0
+   },
+   {
+    "det": 3,
+    "thread_idx": 520,
+    "p1_idx": 600,
+    "p2_idx": 347,
+    "F1_N": 0.28,
+    "F2_N": 1.06,
+    "slip1_mm": 0.421,
+    "slip2_mm": 0.065,
+    "pad1_local_mm": [
+     235.9,
+     26.0,
+     52.4
+    ],
+    "knot_core_pieces": 41,
+    "knot_centre_local_mm": [
+     65.5,
+     11.3,
+     44.9
+    ],
+    "knot_diameter_mm": 173.0,
+    "knot_extent_mm": [
+     121.5,
+     76.9,
+     173.0
+    ],
+    "knot_to_mouth_mm": 7.9,
+    "knot_W_min_mm": -32.2,
+    "string_in_knot_mm": 648.0,
+    "stroke": 2,
+    "stopped": null,
+    "pulled_through_mm": 33.0
+   },
+   {
+    "det": 3,
+    "thread_idx": 507,
+    "p1_idx": 600,
+    "p2_idx": 347,
+    "F1_N": 0.51,
+    "F2_N": 0.93,
+    "slip1_mm": 0.421,
+    "slip2_mm": 0.083,
+    "pad1_local_mm": [
+     265.9,
+     25.2,
+     53.0
+    ],
+    "knot_core_pieces": 41,
+    "knot_centre_local_mm": [
+     71.3,
+     10.9,
+     42.7
+    ],
+    "knot_diameter_mm": 149.8,
+    "knot_extent_mm": [
+     129.5,
+     74.1,
+     149.8
+    ],
+    "knot_to_mouth_mm": 7.9,
+    "knot_W_min_mm": -27.0,
+    "string_in_knot_mm": 630.0,
+    "stroke": 3,
+    "stopped": null,
+    "pulled_through_mm": 52.5
+   },
+   {
+    "det": 3,
+    "thread_idx": 494,
+    "p1_idx": 600,
+    "p2_idx": 347,
+    "F1_N": 0.71,
+    "F2_N": 0.94,
+    "slip1_mm": 0.422,
+    "slip2_mm": 0.09,
+    "pad1_local_mm": [
+     295.9,
+     24.2,
+     53.4
+    ],
+    "knot_core_pieces": 40,
+    "knot_centre_local_mm": [
+     82.8,
+     2.9,
+     43.2
+    ],
+    "knot_diameter_mm": 137.9,
+    "knot_extent_mm": [
+     137.9,
+     49.6,
+     130.6
+    ],
+    "knot_to_mouth_mm": 7.9,
+    "knot_W_min_mm": -23.5,
+    "string_in_knot_mm": 610.5,
+    "stroke": 4,
+    "stopped": null,
+    "pulled_through_mm": 72.0
+   },
+   {
+    "det": 3,
+    "thread_idx": 466,
+    "p1_idx": 600,
+    "p2_idx": 347,
+    "F1_N": 0.36,
+    "F2_N": 1.16,
+    "slip1_mm": 0.419,
+    "slip2_mm": 0.16,
+    "pad1_local_mm": [
+     325.8,
+     23.6,
+     53.5
+    ],
+    "knot_core_pieces": 32,
+    "knot_centre_local_mm": [
+     9.8,
+     1.1,
+     28.1
+    ],
+    "knot_diameter_mm": 114.2,
+    "knot_extent_mm": [
+     104.0,
+     71.5,
+     114.2
+    ],
+    "knot_to_mouth_mm": 7.9,
+    "knot_W_min_mm": -35.5,
+    "string_in_knot_mm": 415.5,
+    "stroke": 5,
+    "stopped": null,
+    "pulled_through_mm": 114.0
+   },
+   {
+    "det": 3,
+    "thread_idx": 466,
+    "p1_idx": 600,
+    "p2_idx": 347,
+    "F1_N": 0.68,
+    "F2_N": 0.94,
+    "slip1_mm": 0.44,
+    "slip2_mm": 0.225,
+    "pad1_local_mm": [
+     355.7,
+     21.3,
+     53.3
+    ],
+    "knot_core_pieces": 47,
+    "knot_centre_local_mm": [
+     23.5,
+     2.6,
+     33.3
+    ],
+    "knot_diameter_mm": 126.5,
+    "knot_extent_mm": [
+     100.2,
+     65.3,
+     126.5
+    ],
+    "knot_to_mouth_mm": 8.1,
+    "knot_W_min_mm": -72.1,
+    "string_in_knot_mm": 471.0,
+    "stroke": 6,
+    "stopped": null,
+    "pulled_through_mm": 114.0
+   }
+  ]
+ },
+ "grasp_log": [
+  {
+   "panda": 2,
+   "attempt": 0,
+   "centring": [
+    [
+     -5.98,
+     -0.1,
+     0.6
+    ],
+    [
+     7.43,
+     -0.07,
+     -2.34
+    ]
+   ],
+   "finger_N": {
+    "left": 30.02,
+    "right": 30.53
+   }
+  }
+ ],
+ "stop": "Panda 2 grip slip 1.23 mm during 'K5: Panda 1 pulls the threaded end, Panda 2 holds the standing part (7)'",
+ "last": "K5a",
+ "monitor": {
+  "max_ss_overlap_mm": 0.108,
+  "max_ss_where": [
+   "tail_g148",
+   "tail_g406",
+   "K5: Panda 1 pulls the threaded end, Panda 2 holds the standing part (6)",
+   74.4795
+  ],
+  "max_racket_overlap_mm": 0.574,
+  "max_machine_overlap_mm": 0.031,
+  "max_ss_force_N": 3.984,
+  "max_racket_force_N": 207.68,
+  "max_speed_mm_s": 0.0,
+  "max_grommet_overlap_mm": 0.035,
+  "max_grommet_force_N": 1.783,
+  "max_racket_where": [
+   "racket_col_ring_0122_bottom",
+   "tail_g334",
+   [
+    -10.1,
+    -9.3,
+    -5.2
+   ],
+   "K5: Panda 1 pulls the threaded end, Panda 2 holds the standing part (6)"
+  ],
+  "max_open_hand_on_tail_N": 0.568,
+  "max_robot_on_anchor_N": 0.0,
+  "max_grip_N": 35.18,
+  "max_finger_tail_overlap_mm": 0.225,
+  "panda_panda_contacts": 0,
+  "max_slip_mm": 1.235
+ },
+ "sim_t": 76.91500000018523,
+ "wall_s": 1254.2
+}

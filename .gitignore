@@ -23,7 +23,6 @@ Thumbs.db
 *.png
 *.jpg
 !research_videos/final_mains_demo/screenshots/*.png
-!research_videos/knot_final_assisted/screenshots/*.png
 !docs/media/**
 
 # per-step physics logs of every run (170 files, 1.1 GB; kept in the research archive)
@@ -49,3 +48,11 @@ milestones/
 
 # release downloads (docs/DATA.md)
 _downloads/
+
+# generated scene / CAD-macro files (written by build_scene.py, stringing_machine/scene_tf7000.py,
+# reachability/horizontal_setup.py, racket_v3/generate_racket_v3.py; they contain machine-specific absolute paths)
+scene_racket.xml
+stringing_machine/scene_tf7000.xml
+main_string/scene_main_string.xml
+reachability/scene_horizontal_*.xml
+solidworks/v3/make_racket_v3.swb

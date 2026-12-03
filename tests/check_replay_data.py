@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT / "six_mains"))
 
 def main():
     import replay_viewer as RV           # importing only builds the step table (no window, no model)
-    pack = (ROOT / "docs" / "audit" / "pack_mains.txt").read_text().split()
+    pack = (ROOT / "docs" / "data" / "pack_mains.txt").read_text().split()
     missing = [p for p in pack if not (ROOT / p).exists()]
     bad, frames = [], 0
     for g, s, f in RV.STEPS:

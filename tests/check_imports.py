@@ -5,21 +5,16 @@ import json, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ENTRIES = ["six_mains/replay_viewer.py", "research_videos/final_mains_demo/make_final_demo.py", "six_mains/step_L_test.py",
-           "six_mains/m07_test.py", "six_mains/nhf_test.py", "six_mains/m06_test.py", "six_mains/side_b_run.py",
-           "six_mains/reserve_loop.py", "six_mains/experimental/side_b_manual/side_b_mains.py",
-           "build_scene.py", "test_racket.py",
-           "six_mains/experimental/knot_physics_refined/kpr_test.py", "six_mains/experimental/knot_dual_panda/kdp_run.py",
-           "six_mains/experimental/knot_dual_panda/kdp_short.py", "six_mains/experimental/knot_dual_panda/kdp_video.py",
-           "six_mains/experimental/knot_dual_panda/kdp_demo_video.py",
-           "six_mains/experimental/knot_dual_panda_official/kdo_run.py", "six_mains/experimental/knot_dual_panda_official/kdo_feed.py",
-           "six_mains/experimental/knot_dual_panda_official/kdo_feed_plan.py",
-           "six_mains/experimental/knot_final_assisted/kfa_run.py", "six_mains/experimental/knot_final_assisted/kfa_robot.py",
-           "six_mains/experimental/knot_final_assisted/kfa_video.py", "six_mains/experimental/knot_final_assisted/kfa_init.py",
-           "six_mains/experimental/knot_autonomous_final/kaf_run.py", "six_mains/experimental/knot_autonomous_final/kat_run.py",
-           "six_mains/experimental/knot_autonomous_final/kat_feed.py", "six_mains/experimental/knot_autonomous_final/kat_feed_plan_out.py",
-           "six_mains/experimental/knot_autonomous_final/kaf_feed.py", "six_mains/experimental/knot_autonomous_final/kaf_feed_cont.py",
-           "six_mains/experimental/knot_autonomous_final/kat_feed_cont.py", "six_mains/experimental/knot_autonomous_final/kat_feed_plan.py"]
+ENTRIES = [
+    # four-main robotic stringing (initial threading -> division -> M07 -> M06 -> clamp exchange -> M09), replay and video
+    "six_mains/replay_viewer.py", "research_videos/final_mains_demo/make_final_demo.py", "six_mains/six_run.py",
+    "six_mains/pull_through_test.py", "six_mains/tip_holder_test5.py", "six_mains/transition_test.py", "six_mains/step_L_test.py",
+    "six_mains/m07_test.py", "six_mains/nhf_test.py", "six_mains/reserve_loop.py", "six_mains/m06_test.py", "six_mains/side_b_run.py",
+    "six_mains/experimental/side_b_manual/side_b_mains.py", "six_mains/validation.py", "build_scene.py", "test_racket.py",
+    # selected bimanual overhand experiment (kbg_c3, video 21d): runners, replay and renderer
+    "six_mains/experimental/knot_simple_overhand/kbc_run.py", "six_mains/experimental/knot_simple_overhand/kbe_run.py",
+    "six_mains/experimental/knot_simple_overhand/kbg_run.py", "six_mains/experimental/knot_simple_overhand/replay_knot.py",
+    "research_videos/presentation_assets/render_slide11_complete.py"]
 CHILD = r'''
 import sys, json, importlib.util, os
 root, entry = sys.argv[1], sys.argv[2]

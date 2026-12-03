@@ -1,8 +1,0 @@
-{"roll": 90, "phi_deg": 12.0, "order": "lift then roll", "stage": "a roll", "why": "hand at 29/30: robot hits itself (link5 / hand)"}
-{"roll": 90, "phi_deg": 14.0, "order": "lift then roll", "stage": "a roll", "why": "hand at 29/30: robot hits itself (link5 / hand)"}
-{"roll": 90, "phi_deg": 10.0, "order": "lift then roll", "stage": "a roll", "why": "hand at 29/30: robot hits itself (link5 / hand)"}
-{"roll": -90, "phi_deg": 12.0, "order": "lift then roll", "stage": "a roll", "why": "hand at 28/30: hand hits the TF7000 part post_throat_R"}
-{"roll": -90, "phi_deg": 14.0, "order": "lift then roll", "stage": "a roll", "why": "hand at 28/30: hand hits the TF7000 part post_throat_R"}
-{"roll": -90, "phi_deg": 10.0, "order": "lift then roll", "stage": "a roll", "why": "hand at 29/30: hand hits the TF7000 part post_throat_R"}
-{"roll": 75, "phi_deg": 12.0, "order": "lift then roll", "stage": "b+a ok", "ok": true}
-OK [{"roll": 75, "phi_deg": 12.0, "order": "lift then roll", "stage": "b+a ok", "ok": true}]
