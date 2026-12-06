@@ -24,6 +24,7 @@ Thumbs.db
 *.jpg
 !research_videos/final_mains_demo/screenshots/*.png
 !docs/media/**
+!solidworks/v3/racket_v3_cad_preview.png
 
 # per-step physics logs of every run (170 files, 1.1 GB; kept in the research archive)
 six_mains/results/six_log_*.json
